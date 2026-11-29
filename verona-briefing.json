@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T11:04:03.324Z",
+    "updateDate": "2026-11-29T12:05:16.777Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: it is 41 degrees with overcast skies at Verona City Hall under a Waning Gibbous moon.",
+    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: we are seeing overcast skies at 40 degrees out at Badger Prairie County Park under a Waning Gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T11:04:03.324Z",
+    "updateDate": "2026-11-29T12:05:16.777Z",
     "titleText": "Verona City News",
-    "mainText": "We have no new city news or important email notifications to bring to your attention this morning.",
+    "mainText": "Election season is approaching as all four Aldermanic districts are on the ballot for 2027; candidate packets are available now at the City Clerk's office. Also, the city is planning infrastructure updates for the Mark Drive reconstruction project to improve roads and utilities.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T11:04:03.324Z",
+    "updateDate": "2026-11-29T12:05:16.777Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking ahead at the local calendar, there are no upcoming events scheduled for the next 30 days.",
+    "mainText": "There is plenty to do in Verona starting with live music today at Bailey's Run Vineyard and tomorrow at Lake Lou-ee. We also have trivia and community events coming up throughout the week at Hop Haus, Paddy Mac's, and The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T11:04:03.324Z",
+    "updateDate": "2026-11-29T12:05:16.777Z",
     "titleText": "Verona Police Report",
-    "mainText": "There is currently no report available from the Verona Police Department for this week.",
+    "mainText": "In our weekly report, we are highlighting an incident from November 9, when a driver was arrested for their third O W I offence after an officer observed unsafe driving on USH 18/151.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T11:04:03.324Z",
+    "updateDate": "2026-11-29T12:05:16.777Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Turtle, which is a local favorite. The store is currently closed, but will be opening today at 10:00 AM for all your cravings.",
+    "mainText": "Today's delicious flavor of the day is Turtle. The store opens today at 10:00 AM, so be sure to stop by and enjoy a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
