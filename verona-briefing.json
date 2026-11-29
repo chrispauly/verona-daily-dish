@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T05:03:54.965Z",
+    "updateDate": "2026-11-29T06:06:14.654Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 37 degrees with overcast skies and an air quality index of 51. Under the Waning Gibbous moon, we expect an overnight low of 35 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 38 degrees with overcast skies near Verona City Hall. We are seeing a moderate air quality index of 51 under a waning gibbous moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T05:03:54.965Z",
+    "updateDate": "2026-11-29T06:06:14.654Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released candidate packets for the 2027 Spring Election, which can be picked up at the Clerk's office until January 5. Additionally, property tax bills will be mailed by December 15, with the first installment due by January 31.",
+    "mainText": "City residents should note that candidate packets for the 2027 spring election are now available at the City Clerk office, and property tax bills will be mailed no later than December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T05:03:54.965Z",
+    "updateDate": "2026-11-29T06:06:14.654Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this weekend, starting with live music at Bailey's Run Vineyard tomorrow and Wisconsin Brewing Company tomorrow, followed by yoga at Insight Wellness on November 30.",
+    "mainText": "There is plenty to do this weekend, including live music at Bailey's Run Vineyard today and at Wisconsin Brewing Company tomorrow, followed by yoga sessions at Insight Wellness tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T05:03:54.965Z",
+    "updateDate": "2026-11-29T06:06:14.654Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy incident on November 2, officers were dispatched to West End Circle where a 48-year-old Verona man was arrested for battery and disorderly conduct.",
+    "mainText": "In a report from November 2, officers were dispatched to the 100 block of West End Circle where a 48-year-old man was arrested for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T05:03:54.965Z",
+    "updateDate": "2026-11-29T06:06:14.654Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor was Mint Cookie. The store is closed for the night, but we will be back tomorrow at 10:00 AM featuring Turtle as the flavor of the day.",
+    "mainText": "Today's flavor of the day is Turtle, and while the shop is currently closed, you can stop by when it opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
