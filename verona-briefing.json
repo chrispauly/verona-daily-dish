@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T17:07:22.322Z",
+    "updateDate": "2026-11-29T18:04:45.824Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish. We are looking at overcast skies over Badger Prairie County Park with a temperature of 43 degrees, feeling like 34 degrees. Tonight promises clear conditions for a spectacular ISS flyover starting at 5:52 PM, moving from over Cross Plains toward Oregon high in the sky.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: expect overcast skies with a temperature of 42 degrees at Badger Prairie County Park. We are currently in a Waning Gibbous moon phase, and you can catch the International Space Station passing over tonight starting at 5:52 PM, traveling from the northwest over Cross Plains toward the southeast near Oregon.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T17:07:22.322Z",
+    "updateDate": "2026-11-29T18:04:45.824Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, candidate registration packets for all four aldermanic districts in the 2027 Spring Election are officially available from the City Clerk's Office. Additionally, property tax bills will be mailed out by December 15th, with the first installment due by January 31st.",
+    "mainText": "The City of Verona has announced that seats for all four Aldermanic Districts will be on the 2027 spring ballot, and candidate packets are available at the City Clerk's office. Also, remember that property tax bills will be mailed by December 15, with the first installment due by January 31.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T17:07:22.322Z",
+    "updateDate": "2026-11-29T18:04:45.824Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For local events, you can enjoy live music today at Bailey's Run Vineyard. Tomorrow, Insight Wellness is hosting yoga classes. Looking ahead, test your knowledge with trivia at Hop Haus Brewing Company on Thursday, December 3rd.",
+    "mainText": "There is plenty to do in our community this weekend, starting with live music today at Bailey's Run Vineyard and more live music tomorrow at Wisconsin Brewing Company. Looking ahead, you can also join a yoga class tomorrow at Insight Wellness or prepare for a week of trivia starting on December 2 at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T17:07:22.322Z",
+    "updateDate": "2026-11-29T18:04:45.824Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the police recap, on Thursday, November 6th at 11:39 AM, officers responded to a business parking lot on West Verona Avenue where a driver was slumped over in her vehicle. Fire personnel had to break a window to reach the driver, a 31-year-old Mount Horeb woman, who was subsequently arrested for O W I.",
+    "mainText": "The Verona Police Department reported that on November 2, officers were dispatched to a residence on West End Circle, resulting in an arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T17:07:22.322Z",
+    "updateDate": "2026-11-29T18:04:45.824Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Finally, stop by Culver's today to enjoy their delicious Turtle flavor of the day. The restaurant is currently open until 10:00 PM tonight.",
+    "mainText": "Today at Culver's, you can enjoy the delicious Turtle flavor of the day. The store is currently open and will remain open until 10 PM, so make sure to stop by and satisfy your sweet tooth.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
