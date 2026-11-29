@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T18:04:45.824Z",
+    "updateDate": "2026-11-29T19:03:23.667Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: expect overcast skies with a temperature of 42 degrees at Badger Prairie County Park. We are currently in a Waning Gibbous moon phase, and you can catch the International Space Station passing over tonight starting at 5:52 PM, traveling from the northwest over Cross Plains toward the southeast near Oregon.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we are enjoying fair weather conditions out at Badger Prairie County Park with a comfortable temperature of 70 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T18:04:45.824Z",
+    "updateDate": "2026-11-29T19:03:23.667Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that seats for all four Aldermanic Districts will be on the 2027 spring ballot, and candidate packets are available at the City Clerk's office. Also, remember that property tax bills will be mailed by December 15, with the first installment due by January 31.",
+    "mainText": "In city news, the City of Verona has provided updates on the upcoming 2027 Spring Election; interested candidates must submit their paperwork to the City Clerk by January 5. Additionally, residents are reminded that property tax bills will be mailed by December 15, with the first installment due by January 31.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T18:04:45.824Z",
+    "updateDate": "2026-11-29T19:03:23.667Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community this weekend, starting with live music today at Bailey's Run Vineyard and more live music tomorrow at Wisconsin Brewing Company. Looking ahead, you can also join a yoga class tomorrow at Insight Wellness or prepare for a week of trivia starting on December 2 at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
+    "mainText": "Looking at our community schedule, there are no specific local events listed for the upcoming 30 days, so it is a quiet time to enjoy the city at your own pace.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T18:04:45.824Z",
+    "updateDate": "2026-11-29T19:03:23.667Z",
     "titleText": "Verona Police Report",
-    "mainText": "The Verona Police Department reported that on November 2, officers were dispatched to a residence on West End Circle, resulting in an arrest for battery and disorderly conduct.",
+    "mainText": "Looking back at our weekly police report, on November 6, officers responded to a business on West Verona Avenue where they found a driver unresponsive in their vehicle; the individual was subsequently arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T18:04:45.824Z",
+    "updateDate": "2026-11-29T19:03:23.667Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today at Culver's, you can enjoy the delicious Turtle flavor of the day. The store is currently open and will remain open until 10 PM, so make sure to stop by and satisfy your sweet tooth.",
+    "mainText": "For your dessert plans, today's flavor of the day is the classic Turtle. The restaurant is currently open, so feel free to stop by anytime before they close at 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
