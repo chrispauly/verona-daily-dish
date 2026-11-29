@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-11-28",
-    "updateDate": "2026-11-28T23:03:44.294Z",
+    "uid": "verona-balanced-weather-2026-11-29",
+    "updateDate": "2026-11-29T00:10:53.735Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We have clear skies at Verona City Hall, a Waning Gibbous moon, and a great opportunity to spot the ISS passing from the direction of Verona High School toward Fitchburg, reaching halfway up the sky. Tonight's low will be 33 degrees with rain predicted.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are 44 degrees with clear skies by Badger Ridge Middle School. The Waning Gibbous moon is out, and you can spot the space station tonight starting at 6:40 PM as it travels from the West Northwest toward the South Southeast, reaching halfway up the sky. Tonight's low will be 33 degrees, with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-11-28",
-    "updateDate": "2026-11-28T23:03:44.294Z",
+    "uid": "verona-balanced-news-2026-11-29",
+    "updateDate": "2026-11-29T00:10:53.735Z",
     "titleText": "Verona City News",
-    "mainText": "Candidate packets for the 2027 Aldermanic elections are now available at the City Clerk's office, and property tax bills will be hitting mailboxes no later than December 15.",
+    "mainText": "In city news, candidate information packets are now available for the upcoming 2027 Spring Election. All nomination papers for the four available Aldermanic seats must be submitted to the City Clerk by 5 PM on January 5. Additionally, the city is evaluating space needs for the Public Works and Utilities facility due to recent population growth.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-11-28",
-    "updateDate": "2026-11-28T23:03:44.294Z",
+    "uid": "verona-balanced-events-2026-11-29",
+    "updateDate": "2026-11-29T00:10:53.735Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town, starting with the Crafty Fair happening today at ART House 360, followed by live music at Bailey's Run and Paddy Mac's today, and a full slate of trivia nights beginning next Tuesday.",
+    "mainText": "There is plenty to do in Verona this week. Today, you can enjoy live music at Bailey's Run and Paddy Mac's, or visit the Crafty Fair at Art House 360. Tomorrow, Wisconsin Brewing Company hosts live music, and looking ahead, Tuesday features various trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-11-28",
-    "updateDate": "2026-11-28T23:03:44.294Z",
+    "uid": "verona-balanced-police-2026-11-29",
+    "updateDate": "2026-11-29T00:10:53.735Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident from November 9, a driver was arrested for O W I, third offence, after an officer observed the vehicle swerving on the highway.",
+    "mainText": "Regarding the weekly police report, officers responded to a business on November 6 where a woman was found slumped over in her vehicle and was subsequently arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-11-28",
-    "updateDate": "2026-11-28T23:03:44.294Z",
+    "uid": "verona-balanced-culvers-2026-11-29",
+    "updateDate": "2026-11-29T00:10:53.735Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by Culver's to enjoy today's Flavor of the Day, Mint Cookie, before they close their doors at 10:30 PM tonight.",
+    "mainText": "The Culver's flavor of the day is the refreshing Mint Cookie. The restaurant is currently open and will be serving until 10:30 PM, so there is still plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
