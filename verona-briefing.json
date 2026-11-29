@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T09:05:06.207Z",
+    "updateDate": "2026-11-29T10:04:58.023Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: we have fair conditions and a comfortable temperature of 70 degrees near Verona City Hall.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: we have fair conditions at 70 degrees by the Verona Public Library.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T09:05:06.207Z",
+    "updateDate": "2026-11-29T10:04:58.023Z",
     "titleText": "Verona City News",
-    "mainText": "Candidate packets for the 2027 Spring Election are available now at the City Clerk's Office for seats across all four aldermanic districts. Meanwhile, property tax bills will be mailed out by December 15th, with the first installment due on January 31st.",
+    "mainText": "City Hall reminds residents that 2027 Spring Election candidate packets are available, and please note that property tax bills will be mailed no later than December 15.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T09:05:06.207Z",
+    "updateDate": "2026-11-29T10:04:58.023Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Local events are kicking off with live music at Bailey's Run Vineyard today, followed by yoga at Insight Wellness tomorrow. Looking ahead, you can check out trivia at Hop Haus Brewing Company next week.",
+    "mainText": "We have plenty of fun ahead, starting with live music at Bailey's Run today, followed by live music at Lake Lou-ee tomorrow, and yoga at Insight Wellness also tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T09:05:06.207Z",
+    "updateDate": "2026-11-29T10:04:58.023Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on Sunday, November 2nd, officers responded to a reported domestic disturbance in the 100 block of West End Circle, resulting in the arrest of a 48-year-old man for battery and disorderly conduct.",
+    "mainText": "A noteworthy call occurred on November 2, when officers responded to a domestic disturbance and arrested a 48-year-old man for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T09:05:06.207Z",
+    "updateDate": "2026-11-29T10:04:58.023Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are planning a treat, Culver's opens today at 10:00 AM, featuring Turtle as today's flavor of the day.",
+    "mainText": "The Culver's flavor of the day is Turtle. Please note that the restaurant opens today at 10 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
