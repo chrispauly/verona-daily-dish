@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T02:05:58.828Z",
+    "updateDate": "2026-11-29T03:05:05.493Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish: we have fair conditions and 70 degrees at Verona Community Park. The overnight low will stay mild with no rain predicted.",
+    "mainText": "Hello, Verona! At 9 PM, we have mainly clear skies with a temperature of 38 degrees by the Verona Public Library. The moon is in its Waning Gibbous phase, and the temperature will drop to an overnight low of 35 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T02:05:58.828Z",
+    "updateDate": "2026-11-29T03:05:05.493Z",
     "titleText": "Verona City News",
-    "mainText": "For those interested in local government, candidate packets for the 2027 Spring Election are available, with forms due January 5. Also, property tax bills will be mailed by December 15, and you can pay in two installments.",
+    "mainText": "City residents should note that candidate packets for the 2027 Spring Election are now available, with a filing deadline of January 5, 2027. Additionally, the city is moving forward with plans for a new Public Works facility to handle local population growth.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T02:05:58.828Z",
+    "updateDate": "2026-11-29T03:05:05.493Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy season ahead! Today, enjoy The Crafty Fair at ART House 360, and check out live music at Bailey's Run or Paddy Mac's. Looking ahead, we have trivia nights starting December 2 at Hop Haus and Lake Lou-ee.",
+    "mainText": "There is plenty to do in town, starting with The Crafty Fair happening today at ART House 360. You can also catch live music at Bailey's Run and Paddy Mac's today, with more performances at the Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T02:05:58.828Z",
+    "updateDate": "2026-11-29T03:05:05.493Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy incident on November 9, an officer arrested a driver for an O W I, his third offence, after observing unsafe driving on the highway.",
+    "mainText": "In a recent report, police detailed an incident on November 3 where a man was arrested for intimidation of a victim and disorderly conduct following a call to a residence on Prairie Way Boulevard.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T02:05:58.828Z",
+    "updateDate": "2026-11-29T03:05:05.493Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day is Mint Cookie. You have plenty of time to stop by as the store is open until 10:30 PM tonight.",
+    "mainText": "Culver's is currently open until 10:30 PM, so there is still time to grab today's Flavor of the Day, which is Mint Cookie.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
