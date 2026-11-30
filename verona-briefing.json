@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-30",
-    "updateDate": "2026-11-30T03:05:35.181Z",
+    "updateDate": "2026-11-30T04:05:41.780Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, conditions are 36 degrees and partly cloudy near City Hall under a Waning Gibbous moon, with an overnight low of 24 degrees and no rain in the forecast.",
+    "mainText": "Hello, Verona! At 10 PM, temperatures are sitting at 34 degrees under partly cloudy skies near the Military Ridge State Trail. Looking ahead, we will see an overnight low of 25 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-30",
-    "updateDate": "2026-11-30T03:05:35.181Z",
+    "updateDate": "2026-11-30T04:05:41.780Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Aldermanic elections, which must be returned by 5 PM on January 5. Additionally, the city is planning a facility expansion for the Public Works and Utilities Department to better serve our growing population.",
+    "mainText": "Important updates for residents include the availability of candidate packets for the 2027 election, which must be returned by January 5, and a reminder that property tax bills will be mailed by December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-30",
-    "updateDate": "2026-11-30T03:05:35.181Z",
+    "updateDate": "2026-11-30T04:05:41.780Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There are currently no community events on the docket for the next 30 days, but we will be sure to update you as soon as new listings are added.",
+    "mainText": "There are currently no community events on the calendar for the next 30 days, but we will be sure to update you as soon as that changes.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-30",
-    "updateDate": "2026-11-30T03:05:35.181Z",
+    "updateDate": "2026-11-30T04:05:41.780Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 6, police responded to a business on West Verona Avenue where a woman was found unresponsive in her vehicle; she was later arrested for an O W I.",
+    "mainText": "In our weekly police report, we noted an incident on November 4 where a woman was arrested for O W I while having a minor passenger in the vehicle.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-30",
-    "updateDate": "2026-11-30T03:05:35.181Z",
+    "updateDate": "2026-11-30T04:05:41.780Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the classic Turtle, which is always a crowd favorite. The store is currently open but will be closing its doors for the night in just under an hour.",
+    "mainText": "Today's featured flavor was Turtle. As the store is currently closed for the night, please look forward to tomorrow, when the flavor of the day will be Caramel Peanut Buttercup and the store reopens at 10 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
