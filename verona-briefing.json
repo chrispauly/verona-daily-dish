@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-30",
-    "updateDate": "2026-11-30T18:06:04.010Z",
+    "updateDate": "2026-11-30T19:03:32.251Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing overcast skies near Badger Ridge Middle School with a temperature of 39 degrees.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: it is 41 degrees with clear skies around Fireman's Park and a Third Quarter moon. Tonight, you can catch the International Space Station soaring overhead for seven minutes starting at 5:04 PM, moving from the Cross Plains area toward the southeast near Festival Foods.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-30",
-    "updateDate": "2026-11-30T18:06:04.010Z",
+    "updateDate": "2026-11-30T19:03:32.251Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is warning residents about fraudulent emails requesting permit fee payments via wire transfer, noting that the city only accepts checks by mail or hand delivery. Additionally, the Senior Center is taking lunch orders for those looking for nutritious daily meals.",
+    "mainText": "The Verona Senior Center is open for business, offering delicious daily meals. Remember to order your grab and go lunches by noon on the Wednesday of the prior week. Also, the City of Verona is reminding residents to be vigilant against scams involving planning fees; all official city emails end in at veronawi dot gov and payments must be made by check.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-30",
-    "updateDate": "2026-11-30T18:06:04.010Z",
+    "updateDate": "2026-11-30T19:03:32.251Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty happening locally, starting with Yoga at Insight Wellness today. Tomorrow, you can test your knowledge at Hop Haus, Lake Lou-ee, or Paddy Mac's, plus there is live music at Paddy Mac's.",
+    "mainText": "There is plenty to do in town. Yoga at Insight Wellness is happening today. Tomorrow brings a busy schedule of trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's. Looking ahead to Wednesday, you can test your knowledge at The Bogey Factory or enjoy the art scene at ART House 360.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-30",
-    "updateDate": "2026-11-30T18:06:04.010Z",
+    "updateDate": "2026-11-30T19:03:32.251Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly report, on November 2, officers responded to a domestic disturbance in the 100 block of West End Circle, resulting in a 48-year-old man being arrested for battery and disorderly conduct.",
+    "mainText": "In a recent report, officers responded to a situation on November 2nd at a West End Circle residence, resulting in an arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-30",
-    "updateDate": "2026-11-30T18:06:04.010Z",
+    "updateDate": "2026-11-30T19:03:32.251Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great day to visit Culver's for their delicious Caramel Peanut Buttercup flavor of the day. They are open and serving until 10 PM tonight, so there is still plenty of time to stop by for a treat.",
+    "mainText": "Today's flavor of the day is the delicious Caramel Peanut Buttercup. The store is currently open and will be serving guests until 10 PM tonight, so stop by and grab a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
