@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-30",
-    "updateDate": "2026-11-30T16:04:14.902Z",
+    "updateDate": "2026-11-30T17:03:43.400Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: we have fair conditions at 70 degrees near Verona City Hall. Also, get ready to look up tonight because the ISS is making a flyover at 5:04 PM. It will rise in the West Northwest over Cross Plains and head toward the East Southeast near the Festival Foods area, appearing almost directly overhead.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 38 degrees under overcast skies at Verona Area High School. Tonight, the space station will be visible for 7 minutes starting at 5:04 PM, appearing over Cross Plains and traveling toward Oregon and Fitchburg, passing nearly overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-30",
-    "updateDate": "2026-11-30T16:04:14.902Z",
+    "updateDate": "2026-11-30T17:03:43.400Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Senior Center is currently offering nutritious grab and go lunch options for pick up or dine in. Also, please be aware that the City of Verona has issued a scam alert regarding fake emails requesting payment for planning and zoning fees; remember, the city will only use veronawi.gov email addresses.",
+    "mainText": "In city news, the Senior Center is offering flexible daily meal options you can order in advance, and the Planning Department is reminding residents to be wary of scammers asking for application fee payments via wire transfer.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-30",
-    "updateDate": "2026-11-30T16:04:14.902Z",
+    "updateDate": "2026-11-30T17:03:43.400Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town, starting with Yoga at Insight Wellness today. Tomorrow, you can test your knowledge at trivia nights hosted by Hop Haus, Wisconsin Brewing Company, or Paddy Mac's.",
+    "mainText": "We have plenty to look forward to, starting with yoga today at Insight Wellness, followed by a busy schedule tomorrow featuring trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-30",
-    "updateDate": "2026-11-30T16:04:14.902Z",
+    "updateDate": "2026-11-30T17:03:43.400Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly report, on November 2, officers were dispatched to a residence on West End Circle where a 48-year-old Verona man was arrested for battery and disorderly conduct.",
+    "mainText": "In our weekly police report, on November 8, a single vehicle crash involving a light pole led to an O W I arrest for a 27-year-old man.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-30",
-    "updateDate": "2026-11-30T16:04:14.902Z",
+    "updateDate": "2026-11-30T17:03:43.400Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great day to stop by Culver's for the flavor of the day, which is Caramel Peanut Buttercup. They are currently open and will be serving until 10 PM tonight.",
+    "mainText": "Today's flavor is the delightful Caramel Peanut Buttercup, and since Culver's is currently open, you have plenty of time to stop by before they close at 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
