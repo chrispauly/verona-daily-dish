@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-30",
-    "updateDate": "2026-11-30T10:04:27.226Z",
+    "updateDate": "2026-11-30T11:04:27.424Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, the temperature at Verona City Hall is 34 degrees with a feels-like temperature of 26 degrees under mainly clear skies and a third quarter moon.",
+    "mainText": "Hello, Verona! At 5 AM, we are looking at 32 degrees with a feels like temperature of 24, with clear skies illuminating the Military Ridge State Trail and a third quarter moon overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-30",
-    "updateDate": "2026-11-30T10:04:27.226Z",
+    "updateDate": "2026-11-30T11:04:27.424Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Spring Election, which features all four Aldermanic Districts on the ballot. Additionally, please remember that property tax bills will be mailed by December 15, with the first installment due by January 31.",
+    "mainText": "The City Clerk has released candidate packets for the 2027 Spring Election, and residents should note that property tax bills will be mailed by December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-30",
-    "updateDate": "2026-11-30T10:04:27.226Z",
+    "updateDate": "2026-11-30T11:04:27.424Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead with Yoga at Insight Wellness happening today, followed by a variety of trivia nights and live music across town tomorrow at venues like Hop Haus, Lake Lou-ee, and Paddy Mac's.",
+    "mainText": "You can enjoy Yoga at Insight Wellness today, followed by plenty of trivia options at local spots like Hop Haus and Paddy Mac's tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-30",
-    "updateDate": "2026-11-30T10:04:27.226Z",
+    "updateDate": "2026-11-30T11:04:27.424Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 2, Verona police officers responded to a residence in the 100 block of West End Circle regarding a domestic disturbance, which led to the arrest of a 48-year-old local man for battery and disorderly conduct.",
+    "mainText": "In a notable incident from November 2, Verona police responded to a domestic disturbance on West End Circle that resulted in the arrest of a 48-year-old local man.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-30",
-    "updateDate": "2026-11-30T10:04:27.226Z",
+    "updateDate": "2026-11-30T11:04:27.424Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are looking for a sweet start to the day, Culver's opens today at 10:00 AM featuring the Caramel Peanut Buttercup flavor of the day.",
+    "mainText": "Today's flavor is the delightful Caramel Peanut Buttercup, and you can head over to enjoy it once the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
