@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-11-29",
-    "updateDate": "2026-11-29T23:03:50.787Z",
+    "uid": "verona-balanced-weather-2026-11-30",
+    "updateDate": "2026-11-30T00:11:05.110Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: we have fair conditions with temperatures at 70 degrees near Badger Ridge Middle School. Tonight, you can catch the International Space Station flying high in the sky, passing from the northwest over Cross Plains toward the southeast over Oregon.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: we have overcast skies and 37 degree weather near Military Ridge State Trail. The moon is in its waning gibbous phase, and while the ISS passes overhead tonight, you will not be able to see it due to the clouds. Expect an overnight low of 24 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-11-29",
-    "updateDate": "2026-11-29T23:03:50.787Z",
+    "uid": "verona-balanced-news-2026-11-30",
+    "updateDate": "2026-11-30T00:11:05.110Z",
     "titleText": "Verona City News",
-    "mainText": "Candidate packets are ready for the 2027 Spring Election for those interested in running for an Aldermanic seat, and the City is also moving forward with a space needs evaluation for a new Public Works and Utilities facility.",
+    "mainText": "The city has released candidate packets for the 2027 municipal election, which are available at the City Clerk's office until January 5. Additionally, the city is reminding residents that property tax bills will be mailed by December 15, and payments can be made online or via the 24/7 drop boxes at City Center.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-11-29",
-    "updateDate": "2026-11-29T23:03:50.787Z",
+    "uid": "verona-balanced-events-2026-11-30",
+    "updateDate": "2026-11-30T00:11:05.110Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "You can catch live music at Bailey's Run happening today, plus Yoga at Insight Wellness is happening tomorrow.",
+    "mainText": "We have a busy weekend ahead with live music at Bailey's Run Vineyard today, followed by music at Wisconsin Brewing Company and yoga at Insight Wellness tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-11-29",
-    "updateDate": "2026-11-29T23:03:50.787Z",
+    "uid": "verona-balanced-police-2026-11-30",
+    "updateDate": "2026-11-30T00:11:05.110Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering November 1 through 15, on November 4, a two-vehicle crash occurred in a business parking lot on East Verona Avenue, resulting in an O W I arrest with a minor passenger in the vehicle.",
+    "mainText": "On November 3, officers responded to a domestic disturbance on Prairie Way Boulevard where a 31-year-old man was arrested for intimidation of a victim and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-11-29",
-    "updateDate": "2026-11-29T23:03:50.787Z",
+    "uid": "verona-balanced-culvers-2026-11-30",
+    "updateDate": "2026-11-30T00:11:05.110Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's of Verona is serving up the delightful Turtle flavor of the day and remains open until 10:00 PM, so stop by soon.",
+    "mainText": "Today's flavor is the fan-favorite Turtle. The store is currently open and will remain open until 10:00 PM, so make sure to stop by and treat yourself before the end of the night.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
