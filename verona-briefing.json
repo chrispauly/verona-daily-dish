@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-11-30",
-    "updateDate": "2026-11-30T13:04:44.627Z",
+    "updateDate": "2026-11-30T14:05:04.811Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: we have overcast skies and a temperature of 33 degrees near the Verona Area High School. We are currently in the third quarter moon phase.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we have fair conditions at the Verona Public Library. For the space enthusiasts, the ISS will be visible tonight starting at 5:04 PM, passing from the Cross Plains area in the northwest to the Oregon and Fitchburg area in the southeast, reaching almost directly overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-11-30",
-    "updateDate": "2026-11-30T13:04:44.627Z",
+    "updateDate": "2026-11-30T14:05:04.811Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released important information regarding the 2027 spring election, with candidate packets available for all four Aldermanic Districts. Additionally, please remember that property tax bills will be mailed out no later than December 15.",
+    "mainText": "We have no significant city news or urgent emails to relay to residents this morning.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-11-30",
-    "updateDate": "2026-11-30T13:04:44.627Z",
+    "updateDate": "2026-11-30T14:05:04.811Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can enjoy Yoga at Insight Wellness. Tomorrow, the local trivia scene is thriving with events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
+    "mainText": "Today you can participate in Yoga at Insight Wellness. Tomorrow, we have a variety of trivia options, including Hop Haus, Lake Lou-ee, and Paddy Mac's. Looking further ahead, be sure to check out ART House 360 on Thursday nights for music and comedy.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-11-30",
-    "updateDate": "2026-11-30T13:04:44.627Z",
+    "updateDate": "2026-11-30T14:05:04.811Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from November 6, officers responded to a business on West Verona Avenue where they found a driver unconscious, leading to an arrest for O W I.",
+    "mainText": "There were no noteworthy incidents reported by the Verona Police Department this week.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-11-30",
-    "updateDate": "2026-11-30T13:04:44.627Z",
+    "updateDate": "2026-11-30T14:05:04.811Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is Caramel Peanut Buttercup, and you can pick it up when the store opens today at 10:00 AM.",
+    "mainText": "Today's featured flavor of the day is Caramel Peanut Buttercup. The restaurant is currently closed but will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
