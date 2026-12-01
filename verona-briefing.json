@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T03:06:55.168Z",
+    "updateDate": "2026-12-01T04:06:44.120Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish: the temperature is 29 degrees under clear skies at Harriet Park, and we are seeing a third quarter moon. Expect an overnight low of 28 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 10 PM, conditions at Fireman's Park are overcast with a temperature of 29 degrees. The overnight low will reach 28 degrees, and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T03:06:55.168Z",
+    "updateDate": "2026-12-01T04:06:44.120Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona invites residents to a public meeting on Wednesday, December 16th, to discuss the Shuman and Marietta Reconstruction project, which includes improvements to water mains and roadways. Additionally, the Senior Center reminds residents that nutritious meal options are available, though they must be ordered in advance.",
+    "mainText": "The City of Verona invites residents to a public meeting on December 16th from 5:00 to 6:30 p.m. at City Hall to discuss the Shuman and Marietta reconstruction project, which includes updates to utilities and sidewalks. Also, residents should be aware of a scam involving fake requests for planning application fees via wire transfer.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T03:06:55.168Z",
+    "updateDate": "2026-12-01T04:06:44.120Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community. We have yoga available today at Insight Wellness. Tomorrow, you can enjoy trivia nights at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's, plus live music is returning to Paddy Mac's as well.",
+    "mainText": "Today, you can head to Insight Wellness for yoga. Looking ahead to tomorrow, there are several trivia nights scheduled at Hop Haus, Paddy Mac's, and the Wisconsin Brewing Company, alongside live music throughout the week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T03:06:55.168Z",
+    "updateDate": "2026-12-01T04:06:44.120Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable call from November 8th, officers responded to a single-vehicle crash on South Main Street, which resulted in a driver being arrested for O W I.",
+    "mainText": "Regarding the weekly police report, on November 6th, officers were dispatched to a business on West Verona Avenue after a report of a driver unresponsive in a vehicle. The driver was eventually taken into custody for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T03:06:55.168Z",
+    "updateDate": "2026-12-01T04:06:44.120Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Caramel Peanut Buttercup. The store is currently open but will be closing soon in 53 minutes, so be sure to head over before they shut their doors for the night.",
+    "mainText": "Today's flavor was Caramel Peanut Buttercup. Since the store is currently closed for the night, please join us tomorrow starting at 10:00 AM when the featured flavor will be Snickers Swirl.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
