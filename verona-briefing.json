@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T11:05:06.330Z",
+    "updateDate": "2026-12-01T12:07:54.502Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, it is 32 degrees with overcast skies near Badger Ridge Middle School, and we are currently seeing a third quarter moon.",
+    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: it is 32 degrees with overcast skies around Harriet Park, and we are currently seeing a third quarter moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T11:05:06.330Z",
+    "updateDate": "2026-12-01T12:07:54.502Z",
     "titleText": "Verona City News",
-    "mainText": "The city invites you to an open house on December 16 at City Hall to discuss utility and roadway improvements for the Shuman and Marietta project, and please remember to report any suspicious emails regarding planning fees to the department.",
+    "mainText": "The city is holding a meeting on December 16 at City Hall to discuss the Shuman and Marietta Reconstruction Project, which includes updates to water mains and new sidewalks for several local streets. Additionally, the Senior Center is reminding residents that they offer flexible meal delivery services for seniors.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T11:05:06.330Z",
+    "updateDate": "2026-12-01T12:07:54.502Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do with trivia happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, followed by live music, yoga, and pizza specials starting tomorrow.",
+    "mainText": "We have a full slate of activities today, including trivia games at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead to tomorrow, you can enjoy yoga at Insight Wellness or pizza and a pitcher at Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T11:05:06.330Z",
+    "updateDate": "2026-12-01T12:07:54.502Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 8, a single vehicle crash occurred on South Main Street resulting in a fire and an arrest for O W I.",
+    "mainText": "Turning to our police report, on November 2, officers responded to a domestic disturbance on West End Circle, resulting in the arrest of a 48-year-old local man for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T11:05:06.330Z",
+    "updateDate": "2026-12-01T12:07:54.502Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Snickers Swirl, and the restaurant will open today at 10:00 AM.",
+    "mainText": "If you are looking for a treat, today's flavor of the day is Snickers Swirl, and the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
