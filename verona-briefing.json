@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T18:07:38.311Z",
+    "updateDate": "2026-12-01T19:05:47.025Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. We have overcast skies hovering over Reddan Soccer Park. The ISS will be passing overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we are seeing overcast skies and 40-degree temperatures at Fireman's Park. The moon is in its third quarter, and although the ISS is passing over, clouds will block our view tonight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T18:07:38.311Z",
+    "updateDate": "2026-12-01T19:05:47.025Z",
     "titleText": "Verona City News",
-    "mainText": "The city has announced a public information meeting regarding the Shuman and Marietta Reconstruction Project, covering infrastructure improvements for several local streets, set for December 16 at City Hall. Also, residents should be aware of a scam alert regarding fake requests for planning and zoning application fees.",
+    "mainText": "The city has announced a public information meeting for the Shuman and Marietta Reconstruction Project on December 16 at City Hall to discuss utility and roadway improvements. Additionally, residents are reminded to stay vigilant against planning and zoning scams that impersonate city officials.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T18:07:38.311Z",
+    "updateDate": "2026-12-01T19:05:47.025Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona today, including trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead to tomorrow, you can catch live music at Paddy Mac's, join a yoga session at Insight Wellness, or grab pizza and a pitcher at Wisconsin Brewing Company.",
+    "mainText": "There is plenty to do in Verona today, including trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's and yoga at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T18:07:38.311Z",
+    "updateDate": "2026-12-01T19:05:47.025Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 6, officers responded to a business in the 500 block of West Verona Avenue where a woman was found passed out in her vehicle and was subsequently arrested for O W I.",
+    "mainText": "In our weekly police report, on November 2, officers responded to a domestic disturbance where a 48-year-old man was arrested for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T18:07:38.311Z",
+    "updateDate": "2026-12-01T19:05:47.025Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day to enjoy a Snickers Swirl, as Culver's is open and ready to serve you until 10 PM tonight.",
+    "mainText": "Today's flavor of the day is Snickers Swirl. The store is currently open until 10:00 PM, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
