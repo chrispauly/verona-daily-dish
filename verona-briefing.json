@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T22:05:07.055Z",
+    "updateDate": "2026-12-01T23:04:26.808Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: skies are clear near the Verona Public Library with temperatures at 40 degrees. Keep an eye out for the International Space Station tonight starting at 5:53 PM as it rises over Mount Horeb and heads toward Belleville. It is a third quarter moon tonight.",
+    "mainText": "Hello, Verona! At 5 PM, temperatures are sitting at 37 degrees with clear skies by the Verona Public Library. We have a third quarter moon tonight, and the ISS will be visible starting at 5:53 PM, rising in the west over Mount Horeb and moving south toward Belleville. The overnight low will be 32 degrees, and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T22:05:07.055Z",
+    "updateDate": "2026-12-01T23:04:26.808Z",
     "titleText": "Verona City News",
-    "mainText": "Property tax bills for 2026 will be mailed by December 15, with two payment options available for residents. Also, notice is given that the Spring Election will take place on April 6, with candidate nomination papers currently available for circulation.",
+    "mainText": "The city has a few updates, including an opening for a fire science intern and a public information meeting on December 16 regarding the Shuman and Marietta reconstruction project. Also, property tax bills will be arriving in the mail by December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T22:05:07.055Z",
+    "updateDate": "2026-12-01T23:04:26.808Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today is a big day for trivia with events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead to tomorrow, check out the pizza and pitcher specials at Lake Lou-ee or enjoy some live music at Paddy Mac's.",
+    "mainText": "There is plenty to do with trivia happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Plus, keep an eye out for live music and yoga sessions coming up tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T22:05:07.055Z",
+    "updateDate": "2026-12-01T23:04:26.808Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local activity, officers responded on November 6 to a business on West Verona Avenue where a woman was found unresponsive in a vehicle, which resulted in her arrest for O W I.",
+    "mainText": "On November 2, Verona police were dispatched to the 100 block of West End Circle regarding a domestic disturbance, which resulted in the arrest of a 48-year-old man for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T22:05:07.055Z",
+    "updateDate": "2026-12-01T23:04:26.808Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by Culver's today to enjoy the Snickers Swirl flavor of the day; the store is open and serving guests until 10 PM tonight.",
+    "mainText": "Today's featured flavor is Snickers Swirl. The restaurant is open until 10 PM tonight, so there is still plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
