@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T16:05:59.505Z",
+    "updateDate": "2026-12-01T17:06:13.503Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish. Over at Harriet Park, it is currently 37 degrees with overcast skies. The ISS will be visible tonight starting at 5:53 PM for 5 minutes. Look for it rising in the West (over Mount Horeb) and traveling toward the South (heading toward Belleville), reaching low near the horizon.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we have overcast skies and a temperature of 39 degrees near the Military Ridge State Trail.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T16:05:59.505Z",
+    "updateDate": "2026-12-01T17:06:13.503Z",
     "titleText": "Verona City News",
-    "mainText": "In city affairs, the latest update is: Public Information Meeting Shuman and Marietta Reconstruction.",
+    "mainText": "The city is inviting residents to a public meeting on December 16 at 5:00 p.m. to discuss the Shuman and Marietta Reconstruction Project, which includes utility upgrades and new sidewalk installations.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T16:05:59.505Z",
+    "updateDate": "2026-12-01T17:06:13.503Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "If you are planning your week, we have local events coming up, including Hop Haus Trivia Today at Hop Haus Brewing Co..",
+    "mainText": "We have a busy schedule with trivia happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music and yoga sessions beginning tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T16:05:59.505Z",
+    "updateDate": "2026-12-01T17:06:13.503Z",
     "titleText": "Verona Police Report",
-    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
+    "mainText": "In a notable incident from November 2, Verona officers responded to a domestic disturbance on West End Circle that resulted in an arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T16:05:59.505Z",
+    "updateDate": "2026-12-01T17:06:13.503Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "We sign off with today's Culver's Flavor of the Day: Mint Explosion. The restaurant is open until 10:00 PM.",
+    "mainText": "It is a great day to stop by Culver's for the Snickers Swirl flavor of the day, and with the store open until 10:00 PM, you have plenty of time to make a visit.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
