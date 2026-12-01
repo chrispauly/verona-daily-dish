@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T02:07:26.944Z",
+    "updateDate": "2026-12-01T03:06:55.168Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish: it is a clear 31 degrees out by Reddan Soccer Park with the third quarter moon visible. Tonight's low will be 29 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish: the temperature is 29 degrees under clear skies at Harriet Park, and we are seeing a third quarter moon. Expect an overnight low of 28 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T02:07:26.944Z",
+    "updateDate": "2026-12-01T03:06:55.168Z",
     "titleText": "Verona City News",
-    "mainText": "The city invites residents to a public meeting on December 16th to discuss the Shuman and Marietta Reconstruction project, covering planned utility and road upgrades. Also, please watch out for potential online payment scams regarding planning permits; the city only accepts payments by check.",
+    "mainText": "The City of Verona invites residents to a public meeting on Wednesday, December 16th, to discuss the Shuman and Marietta Reconstruction project, which includes improvements to water mains and roadways. Additionally, the Senior Center reminds residents that nutritious meal options are available, though they must be ordered in advance.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T02:07:26.944Z",
+    "updateDate": "2026-12-01T03:06:55.168Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can enjoy Yoga at Insight Wellness. Tomorrow brings plenty of trivia action at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "There is plenty to do in our community. We have yoga available today at Insight Wellness. Tomorrow, you can enjoy trivia nights at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's, plus live music is returning to Paddy Mac's as well.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T02:07:26.944Z",
+    "updateDate": "2026-12-01T03:06:55.168Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call on November 8th, officers responded to a single-vehicle crash on South Main Street where the vehicle struck a tree and light pole before catching fire, leading to an O W I arrest.",
+    "mainText": "In a notable call from November 8th, officers responded to a single-vehicle crash on South Main Street, which resulted in a driver being arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T02:07:26.944Z",
+    "updateDate": "2026-12-01T03:06:55.168Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Caramel Peanut Buttercup. Culver's is currently open and serving until 10 PM, so stop by soon to enjoy your favorite treat.",
+    "mainText": "Today's flavor of the day is the delightful Caramel Peanut Buttercup. The store is currently open but will be closing soon in 53 minutes, so be sure to head over before they shut their doors for the night.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
