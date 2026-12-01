@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-01",
-    "updateDate": "2026-12-01T14:06:59.031Z",
+    "updateDate": "2026-12-01T15:10:30.148Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we are seeing fair conditions with a temperature of 70 degrees out by Badger Prairie County Park.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish. Over at Reddan Soccer Park, it is currently 35 degrees with overcast skies.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-news-2026-12-01",
-    "updateDate": "2026-12-01T14:06:59.031Z",
+    "updateDate": "2026-12-01T15:10:30.148Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced a public information meeting regarding the Shuman and Marietta Reconstruction Project. The community is invited to City Hall on December 16 to discuss planned utility and roadway improvements for several streets in the area.",
+    "mainText": "In city affairs, the latest update is: Public Information Meeting Shuman and Marietta Reconstruction.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-events-2026-12-01",
-    "updateDate": "2026-12-01T14:06:59.031Z",
+    "updateDate": "2026-12-01T15:10:30.148Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community today, with trivia events taking place at Hop Haus, Lake Lou-ee, and Paddy Mac's. Looking ahead, you can catch live music at Paddy Mac's tomorrow or try a yoga class at Insight Wellness.",
+    "mainText": "If you are planning your week, we have local events coming up, including Hop Haus Trivia Today at Hop Haus Brewing Co..",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-police-2026-12-01",
-    "updateDate": "2026-12-01T14:06:59.031Z",
+    "updateDate": "2026-12-01T15:10:30.148Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly look at local reports, on November 4, a two-vehicle crash occurred in a business parking lot on East Verona Avenue, resulting in the arrest of a driver for O W I.",
+    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-01",
-    "updateDate": "2026-12-01T14:06:59.031Z",
+    "updateDate": "2026-12-01T15:10:30.148Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day for a scoop of Snickers Swirl. Please note that Culver's opens today at 10:00 AM and will be serving until 10:00 PM.",
+    "mainText": "Today's Culver's Flavor of the Day is Snickers Swirl. The restaurant opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   }
 ]
