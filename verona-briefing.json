@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T04:07:04.547Z",
+    "updateDate": "2026-12-02T05:05:10.599Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: current conditions at the Verona Public Library are clear and 34 degrees. The moon is in its third quarter phase, and tonight's low will reach 31 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. We are seeing clear skies near the Military Ridge State Trail with a temperature of 33 degrees and a feels-like of 26. We are currently in the third quarter moon phase. Tonight, the low will drop to 32 degrees, and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T04:07:04.547Z",
+    "updateDate": "2026-12-02T05:05:10.599Z",
     "titleText": "Verona City News",
-    "mainText": "The city is moving forward with the Shuman and Marietta Reconstruction project and will hold a public information meeting on December 16 at 5:00 p.m. Additionally, property tax bills will be mailed out no later than December 15.",
+    "mainText": "The city has shared a few updates, including an opening for a Fire Science Intern with the Verona Fire Department, which offers tuition reimbursement and housing. Additionally, property tax bills will be arriving by December 15, and candidates interested in the April 6 Spring Election can start circulating nomination papers now.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T04:07:04.547Z",
+    "updateDate": "2026-12-02T05:05:10.599Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona, starting with trivia tonight at Hop Haus, Lake Lou-ee, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's and yoga at Insight Wellness.",
+    "mainText": "There is plenty happening in town. Tomorrow, you can visit Paddy Mac's for live music, check out yoga at Insight Wellness, or head to Wisconsin Brewing Company for Pizza and a Pitcher. Looking ahead, Thursday features trivia at the Bogey Factory and Hop Haus, plus ART House 360 events, while Friday kicks off Hometown Holidays with a tree lighting.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T04:07:04.547Z",
+    "updateDate": "2026-12-02T05:05:10.599Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from November 3, officers responded to a domestic disturbance on Prairie Way Boulevard where a 31-year-old man was arrested for intimidation of a victim and disorderly conduct.",
+    "mainText": "In our weekly police report, on November 6, officers responded to a business on West Verona Avenue where a woman was found unresponsive in her vehicle; she was eventually arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T04:07:04.547Z",
+    "updateDate": "2026-12-02T05:05:10.599Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Our Culver's location is closed for the night. We hope you enjoyed the Snickers Swirl today, and we look forward to serving up Caramel Chocolate Pecan when we reopen tomorrow morning at 10:00 AM.",
+    "mainText": "Culver's of Verona is closed for the evening, but you can look forward to grabbing a scoop of Caramel Chocolate Pecan when they open tomorrow at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
