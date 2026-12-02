@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T22:05:12.652Z",
+    "updateDate": "2026-12-02T23:05:09.901Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: it is 47 degrees and partly cloudy near Badger Ridge Middle School. The International Space Station will pass overhead tonight, but you will not be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 5 PM, it is 45 degrees and overcast at Fireman's Park under a third quarter moon. Tonight will see a low of 39 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T22:05:12.652Z",
+    "updateDate": "2026-12-02T23:05:09.901Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that property tax bills will be mailed by December 15, and payments can be made in two installments online, by mail, or at the City Center. Additionally, the Verona Fire Department is hiring a Fire Science Intern to assist with emergency operations while pursuing an Associate Degree.",
+    "mainText": "In city news, the Fire Department is currently accepting applications for a Fire Science Intern who will receive specialized training and tuition reimbursement. Additionally, property tax bills for 2026 will be mailed by December 15, and payments can be made in two installments or through online options.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T22:05:12.652Z",
+    "updateDate": "2026-12-02T23:05:09.901Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of fun this week in Verona, including Live Music at Paddy Mac's today, Wednesday Pizza and a Pitcher at Lake Lou-ee today, and Trivia Night at The Bogey Factory tomorrow.",
+    "mainText": "There is plenty to do in Verona! Today, you can enjoy music at Paddy Mac's, yoga at Insight Wellness, or the Pizza and a Pitcher special at Lake Lou-ee. Looking ahead, test your knowledge at Trivia Night at The Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T22:05:12.652Z",
+    "updateDate": "2026-12-02T23:05:09.901Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 3, officers responded to a domestic disturbance on Prairie Way Boulevard which resulted in a 31-year-old man being arrested for intimidation of a victim and disorderly conduct.",
+    "mainText": "On November 6, officers responded to a business in the 500 block of West Verona Avenue after a woman was reported slumped over in her vehicle. Fire personnel assisted in gaining access, and the individual was subsequently arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T22:05:12.652Z",
+    "updateDate": "2026-12-02T23:05:09.901Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can enjoy today's delicious Flavor of the Day, Caramel Chocolate Pecan, at our Verona location. We are currently open and serving until 10:00 PM tonight.",
+    "mainText": "Today's Flavor of the Day is the decadent Caramel Chocolate Pecan. The restaurant is open and serving guests until 10:00 PM tonight, so stop by and grab a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
