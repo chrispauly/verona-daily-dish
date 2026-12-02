@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T05:05:10.599Z",
+    "updateDate": "2026-12-02T06:08:17.914Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. We are seeing clear skies near the Military Ridge State Trail with a temperature of 33 degrees and a feels-like of 26. We are currently in the third quarter moon phase. Tonight, the low will drop to 32 degrees, and there is no rain in the forecast.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: skies are clear near Verona City Hall with a temperature of 33 degrees and we are currently in the third quarter moon phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T05:05:10.599Z",
+    "updateDate": "2026-12-02T06:08:17.914Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared a few updates, including an opening for a Fire Science Intern with the Verona Fire Department, which offers tuition reimbursement and housing. Additionally, property tax bills will be arriving by December 15, and candidates interested in the April 6 Spring Election can start circulating nomination papers now.",
+    "mainText": "The City of Verona has announced a public information meeting regarding the Shuman and Marietta reconstruction project for December 16 at 5 PM. Additionally, tax bills will be mailed out by December 15, and payments can be made online or via the 24/7 drop box at the City Center.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T05:05:10.599Z",
+    "updateDate": "2026-12-02T06:08:17.914Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty happening in town. Tomorrow, you can visit Paddy Mac's for live music, check out yoga at Insight Wellness, or head to Wisconsin Brewing Company for Pizza and a Pitcher. Looking ahead, Thursday features trivia at the Bogey Factory and Hop Haus, plus ART House 360 events, while Friday kicks off Hometown Holidays with a tree lighting.",
+    "mainText": "There is a lot going on in town, including Live Music at Paddy Mac's today, yoga at Insight Wellness today, and Wednesday Pizza and a Pitcher at Lake Lou-ee, also today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T05:05:10.599Z",
+    "updateDate": "2026-12-02T06:08:17.914Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on November 6, officers responded to a business on West Verona Avenue where a woman was found unresponsive in her vehicle; she was eventually arrested for O W I.",
+    "mainText": "In our weekly police report, on November 4, a two vehicle crash in an East Verona Avenue parking lot led to an O W I arrest involving a passenger under 16 years old.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T05:05:10.599Z",
+    "updateDate": "2026-12-02T06:08:17.914Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's of Verona is closed for the evening, but you can look forward to grabbing a scoop of Caramel Chocolate Pecan when they open tomorrow at 10:00 AM.",
+    "mainText": "Enjoy the delicious Caramel Chocolate Pecan flavor today at Culver's, which opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
