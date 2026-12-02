@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T14:06:10.395Z",
+    "updateDate": "2026-12-02T15:04:51.180Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: it is 35 degrees with overcast skies near the Military Ridge State Trail.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish. It is 36 degrees at Verona City Hall with foggy conditions, though it feels like 29 degrees outside. Please be aware that the International Space Station will pass overhead tonight, but it will be invisible to us due to the cloud cover.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T14:06:10.395Z",
+    "updateDate": "2026-12-02T15:04:51.180Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has several updates, including an opening for a fire science intern, tax bills arriving by December 15, and the upcoming Spring Election on April 6.",
+    "mainText": "The City of Verona has several important updates. The Fire Department is hiring a Fire Science Intern, which offers a stipend and tuition reimbursement. Additionally, the city is holding a public information meeting on December 16 regarding the Shuman and Marietta reconstruction project.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T14:06:10.395Z",
+    "updateDate": "2026-12-02T15:04:51.180Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do with live music at Paddy Mac's today, yoga at Insight Wellness today, and trivia at The Bogey Factory tomorrow.",
+    "mainText": "Currently, there are no upcoming local events scheduled for the next 30 days, but we will let you know as soon as that changes.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T14:06:10.395Z",
+    "updateDate": "2026-12-02T15:04:51.180Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 2, officers were dispatched to West End Circle for a domestic disturbance where a 48-year-old man was arrested for battery and disorderly conduct.",
+    "mainText": "In a recent report, on November 2, Verona police responded to a domestic disturbance on West End Circle, resulting in an arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T14:06:10.395Z",
+    "updateDate": "2026-12-02T15:04:51.180Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Caramel Chocolate Pecan, and the restaurant opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day at Culver's is the tasty Caramel Chocolate Pecan. The restaurant is currently closed but will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
