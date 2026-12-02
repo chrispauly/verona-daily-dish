@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T17:05:55.898Z",
+    "updateDate": "2026-12-02T18:07:27.824Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: skies are mainly clear around Verona Area High School with a temperature of 41 degrees that feels like 34. Looking ahead to tonight, the International Space Station will pass overhead, though cloud cover means we won't be able to spot it.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: expect overcast skies and a temperature of 44 degrees near Badger Prairie County Park.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T17:05:55.898Z",
+    "updateDate": "2026-12-02T18:07:27.824Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Verona Fire Department is accepting applications for a Fire Science Intern position through February 7th, featuring housing, tuition reimbursement, and a bi-weekly stipend. Additionally, property tax bills will be mailed by December 15th, with the first installment due to the City Treasurer by January 31st.",
+    "mainText": "The city has a few important updates, including that the Verona Fire Department is hiring a Fire Science Intern, and property tax bills will be arriving in your mail by December 15.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T17:05:55.898Z",
+    "updateDate": "2026-12-02T18:07:27.824Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Local events happening today include Live Music at Paddy Mac's, Yoga at Insight Wellness, and Wednesday Pizza and a Pitcher at Lake Lou-ee. Tomorrow brings Thursday ART House 360, and looking ahead, Hometown Holidays will light up Verona on December 5th.",
+    "mainText": "There is plenty to do in our city, including Live Music at Paddy Mac's, yoga at Insight Wellness, and Wednesday Pizza and a Pitcher at Lake Lou-ee, all happening today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T17:05:55.898Z",
+    "updateDate": "2026-12-02T18:07:27.824Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the weekly police recap, officers responded to a call on November 4th regarding a two-vehicle crash in a parking lot on East Verona Avenue, where a driver with a minor passenger was arrested for O W I.",
+    "mainText": "Regarding public safety, on November 2, officers were dispatched to the 100 block of West End Circle following a report of a domestic disturbance.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T17:05:55.898Z",
+    "updateDate": "2026-12-02T18:07:27.824Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is open until 10 PM today featuring Caramel Chocolate Pecan as the flavor of the day, with Chocolate Heath Crunch coming up tomorrow.",
+    "mainText": "If you are looking for a treat, head over to Culver's today to enjoy the Caramel Chocolate Pecan flavor of the day, as they are open until 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
