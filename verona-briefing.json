@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-02",
-    "updateDate": "2026-12-02T10:05:07.567Z",
+    "updateDate": "2026-12-02T11:05:25.302Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, it is a clear 32 degrees at Verona Community Park, and we are currently under a Third Quarter moon.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: expect a temperature of 35 degrees, which feels like 30, with foggy conditions surrounding Badger Ridge Middle School and a third quarter moon visible overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-02",
-    "updateDate": "2026-12-02T10:05:07.567Z",
+    "updateDate": "2026-12-02T11:05:25.302Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has several updates, including an opening for a Fire Science Intern, tax bill information for 2026, and upcoming notices for the Spring Election on April 6.",
+    "mainText": "City Hall is currently accepting applications for a Fire Science Intern through February 7, 2027. Additionally, residents are reminded that tax bills will be mailed by December 15, with the first installment due by January 31.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-02",
-    "updateDate": "2026-12-02T10:05:07.567Z",
+    "updateDate": "2026-12-02T11:05:25.302Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There are plenty of local happenings, including Live Music at Paddy Mac's, Yoga at Insight Wellness, and Wednesday Pizza and a Pitcher at Lake Lou-ee, all taking place today.",
+    "mainText": "There is plenty to do today, including live music at Paddy Mac's, yoga at Insight Wellness, and the Wednesday Pizza and a Pitcher event at Lake Lou-ee. Tomorrow, you can catch Trivia Night at The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-02",
-    "updateDate": "2026-12-02T10:05:07.567Z",
+    "updateDate": "2026-12-02T11:05:25.302Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from November 2, officers were dispatched to West End Circle where a 48-year-old Verona man was arrested for battery and disorderly conduct.",
+    "mainText": "Regarding recent activity, on November 2, officers were dispatched to West End Circle for a report of a domestic disturbance, resulting in one arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-02",
-    "updateDate": "2026-12-02T10:05:07.567Z",
+    "updateDate": "2026-12-02T11:05:25.302Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can enjoy the Caramel Chocolate Pecan flavor of the day once the doors open today at 10:00 AM.",
+    "mainText": "Today's delicious flavor of the day is Caramel Chocolate Pecan. The Verona location is currently closed but will open today at 10:00 AM to satisfy your cravings.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
