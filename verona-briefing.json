@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-03",
-    "updateDate": "2026-12-03T08:08:33.423Z",
+    "updateDate": "2026-12-03T09:05:27.112Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is 42 degrees at the Military Ridge State Trail with partly cloudy skies, a third quarter moon, and an air quality index of 53.",
+    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: we have overcast skies at Verona City Hall, a temperature of 41 degrees, and an air quality index of 53, all appearing under the third quarter moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-03",
-    "updateDate": "2026-12-03T08:08:33.423Z",
+    "updateDate": "2026-12-03T09:05:27.112Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released important property tax information, noting that bills will be mailed by December 15 and payments can be made online, by mail, or at the drop box located at the City Center.",
+    "mainText": "In city news, the Verona Fire Department is accepting applications for a Fire Science Intern to assist with emergency services until February 7, 2027. Additionally, residents are reminded that 2026 property tax bills will be mailed by December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-03",
-    "updateDate": "2026-12-03T08:08:33.423Z",
+    "updateDate": "2026-12-03T09:05:27.112Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a great lineup ahead, starting with Yoga at Insight Wellness today, ART House 360 events this evening, and Hop Haus Trivia happening tomorrow.",
+    "mainText": "There are currently no events listed on the community calendar for the next month.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-03",
-    "updateDate": "2026-12-03T08:08:33.423Z",
+    "updateDate": "2026-12-03T09:05:27.112Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy update, on November 9, an officer conducted a traffic stop on USH 18/151 where a driver was arrested for a third offence of operating while intoxicated.",
+    "mainText": "On November 6, officers were dispatched to a local business for a report of a driver unconscious in their vehicle, which resulted in an arrest for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-03",
-    "updateDate": "2026-12-03T08:08:33.423Z",
+    "updateDate": "2026-12-03T09:05:27.112Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Treat yourself to today's delicious flavor, Chocolate Heath Crunch. The store will open today at 10:00 AM so be sure to stop by and grab a scoop.",
+    "mainText": "Today's delicious flavor is Chocolate Heath Crunch, and the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
