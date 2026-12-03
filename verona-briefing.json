@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-03",
-    "updateDate": "2026-12-03T21:04:59.388Z",
+    "updateDate": "2026-12-03T22:04:08.538Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: we are looking at overcast skies over Harriet Park with temperatures around 52 degrees.",
+    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: it is 50 degrees with overcast skies at the Military Ridge State Trail.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-03",
-    "updateDate": "2026-12-03T21:04:59.388Z",
+    "updateDate": "2026-12-03T22:04:08.538Z",
     "titleText": "Verona City News",
-    "mainText": "Property tax bills were mailed out on December 3, and you can pay them online, by mail, or in person at City Hall. Also, the Century School Park ice rink opens on December 4 with skate rentals and concessions.",
+    "mainText": "Verona property tax bills were mailed on December 3, and you can pay online or in person at City Hall, while the Century School Park ice rink officially opens on December 4 with rentals and concessions available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-03",
-    "updateDate": "2026-12-03T21:04:59.388Z",
+    "updateDate": "2026-12-03T22:04:08.538Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead with Yoga at Insight Wellness and ART House 360 both happening today. Tomorrow, you can catch live music at Bailey's Run or head to the Hometown Holidays event.",
+    "mainText": "Today, you can check out Yoga at Insight Wellness or ART House 360, while tomorrow offers Hop Haus Trivia, live music at Bailey's Run, and the Hometown Holidays tree-lighting event.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-03",
-    "updateDate": "2026-12-03T21:04:59.388Z",
+    "updateDate": "2026-12-03T22:04:08.538Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, we look back to November 8, when officers responded to a single vehicle crash on South Main Street where a driver was arrested for O W I after their vehicle struck a light pole.",
+    "mainText": "Looking at the weekly report, on November 6, police responded to a business on West Verona Avenue where a woman was arrested for O W I after being found unconscious in her vehicle.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-03",
-    "updateDate": "2026-12-03T21:04:59.388Z",
+    "updateDate": "2026-12-03T22:04:08.538Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Chocolate Heath Crunch. The store is currently open and will remain open until 10 PM tonight, so there is plenty of time to stop by for a treat.",
+    "mainText": "Today's flavor is the delicious Chocolate Heath Crunch, and with the store open until 10 PM, there is plenty of time to head over and enjoy a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
