@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-03",
-    "updateDate": "2026-12-03T09:05:27.112Z",
+    "updateDate": "2026-12-03T10:05:25.575Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: we have overcast skies at Verona City Hall, a temperature of 41 degrees, and an air quality index of 53, all appearing under the third quarter moon.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: it is 42 degrees with overcast skies near Reddan Soccer Park, and we have a third quarter moon in the sky.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-03",
-    "updateDate": "2026-12-03T09:05:27.112Z",
+    "updateDate": "2026-12-03T10:05:25.575Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Verona Fire Department is accepting applications for a Fire Science Intern to assist with emergency services until February 7, 2027. Additionally, residents are reminded that 2026 property tax bills will be mailed by December 15.",
+    "mainText": "In city news, the Verona Fire Department is currently accepting applications for a fire science intern who will receive tuition reimbursement and housing, with a deadline of February 7, 2027. Also, please note that property tax bills will be mailed out no later than December 15.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-03",
-    "updateDate": "2026-12-03T09:05:27.112Z",
+    "updateDate": "2026-12-03T10:05:25.575Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There are currently no events listed on the community calendar for the next month.",
+    "mainText": "We have a great lineup ahead. Today you can enjoy Yoga at Insight Wellness or check out the ART House 360 events. Tomorrow, look forward to live music at Bailey's Run Vineyard and the Hometown Holidays celebration with tree lighting and ice skating.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-03",
-    "updateDate": "2026-12-03T09:05:27.112Z",
+    "updateDate": "2026-12-03T10:05:25.575Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 6, officers were dispatched to a local business for a report of a driver unconscious in their vehicle, which resulted in an arrest for O W I.",
+    "mainText": "In a noteworthy update from the police department, on November 4, a two-vehicle crash in a business parking lot on East Verona Avenue resulted in an arrest for O W I involving a driver who had a child passenger.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-03",
-    "updateDate": "2026-12-03T09:05:27.112Z",
+    "updateDate": "2026-12-03T10:05:25.575Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Chocolate Heath Crunch, and the store opens today at 10:00 AM.",
+    "mainText": "It is a great day for a treat as today's flavor of the day is Chocolate Heath Crunch, and the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
