@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-03",
-    "updateDate": "2026-12-03T17:06:13.622Z",
+    "updateDate": "2026-12-03T18:06:17.314Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish. Over at Fireman's Park, it is currently 51 degrees with overcast skies.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. Expect overcast skies near Harriet Park with a temperature of 53 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-03",
-    "updateDate": "2026-12-03T17:06:13.622Z",
+    "updateDate": "2026-12-03T18:06:17.314Z",
     "titleText": "Verona City News",
-    "mainText": "In city affairs, the latest update is: 2026 Property Tax Bills.",
+    "mainText": "Property tax bills were mailed today and must be received at City Hall by December 31st for 2026 processing. Also, the Verona Fire Department is hiring a Fire Science Intern with applications open through February 7th.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-03",
-    "updateDate": "2026-12-03T17:06:13.622Z",
+    "updateDate": "2026-12-03T18:06:17.314Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
+    "mainText": "For local events, you can participate in Yoga at Insight Wellness today, ART House 360 Thursday Nights today, or Hop Haus Trivia today. Tomorrow features live music at Bailey's Run Vineyard and Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-03",
-    "updateDate": "2026-12-03T17:06:13.622Z",
+    "updateDate": "2026-12-03T18:06:17.314Z",
     "titleText": "Verona Police Report",
-    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
+    "mainText": "In police news, on Sunday, November 8th, officers responded to a single-vehicle crash on South Main Street where a car struck a curb and light pole before catching fire, resulting in an O W I arrest.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-03",
-    "updateDate": "2026-12-03T17:06:13.622Z",
+    "updateDate": "2026-12-03T18:06:17.314Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "We sign off with today's Culver's Flavor of the Day: Chocolate Heath Crunch. The restaurant is open until 10:00 PM.",
+    "mainText": "Culver's is currently open until 10:00 PM today. Stop in to enjoy today's flavor, Chocolate Heath Crunch, or look out for Chocolate Covered Strawberry tomorrow.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
