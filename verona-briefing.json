@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-04",
-    "updateDate": "2026-12-04T16:04:21.558Z",
+    "updateDate": "2026-12-04T17:03:41.433Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: we are seeing foggy conditions around the Military Ridge State Trail with a moderate air quality alert. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 50 degrees with foggy conditions by Fireman Park and an air quality index of 52. While the ISS passes overhead tonight, you will not be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-04",
-    "updateDate": "2026-12-04T16:04:21.558Z",
+    "updateDate": "2026-12-04T17:03:41.433Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park ice rink officially opens for the season today through March 1, featuring skate rentals and fire pits. Also, the 2026 property tax bills were mailed on December 3, and you can handle those payments online or at City Hall.",
+    "mainText": "City residents should be aware that 2026 property tax bills were mailed out on December 3, and the ice rink at Century School Park is opening today for the winter season with various hours and rental options available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-04",
-    "updateDate": "2026-12-04T16:04:21.558Z",
+    "updateDate": "2026-12-04T17:03:41.433Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a packed schedule with live music at Bailey's Run today, plus the exciting Hometown Holidays event happening tomorrow, which includes the tree-lighting ceremony and ice skating.",
+    "mainText": "We have a busy schedule with live music today at Baileys Run Vineyard, Hometown Holidays including tree-lighting tomorrow, and various trivia nights starting next Tuesday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-04",
-    "updateDate": "2026-12-04T16:04:21.558Z",
+    "updateDate": "2026-12-04T17:03:41.433Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on November 2, officers responded to a residence where a 48-year-old man was arrested for battery and disorderly conduct.",
+    "mainText": "Regarding local safety, on November 6, officers responded to a business on West Verona Avenue where a woman was found in a vehicle and subsequently arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-04",
-    "updateDate": "2026-12-04T16:04:21.558Z",
+    "updateDate": "2026-12-04T17:03:41.433Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can enjoy today's delicious flavor, Chocolate Covered Strawberry, as the store is currently open until their closing time of 10:30 PM.",
+    "mainText": "Today's flavor of the day is Chocolate Covered Strawberry, and since the restaurant is open, you have plenty of time to stop by before they close at 10:30 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
