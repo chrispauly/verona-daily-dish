@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-04",
-    "updateDate": "2026-12-04T13:04:08.524Z",
+    "updateDate": "2026-12-04T14:03:58.911Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: it is 48 degrees with moderate rain near Verona Area High School and a moderate air quality index of 53, while the moon phase is currently a waning crescent.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: it is 49 degrees and overcast near the Verona Public Library with a moderate air quality index of 53.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-04",
-    "updateDate": "2026-12-04T13:04:08.524Z",
+    "updateDate": "2026-12-04T14:03:58.911Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink opens today for the season with rentals and fire pits available, and residents are reminded that 2026 property tax bills were mailed on December 3.",
+    "mainText": "Residents should note that 2026 property tax bills were mailed out on December 3, and the city ice rink at Century School Park opens for the season today through March 1.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-04",
-    "updateDate": "2026-12-04T13:04:08.524Z",
+    "updateDate": "2026-12-04T14:03:58.911Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "You can catch live music at Bailey's Run Vineyard today, and don't miss the Hometown Holidays celebration taking place tomorrow featuring the annual tree lighting.",
+    "mainText": "You can catch live music at Bailey's Run today, and join the community for the Hometown Holidays tree-lighting and festivities taking place tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-04",
-    "updateDate": "2026-12-04T13:04:08.524Z",
+    "updateDate": "2026-12-04T14:03:58.911Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local public safety, an incident on November 6 involved an officer responding to a business where a driver was arrested for operating while intoxicated.",
+    "mainText": "In our weekly police report, on November 2, officers responded to a domestic disturbance on West End Circle that resulted in an arrest for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-04",
-    "updateDate": "2026-12-04T13:04:08.524Z",
+    "updateDate": "2026-12-04T14:03:58.911Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is currently closed, but they open today at 10:00 AM so you can enjoy today's flavor of the day, which is Chocolate Covered Strawberry.",
+    "mainText": "Today's flavor at Culver's is the delectable Caramel Fudge Cookie Dough, and the restaurant opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
