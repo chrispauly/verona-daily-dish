@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-05",
-    "updateDate": "2026-12-05T19:03:33.272Z",
+    "updateDate": "2026-12-05T20:03:46.840Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have overcast skies at Verona City Hall and a temperature of 45 degrees, which feels more like 38.",
+    "mainText": "Hello, Verona! At 2 PM, we have overcast skies at Verona Area High School with temperatures hovering around 44 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-05",
-    "updateDate": "2026-12-05T19:03:33.272Z",
+    "updateDate": "2026-12-05T20:03:46.840Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall reminds residents that 2026 property tax bills were mailed on December 3; you can pay online, by mail, or at the City Hall drop boxes. Additionally, the Century School Park ice rink officially opens today for the winter season.",
+    "mainText": "Verona property tax bills for 2026 were mailed December 3, and you can pay them online, by mail, or at the 24/7 drop boxes at City Hall through December 31.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-05",
-    "updateDate": "2026-12-05T19:03:33.272Z",
+    "updateDate": "2026-12-05T20:03:46.840Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community, starting with Hometown Holidays happening today, followed by live music at Lake Lou-ee tomorrow, and yoga classes at Insight Wellness on December 7.",
+    "mainText": "Celebrate today with Hometown Holidays featuring tree-lighting and ice skating, plus enjoy live music at Bailey's Run and Paddy Mac's, with more music continuing at Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-05",
-    "updateDate": "2026-12-05T19:03:33.272Z",
+    "updateDate": "2026-12-05T20:03:46.840Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 6, police responded to a business on West Verona Avenue where they found a woman unconscious in a vehicle, eventually arresting her for O W I after assistance from the fire department.",
+    "mainText": "On November 9, an officer stopped a vehicle for unsafe operation, resulting in the driver being arrested for an O W I third offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-05",
-    "updateDate": "2026-12-05T19:03:33.272Z",
+    "updateDate": "2026-12-05T20:03:46.840Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today was a great day for Caramel Fudge Cookie Dough, but since the restaurant is now closed for the evening, make sure to visit tomorrow starting at 10:00 AM to enjoy the new flavor of the day, Chocolate Volcano.",
+    "mainText": "It is a great day for a treat, so head over to Culver's for today's flavor, Mint Explosion, while they are open until 10:30 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
