@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-05",
-    "updateDate": "2026-12-05T14:04:04.068Z",
+    "updateDate": "2026-12-05T15:03:38.791Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: expect overcast skies with a temperature of 46 degrees at the Verona Area High School, though it feels a bit cooler at 40 degrees.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: expect overcast skies and 45 degrees as you head out to Verona Community Park, with a waning crescent moon overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-05",
-    "updateDate": "2026-12-05T14:04:04.068Z",
+    "updateDate": "2026-12-05T15:03:38.791Z",
     "titleText": "Verona City News",
-    "mainText": "Property tax bills have been mailed out as of December 3, with several payment options available at City Hall including drop boxes and online portals. Additionally, the city is reminding residents that the police department is available for non-emergency inquiries at their Lincoln Street office.",
+    "mainText": "The city has officially mailed the 2026 property tax bills as of December 3, and residents can pay online, by mail, or in person at City Hall, while the Century School Park ice rink is also now open for the season.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-05",
-    "updateDate": "2026-12-05T14:04:04.068Z",
+    "updateDate": "2026-12-05T15:03:38.791Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "The seasonal opening of the Century School Park ice rink is set for December 4, offering skating, rentals, and concessions through March 1.",
+    "mainText": "Today is packed with fun including the annual Hometown Holidays tree lighting and ice skating, plus live music performances happening today at both Bailey's Run and Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-05",
-    "updateDate": "2026-12-05T14:04:04.068Z",
+    "updateDate": "2026-12-05T15:03:38.791Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident on November 9, an officer pulled over a driver for erratic behavior on the highway, resulting in an arrest for O W I, third offence.",
+    "mainText": "On November 6, Verona police responded to a call regarding a driver slumped over at a local business, which resulted in an arrest for O W I after first responders safely accessed the vehicle.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-05",
-    "updateDate": "2026-12-05T14:04:04.068Z",
+    "updateDate": "2026-12-05T15:03:38.791Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is Mint Explosion, a perfect choice for the season. The store opens today at 10:00 AM and will be serving until 10:30 PM.",
+    "mainText": "The flavor of the day is the delicious Really Reese's, and the restaurant is currently closed but will open today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
