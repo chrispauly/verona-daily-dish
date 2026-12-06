@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-06",
-    "updateDate": "2026-12-06T13:04:17.193Z",
+    "updateDate": "2026-12-06T14:03:30.881Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: the temperature is 43 degrees with a feels-like of 37 under foggy conditions near Verona City Hall, and we are currently seeing a waning crescent moon.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we have foggy conditions with a temperature of 43 degrees near Badger Prairie County Park.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-06",
-    "updateDate": "2026-12-06T13:04:17.193Z",
+    "updateDate": "2026-12-06T14:03:30.881Z",
     "titleText": "Verona City News",
-    "mainText": "Our city news desk is clear today with no new important emails or articles to report to the community.",
+    "mainText": "The Century School Park ice rink is officially opening for the season today and will run through March 1, featuring skate rentals and fire pits. Additionally, the Verona Police Department remains open on Lincoln Street for non-emergency services Monday through Friday.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-06",
-    "updateDate": "2026-12-06T13:04:17.193Z",
+    "updateDate": "2026-12-06T14:03:30.881Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For your weekend planning, we have live music happening today at Bailey's Run, and tomorrow you can catch music at Wisconsin Brewing Company or check out a yoga session at Insight Wellness.",
+    "mainText": "We have a packed schedule starting with live music at Bailey is Run today and music at Wisconsin Brewing Company tomorrow. Plus, don't forget about various trivia nights hitting the local breweries starting this Tuesday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-06",
-    "updateDate": "2026-12-06T13:04:17.193Z",
+    "updateDate": "2026-12-06T14:03:30.881Z",
     "titleText": "Verona Police Report",
-    "mainText": "There were no reported incidents from the Verona Police Department to share in this week's update.",
+    "mainText": "In a noteworthy call from November 6, officers responded to a business on West Verona Avenue where a woman was found unresponsive in her vehicle, which led to an O W I arrest after emergency personnel gained access.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-06",
-    "updateDate": "2026-12-06T13:04:17.193Z",
+    "updateDate": "2026-12-06T14:03:30.881Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor at Culver's of Verona is Caramel Cashew, and the store will be ready to serve you when it opens today at 10:00 AM.",
+    "mainText": "You can treat yourself to today's flavor, Caramel Cashew, as the Verona location opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
