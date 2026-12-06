@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-06",
-    "updateDate": "2026-12-06T17:03:29.054Z",
+    "updateDate": "2026-12-06T18:04:16.222Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 43 degrees with light rain near the Verona Area High School, under the Waning Crescent moon phase.",
+    "mainText": "Hello, Verona! At 12 PM, we are looking at 42 degrees with moderate rain falling over Harriet Park.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-06",
-    "updateDate": "2026-12-06T17:03:29.054Z",
+    "updateDate": "2026-12-06T18:04:16.222Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink is officially opening for the season on December 4, offering skating, rentals, and fire pits through March 1, with admission starting at two dollars for residents.",
+    "mainText": "The city has announced that the chilled ice rink at Century School Park will be open from December 4 through March 1, featuring skate rentals and concessions. Also, the police department reminds residents that the tip hotline should not be used for crimes in progress.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-06",
-    "updateDate": "2026-12-06T17:03:29.054Z",
+    "updateDate": "2026-12-06T18:04:16.222Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can enjoy live music at Bailey's Run, while tomorrow offers yoga at Insight Wellness. Next week is packed with fun, including trivia at Hop Haus, Paddy Mac's, and the Wisconsin Brewing Company on Tuesday.",
+    "mainText": "There is plenty to do, including live music at Bailey's Run Vineyard today and a yoga session at Insight Wellness tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-06",
-    "updateDate": "2026-12-06T17:03:29.054Z",
+    "updateDate": "2026-12-06T18:04:16.222Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding recent enforcement activity, on November 4, a two-vehicle crash occurred in a parking lot on East Verona Avenue, resulting in an arrest for O W I with a minor child in the vehicle.",
+    "mainText": "In a report from November 2, officers responded to a domestic disturbance on West End Circle which resulted in the arrest of a 48-year-old man for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-06",
-    "updateDate": "2026-12-06T17:03:29.054Z",
+    "updateDate": "2026-12-06T18:04:16.222Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Caramel Cashew. The store is currently open and will be serving guests until 10:00 PM this evening.",
+    "mainText": "You can enjoy the Caramel Cashew flavor of the day while the store is currently open until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
