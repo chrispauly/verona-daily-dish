@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-06",
-    "updateDate": "2026-12-06T15:03:33.975Z",
+    "updateDate": "2026-12-06T16:03:34.321Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: it is 43 degrees with overcast skies near Badger Ridge Middle School.",
+    "mainText": "Hello, Verona! At 10 AM, we are seeing a moderate drizzle near Harriet Park with temperatures at 43 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-06",
-    "updateDate": "2026-12-06T15:03:33.975Z",
+    "updateDate": "2026-12-06T16:03:34.321Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Police Department at 111 Lincoln Street is available Monday through Friday from 8 AM to 8 PM for administrative matters, though residents should dial 911 for all crimes in progress. Additionally, the Century School Park ice rink is set to open for the season on December 4, offering skating, rentals, and fire pits.",
+    "mainText": "City Hall reminds residents that the ice rink at Century School Park is officially open for the season, offering skate rentals and fire pits from December 4 through March 1. Additionally, the Verona Police Department remains available for non-emergency inquiries at their Lincoln Street office between 8 a.m. and 8 p.m. on weekdays.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-06",
-    "updateDate": "2026-12-06T15:03:33.975Z",
+    "updateDate": "2026-12-06T16:03:34.321Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town, starting with live music at Bailey's Run today. Tomorrow, you can check out Yoga at Insight Wellness. Looking ahead to next week, there are several trivia options, including Hop Haus and Lake Lou-ee on December 9.",
+    "mainText": "We have plenty of fun ahead, starting with live music at Bailey's Run today and Yoga at Insight Wellness happening tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-06",
-    "updateDate": "2026-12-06T15:03:33.975Z",
+    "updateDate": "2026-12-06T16:03:34.321Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly recap, on November 2, officers were dispatched to the 100 block of West End Circle regarding a domestic disturbance, leading to the arrest of a 48-year-old man for battery and disorderly conduct.",
+    "mainText": "On November 3, officers responded to a domestic disturbance on Prairie Way Boulevard where a 31-year-old man was arrested for intimidation of a victim and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-06",
-    "updateDate": "2026-12-06T15:03:33.975Z",
+    "updateDate": "2026-12-06T16:03:34.321Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are craving something sweet, today's flavor of the day is Caramel Cashew. The store opens today at 10:00 AM, so be sure to stop by.",
+    "mainText": "Treat yourself to today's delicious Caramel Cashew flavor at Culver's, which is currently open and serving until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
