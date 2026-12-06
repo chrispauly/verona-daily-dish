@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-06",
-    "updateDate": "2026-12-06T00:10:17.045Z",
+    "updateDate": "2026-12-06T01:03:40.248Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are 44 degrees with overcast skies near Reddan Soccer Park under a Waning Crescent moon phase. The overnight low will hit 44 degrees with rain predicted.",
+    "mainText": "Hello, Verona! At 7 PM, we are seeing 44 degrees under overcast skies near Verona Area High School with a waning crescent moon; look for an overnight low of 43 with rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-06",
-    "updateDate": "2026-12-06T00:10:17.045Z",
+    "updateDate": "2026-12-06T01:03:40.248Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall reminds residents that 2026 property tax bills were mailed on December 3, and payments can be dropped off at City Hall or made online. Also, the Century School Park ice rink is officially open for the season, with hours running until March 1.",
+    "mainText": "The 2026 property tax bills were mailed on December 3. Payments can be made via drop box at City Hall, by mail, or in person, with a deadline to be received by December 31 for 2026 processing.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-06",
-    "updateDate": "2026-12-06T00:10:17.045Z",
+    "updateDate": "2026-12-06T01:03:40.248Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today is packed with fun for Hometown Holidays, which includes a tree lighting and ice skating. Additionally, there is live music happening today at both Bailey's Run and Paddy Mac's.",
+    "mainText": "Hometown Holidays is happening today, and you can also catch live music at Bailey's Run Vineyard today or at Paddy Mac's today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-06",
-    "updateDate": "2026-12-06T00:10:17.045Z",
+    "updateDate": "2026-12-06T01:03:40.248Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a recent police report from November 4, a two-vehicle crash in a business parking lot on East Verona Avenue resulted in a 34-year-old woman being arrested for O W I.",
+    "mainText": "Regarding recent enforcement, on November 2, officers responded to a residence on West End Circle where a 48-year-old man was arrested for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-06",
-    "updateDate": "2026-12-06T00:10:17.045Z",
+    "updateDate": "2026-12-06T01:03:40.248Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Mint Explosion. The store is currently open until 10:30 PM tonight, so there is plenty of time to stop by for a scoop.",
+    "mainText": "Today's flavor of the day is Mint Explosion. The restaurant is currently open and will be serving until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
