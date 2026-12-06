@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-06",
-    "updateDate": "2026-12-06T02:05:44.496Z",
+    "updateDate": "2026-12-06T03:05:22.438Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish. We have overcast skies at the Military Ridge State Trail with temperatures sitting at 44 degrees. Expect a low of 44 degrees tonight with rain in the forecast.",
+    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish: conditions are foggy near Verona Community Park with a temperature of 43 degrees. We are under a Waning Crescent moon, and you should be prepared for rain overnight as temperatures hit a low of 43 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-06",
-    "updateDate": "2026-12-06T02:05:44.496Z",
+    "updateDate": "2026-12-06T03:05:22.438Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park ice rink is now open for the season with rentals and fire pits available. Additionally, 2026 property tax bills were mailed out December 3 and payments can be made in person, by mail, or through the 24/7 drop box at City Hall.",
+    "mainText": "City residents should note that 2026 property tax bills were mailed on December 3, and payments are due at City Hall by December 31 to be processed this year. Additionally, the Century School Park ice rink has opened for the season, offering skate rentals and concessions through March 1.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-06",
-    "updateDate": "2026-12-06T02:05:44.496Z",
+    "updateDate": "2026-12-06T03:05:22.438Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a packed schedule starting with Hometown Holidays today, which features the annual tree lighting and ice skating. Looking ahead, you can catch live music at Bailey's Run Vineyard today, and don't forget trivia nights starting next week on December 9 at Hop Haus, Lake Lou-ee, and Paddy Mac's.",
+    "mainText": "We have a busy schedule starting with Hometown Holidays today, followed by live music at Lake Lou-ee tomorrow. Looking ahead, you can join trivia nights at Hop Haus and Paddy Mac's next Tuesday, or check out Yoga at Insight Wellness this Sunday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-06",
-    "updateDate": "2026-12-06T02:05:44.496Z",
+    "updateDate": "2026-12-06T03:05:22.438Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the police report, on November 3, a domestic disturbance was reported on Prairie Way Boulevard resulting in the arrest of a 31-year-old Verona man.",
+    "mainText": "In our weekly report, on November 6, officers responded to a business on West Verona Avenue where a woman was found unresponsive in a vehicle, resulting in an arrest for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-06",
-    "updateDate": "2026-12-06T02:05:44.496Z",
+    "updateDate": "2026-12-06T03:05:22.438Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great evening to visit Culver's as they are open until 10:30 PM, and you can enjoy today's delicious Mint Explosion flavor.",
+    "mainText": "If you are craving something sweet, today's flavor is Mint Explosion. Culver's is currently open and will be serving until 10:30 PM tonight, so stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
