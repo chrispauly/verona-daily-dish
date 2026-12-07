@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T12:05:58.000Z",
+    "updateDate": "2026-12-07T13:05:07.891Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish. We are looking at clear skies at Reddan Soccer Park with a temperature of 31 degrees and a waning crescent moon overhead.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. We have clear skies and a waning crescent moon visible near Badger Prairie County Park, with temperatures at 31 degrees and a wind chill of 22 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T12:05:58.000Z",
+    "updateDate": "2026-12-07T13:05:07.891Z",
     "titleText": "Verona City News",
-    "mainText": "For city news, the Verona Police Department, led by Chief Dave Dresser, is located at 111 Lincoln Street and is available for assistance on weekdays. Additionally, the city maintains updated information on all enforcement activity and police reports online.",
+    "mainText": "In city updates, administrative services and official contacts for Chief Dave Dresser and the Verona Police Department remain available at the public safety facility on Lincoln Street.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T12:05:58.000Z",
+    "updateDate": "2026-12-07T13:05:07.891Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community. Join Yoga at Insight Wellness today. Tomorrow, trivia fans have many options including sessions at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "For community happenings, Yoga at Insight Wellness is taking place today. Looking ahead to tomorrow, local spots will host trivia, including Hop Haus Brewing and Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T12:05:58.000Z",
+    "updateDate": "2026-12-07T13:05:07.891Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at recent reports, on November 2, officers were dispatched to West End Circle where a 48-year-old man was arrested following a domestic disturbance.",
+    "mainText": "In the weekly police recap, on Monday, November 9th, an officer stopped a drastically swerving vehicle on Highway 18 151 and arrested the driver for an O W I third offence.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T12:05:58.000Z",
+    "updateDate": "2026-12-07T13:05:07.891Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor at Culver's is OREO Cookie Overload. The store will open today at 10:00 AM and remain open until 10:00 PM.",
+    "mainText": "Stopping by Culver's today? Today's flavor of the day is OREO Cookie Overload, and the restaurant opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
