@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T18:10:23.225Z",
+    "updateDate": "2026-12-07T19:05:29.071Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. Over at Badger Ridge Middle School, it is currently 37 degrees with clear skies.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: skies are clear near Verona Area High School, with a crisp temperature of 38 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T18:10:23.225Z",
+    "updateDate": "2026-12-07T19:05:29.071Z",
     "titleText": "Verona City News",
-    "mainText": "In city affairs, the latest update is: Century School Park Ice Rink.",
+    "mainText": "Century School Park is open for skating through March 1st with varying hours, and the Verona Senior Center is currently seeking volunteer drivers for medical rides to support local programs.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T18:10:23.225Z",
+    "updateDate": "2026-12-07T19:05:29.071Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
+    "mainText": "You can catch a session of Yoga at Insight Wellness today, followed by a busy Tuesday tomorrow featuring trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T18:10:23.225Z",
+    "updateDate": "2026-12-07T19:05:29.071Z",
     "titleText": "Verona Police Report",
-    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
+    "mainText": "In our weekly look at noteworthy calls, on December 4, officers responded to a disturbance at a residence on Berkley Road, resulting in an arrest for disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T18:10:23.225Z",
+    "updateDate": "2026-12-07T19:05:29.071Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "We sign off with today's Culver's Flavor of the Day: Mint Explosion. The restaurant is open until 11:00 PM.",
+    "mainText": "You can enjoy today's delicious OREO Cookie Overload flavor until the store closes at 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
