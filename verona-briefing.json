@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T22:04:15.175Z",
+    "updateDate": "2026-12-07T23:03:37.125Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: current temperatures are holding at 37 degrees at Harriet Park with clear skies, and we are under a new moon phase.",
+    "mainText": "Hello, Verona! At 5 PM, the temperature is 34 degrees under clear skies at Verona City Hall, with a New Moon phase, an overnight low of 31 degrees, and no rain expected tonight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T22:04:15.175Z",
+    "updateDate": "2026-12-07T23:03:37.125Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that the ice rink at Century School Park opens this Friday. Additionally, the Senior Center is seeking volunteer drivers for medical rides.",
+    "mainText": "The City of Verona has announced that the Century School Park Ice Rink is open for the 2026-2027 season, while the Senior Center is currently looking for volunteer drivers for medical rides.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T22:04:15.175Z",
+    "updateDate": "2026-12-07T23:03:37.125Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "You can catch Yoga at Insight Wellness today. Looking ahead to tomorrow, there are plenty of options including trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
+    "mainText": "Join us today for Yoga at Insight Wellness, followed by a busy day of trivia tomorrow at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T22:04:15.175Z",
+    "updateDate": "2026-12-07T23:03:37.125Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on November 29, a local girl was cited for a hit-and-run and obstruction after an investigation contradicted her initial report regarding a collision with a parked vehicle.",
+    "mainText": "Looking at the weekly police report, on December 2, officers responded to a construction lift that overturned on the ramp to Highway 18 and 151 after the load was not properly secured.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T22:04:15.175Z",
+    "updateDate": "2026-12-07T23:03:37.125Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor at Culver's is OREO Cookie Overload. The shop is currently open, so make sure to stop by before they close for the night at 10:00 PM.",
+    "mainText": "The Culver's flavor of the day is OREO Cookie Overload, and with the store remaining open until 10 PM tonight, you have plenty of time to stop by for a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
