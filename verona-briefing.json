@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T17:03:59.833Z",
+    "updateDate": "2026-12-07T18:10:23.225Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: expect clear skies near Verona Area High School with temperatures currently at 35 degrees and a real-feel of 27 degrees.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. Over at Badger Ridge Middle School, it is currently 37 degrees with clear skies.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T17:03:59.833Z",
+    "updateDate": "2026-12-07T18:10:23.225Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona released its weekly summary of calls for service from late November through early December, giving residents a snapshot of municipal public safety activity.",
+    "mainText": "In city affairs, the latest update is: Century School Park Ice Rink.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T17:03:59.833Z",
+    "updateDate": "2026-12-07T18:10:23.225Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking for local activities? You can stretch and relax with Yoga at Insight Wellness happening today, or catch trivia tomorrow night at Hop Haus Brewing Company.",
+    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T17:03:59.833Z",
+    "updateDate": "2026-12-07T18:10:23.225Z",
     "titleText": "Verona Police Report",
-    "mainText": "In noteworthy law enforcement news, on Wednesday, officers responded to the Highway 18 151 on-ramp after a towed construction lift caused a trailer to overturn, resulting in temporary ramp closures.",
+    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T17:03:59.833Z",
+    "updateDate": "2026-12-07T18:10:23.225Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are craving a sweet treat, Culver's is currently open until 10 PM today, featuring their delicious OREO Cookie Overload as today's flavor of the day.",
+    "mainText": "We sign off with today's Culver's Flavor of the Day: Mint Explosion. The restaurant is open until 11:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "Local Fallback Template"
   }
 ]
