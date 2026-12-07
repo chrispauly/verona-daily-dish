@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T06:09:17.852Z",
+    "updateDate": "2026-12-07T07:07:09.921Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 32 degrees with clear skies by Verona City Hall and a waning crescent moon in the sky.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: it is 31 degrees at Fireman's Park under clear skies and a waning crescent moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T06:09:17.852Z",
+    "updateDate": "2026-12-07T07:07:09.921Z",
     "titleText": "Verona City News",
-    "mainText": "If you are looking for city resources, the Verona Police Department office at 111 Lincoln Street is open Monday through Friday to assist with reports and inquiries, while their non-emergency line is available for general concerns.",
+    "mainText": "The Verona Police Department reminds residents that their main office at 111 Lincoln Street is open Monday through Friday, 8 AM to 8 PM, for non-emergency administrative needs.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T06:09:17.852Z",
+    "updateDate": "2026-12-07T07:07:09.921Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule ahead, starting with Yoga at Insight Wellness today. Tomorrow, you can test your knowledge at trivia events at Hop Haus, Lake Lou-ee, or Paddy Mac's, plus enjoy live music at Paddy Mac's.",
+    "mainText": "Today you can catch Yoga at Insight Wellness. Tomorrow, the town heats up with trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T06:09:17.852Z",
+    "updateDate": "2026-12-07T07:07:09.921Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local activity, on November 4, officers responded to a two-vehicle crash in a business parking lot where one driver was arrested for O W I with a minor passenger in the vehicle.",
+    "mainText": "In our weekly look back, on November 2, officers were dispatched to the 100 block of West End Circle where they arrested a 48-year-old man for battery and disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T06:09:17.852Z",
+    "updateDate": "2026-12-07T07:07:09.921Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Caramel Cashew. Please note that the store is currently closed, but it will open today at 10:00 AM.",
+    "mainText": "You can look forward to OREO Cookie Overload as our flavor of the day, and please note that Culver's opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
