@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T04:05:44.400Z",
+    "updateDate": "2026-12-07T05:05:26.121Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, we have clear conditions near Badger Prairie County Park under a Waning Crescent moon, with an overnight low of 31 degrees and no rain predicted.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: current temperatures are holding at 32 degrees under clear skies near Badger Ridge Middle School, and we are expecting an overnight low of 31 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T04:05:44.400Z",
+    "updateDate": "2026-12-07T05:05:26.121Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Police Department at 111 Lincoln Street is available for non-emergency assistance during their weekday business hours, while the City Hall office can be reached at 608-845-6495.",
+    "mainText": "The Verona Police Department reminds citizens that their main office is located at 111 Lincoln Street, and you can reach their administrative team during weekday business hours for city-related inquiries.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T04:05:44.400Z",
+    "updateDate": "2026-12-07T05:05:26.121Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule including live music today at Bailey's Run Vineyard, followed by live music at Wisconsin Brewing Company tomorrow, and various trivia nights starting December 9th.",
+    "mainText": "We have plenty to look forward to, including Yoga at Insight Wellness happening tomorrow, followed by a full schedule of trivia nights and live music at local favorites like Hop Haus, Lake Lou-ee, and Paddy Mac's starting next Tuesday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T04:05:44.400Z",
+    "updateDate": "2026-12-07T05:05:26.121Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly report, on November 8th, a driver was arrested for O W I after a single-vehicle crash on South Main Street where their vehicle struck a tree and caught fire.",
+    "mainText": "For our weekly report, on November 4, a two-vehicle crash occurred in a parking lot on East Verona Avenue, which resulted in a 34-year-old woman being arrested for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T04:05:44.400Z",
+    "updateDate": "2026-12-07T05:05:26.121Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "We hope you enjoyed today's flavor of Caramel Cashew, but since the store is closed for the night, be sure to stop by tomorrow when they open at 10:00 AM to try the OREO Cookie Overload.",
+    "mainText": "Today's delicious flavor was Caramel Cashew, but since the restaurant is now closed for the night, please join us tomorrow morning at 10:00 AM when we will be serving up OREO Cookie Overload.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
