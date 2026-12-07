@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-07",
-    "updateDate": "2026-12-07T15:04:10.590Z",
+    "updateDate": "2026-12-07T16:04:24.340Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: we have clear skies across the area with temperatures at 32 degrees, feeling like 22 degrees near Verona Community Park under a New Moon phase.",
+    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish. Clear skies shine over Reddan Soccer Park with a current temperature of 33 degrees, feeling like 24 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-07",
-    "updateDate": "2026-12-07T15:04:10.590Z",
+    "updateDate": "2026-12-07T16:04:24.340Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Verona Police Department, led by Chief Dave Dresser at 111 Lincoln Street, reminds community members of regular office hours from 8 AM to 8 PM Monday through Friday, along with direct non-emergency and tip hotline contacts.",
+    "mainText": "The Verona Police Department posted its weekly report summarizing calls handled between November 29th and December 5th, including traffic enforcement, disturbances, and citizen assistance calls.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-07",
-    "updateDate": "2026-12-07T15:04:10.590Z",
+    "updateDate": "2026-12-07T16:04:24.340Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking at local events, you can drop in for Yoga at Insight Wellness today, or test your knowledge tomorrow with trivia at Hop Haus Brewing Company and Lake Lou-ee.",
+    "mainText": "For local events, you can drop in for Yoga at Insight Wellness today. Tomorrow features several options including Hop Haus Trivia, Quizmasters Trivia at Lake Lou-ee, and Dream Day Trivia at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-07",
-    "updateDate": "2026-12-07T15:04:10.590Z",
+    "updateDate": "2026-12-07T16:04:24.340Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on Tuesday, November 4th, officers investigated a two-vehicle parking lot crash on East Verona Avenue, resulting in the arrest of a 34-year-old woman for O W I with a minor passenger.",
+    "mainText": "On Saturday, December 5th, officers responded to a single-vehicle hit-and-run on East Verona Avenue near Keenan Court where a traffic sign was damaged by a suspected blue Subaru.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-07",
-    "updateDate": "2026-12-07T15:04:10.590Z",
+    "updateDate": "2026-12-07T16:04:24.340Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Over at Culver's, doors open today at 10:00 AM with today's flavor of the day being OREO Cookie Overload.",
+    "mainText": "Culver's is open today until 10:00 PM serving today's Flavor of the Day, OREO Cookie Overload, before switching to Georgia Peach tomorrow.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.5-flash"
   }
