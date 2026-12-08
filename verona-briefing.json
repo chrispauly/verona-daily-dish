@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-08",
-    "updateDate": "2026-12-08T09:04:42.201Z",
+    "updateDate": "2026-12-08T10:04:10.589Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish. It is a clear 32 degrees at the Military Ridge State Trail under a new moon.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: we are looking at clear skies with a temperature of 32 degrees at Verona Community Park, and we are currently under a new moon phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-08",
-    "updateDate": "2026-12-08T09:04:42.201Z",
+    "updateDate": "2026-12-08T10:04:10.589Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona announced the Century School Park Ice Rink opens this Friday with rentals and concessions available, and the Senior Center is seeking volunteer drivers for medical rides.",
+    "mainText": "The City of Verona has announced that the Century School Park Ice Rink on West Verona Avenue opens for the season on December 4, offering skating, concessions, and fire pits. Additionally, the Senior Center is currently seeking volunteer drivers for medical rides to support local programs.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-08",
-    "updateDate": "2026-12-08T09:04:42.201Z",
+    "updateDate": "2026-12-08T10:04:10.589Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule today with trivia events at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music and yoga sessions scheduled for tomorrow.",
+    "mainText": "We have plenty of fun scheduled today with Hop Haus Trivia, Quizmasters Trivia at Lake Lou-ee, and Dream Day Trivia at Paddy Mac's all taking place today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-08",
-    "updateDate": "2026-12-08T09:04:42.201Z",
+    "updateDate": "2026-12-08T10:04:10.589Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local activity, on November 29, officers cited a 17-year-old girl for hit and run and obstruction after an investigation revealed she was involved in a collision with a parked vehicle.",
+    "mainText": "In a report covering noteworthy calls from November 29 to December 5, officers investigated an incident on November 29 involving a 17-year-old girl who was cited for hit-and-run and obstruction after being involved in a vehicle collision.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-08",
-    "updateDate": "2026-12-08T09:04:42.201Z",
+    "updateDate": "2026-12-08T10:04:10.589Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's of Verona is featuring Georgia Peach as today's flavor and the restaurant opens today at 10:00 AM.",
+    "mainText": "Today's delicious flavor of the day is Georgia Peach, and the Culver's of Verona will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
