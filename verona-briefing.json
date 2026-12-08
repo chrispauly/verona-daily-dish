@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-08",
-    "updateDate": "2026-12-08T03:05:47.470Z",
+    "updateDate": "2026-12-08T04:05:20.874Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish. Skies are clear with a temperature of 33 degrees near Verona Community Park under a New Moon, dropping to an overnight low of 31 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. Clear skies overhang Verona City Hall with a current temperature of 32 degrees that feels like 23 under a New Moon phase. Expect an overnight low around 31 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-08",
-    "updateDate": "2026-12-08T03:05:47.470Z",
+    "updateDate": "2026-12-08T04:05:20.874Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona announced that the Century School Park Ice Rink on West Verona Avenue is officially open for the winter season, offering skate rentals, fire pits, and concessions. In other news, the Senior Center is currently looking for volunteer drivers for medical rides.",
+    "mainText": "Winter fun has arrived at the Century School Park Ice Rink located at 309 West Verona Avenue, featuring open skate hours, fire pits, and concessions. In municipal updates, the Verona Senior Center is currently seeking volunteer drivers for medical rides, while all other volunteer roles are currently filled.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-08",
-    "updateDate": "2026-12-08T03:05:47.470Z",
+    "updateDate": "2026-12-08T04:05:20.874Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking at local events, drop-in yoga is available today at Insight Wellness. Tomorrow features trivia night options across town at Hop Haus Brewing Company, Paddy Mac's, and Lake Lou-ee Brewing, followed by ART House 360 entertainment on Thursday night.",
+    "mainText": "Local events include Yoga sessions happening today at Insight Wellness, while multiple trivia options are lined up tomorrow night at Hop Haus Brewing Company, Paddy Mac's, and Lake Lou-ee Brewing.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-08",
-    "updateDate": "2026-12-08T03:05:47.470Z",
+    "updateDate": "2026-12-08T04:05:20.874Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on Wednesday, December 2nd, an off-center construction lift overturned its trailer on the US Highway 18 and 151 on-ramp from County Highway PB, resulting in a temporary ramp closure and citations for an unsecure load and operating without a commercial license.",
+    "mainText": "In the weekly police recap, on Wednesday, an off-center construction lift caused its trailer to overturn on the on-ramp to US Highways 18 and 151 from County Road PB, resulting in a temporary ramp closure and citations issued for failure to secure the load and driving without a commercial driver's license.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-08",
-    "updateDate": "2026-12-08T03:05:47.470Z",
+    "updateDate": "2026-12-08T04:05:20.874Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Wrapping up with dessert, today's flavor of the day at Culver's is OREO Cookie Overload. The restaurant is currently open but closing soon at 10:00 PM, so head over shortly to treat yourself.",
+    "mainText": "Culver's of Verona is now closed for the night. They will reopen tomorrow at 10:00 AM, featuring Georgia Peach as the next flavor of the day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.5-flash"
   }
