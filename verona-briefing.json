@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-08",
-    "updateDate": "2026-12-08T16:04:35.950Z",
+    "updateDate": "2026-12-08T17:03:59.883Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: we have clear skies at Badger Prairie County Park with a current temperature of 35 degrees, feeling like 26. Night skies will be dark under a new moon phase.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are looking at clear skies at Verona City Hall with a temperature of 39 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-08",
-    "updateDate": "2026-12-08T16:04:35.950Z",
+    "updateDate": "2026-12-08T17:03:59.883Z",
     "titleText": "Verona City News",
-    "mainText": "The city announced that Century School Park Ice Rink at 309 West Verona Avenue is open for the winter season, offering public skating, skate rentals, fire pits, and park shelter concessions. Additionally, the Verona Senior Center is looking for volunteer drivers for medical rides.",
+    "mainText": "The City of Verona encourages residents to subscribe to their digital newsletter to stay informed on public works, city projects, and community programs. Additionally, the Century School Park Ice Rink is now open for the season, offering residents and visitors a place to skate through March 1.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-08",
-    "updateDate": "2026-12-08T16:04:35.950Z",
+    "updateDate": "2026-12-08T17:03:59.883Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Local venues have plenty planned! Today features trivia nights at Hop Haus Brewing Company, Lake Lou-ee, and Paddy Mac's. Looking ahead to tomorrow, enjoy Yoga at Insight Wellness or Trivia Night at The Bogey Factory, followed by live music at Bailey's Run Vineyard this Friday.",
+    "mainText": "We have a busy schedule today with trivia events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza and a pitcher at Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-08",
-    "updateDate": "2026-12-08T16:04:35.950Z",
+    "updateDate": "2026-12-08T17:03:59.883Z",
     "titleText": "Verona Police Report",
-    "mainText": "In weekly police news, officers responded to a traffic incident on Wednesday, December 2nd, where a towed construction lift became off-center and overturned its trailer, temporarily closing the US Highway 18 and 151 on-ramp.",
+    "mainText": "In a recent report, on November 29, a 17-year-old girl was cited for hit-and-run and obstruction after an investigation into a vehicle collision.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-08",
-    "updateDate": "2026-12-08T16:04:35.950Z",
+    "updateDate": "2026-12-08T17:03:59.883Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is open today until 10:00 PM. Be sure to stop by and enjoy today's delicious flavor of the day, Georgia Peach!",
+    "mainText": "Today's flavor of the day is Georgia Peach. The store is currently open and will remain open until 10 PM tonight, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
