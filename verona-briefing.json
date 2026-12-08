@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-08",
-    "updateDate": "2026-12-08T17:03:59.883Z",
+    "updateDate": "2026-12-08T18:05:43.624Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are looking at clear skies at Verona City Hall with a temperature of 39 degrees.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we have clear skies at Verona Community Park with a temperature of 41 degrees and a pleasant New Moon phase overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-08",
-    "updateDate": "2026-12-08T17:03:59.883Z",
+    "updateDate": "2026-12-08T18:05:43.624Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona encourages residents to subscribe to their digital newsletter to stay informed on public works, city projects, and community programs. Additionally, the Century School Park Ice Rink is now open for the season, offering residents and visitors a place to skate through March 1.",
+    "mainText": "In city news, the Public Works Department is reminding residents that they handle maintenance for streets, sewers, and utilities, and you can stay updated on their work by subscribing to the city newsletter.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-08",
-    "updateDate": "2026-12-08T17:03:59.883Z",
+    "updateDate": "2026-12-08T18:05:43.624Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule today with trivia events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza and a pitcher at Lake Lou-ee.",
+    "mainText": "Looking ahead, there are currently no upcoming events scheduled for the next 30 days, but we will be sure to share any new additions to the city calendar as they are announced.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-08",
-    "updateDate": "2026-12-08T17:03:59.883Z",
+    "updateDate": "2026-12-08T18:05:43.624Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a recent report, on November 29, a 17-year-old girl was cited for hit-and-run and obstruction after an investigation into a vehicle collision.",
+    "mainText": "Regarding the weekly police report, on November 29, a 17-year-old girl was cited for hit and run into an unattended vehicle as well as obstruction after an investigation into a crash report.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-08",
-    "updateDate": "2026-12-08T17:03:59.883Z",
+    "updateDate": "2026-12-08T18:05:43.624Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Georgia Peach. The store is currently open and will remain open until 10 PM tonight, so there is plenty of time to stop by for a treat.",
+    "mainText": "Today's delicious flavor of the day is Georgia Peach, so be sure to head over to Culver's before they close at 10:00 PM tonight to enjoy a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
