@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-08",
-    "updateDate": "2026-12-08T12:05:46.339Z",
+    "updateDate": "2026-12-08T13:05:15.383Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: we are looking at clear skies and 31 degrees over at Verona Community Park, with a new moon setting the scene.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. It is currently 31 degrees with clear skies and a new moon overhead, feeling like 23 degrees near Badger Prairie County Park.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-08",
-    "updateDate": "2026-12-08T12:05:46.339Z",
+    "updateDate": "2026-12-08T13:05:15.383Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park Ice Rink located at 309 West Verona Avenue is opening for the season starting December 4th, offering skating, fire pits, and concessions. Also, the Senior Center is currently looking for volunteer drivers for medical rides.",
+    "mainText": "The City of Verona has opened the Century School Park Ice Rink at 309 West Verona Avenue, offering skate rentals, fire pits, and concessions. In other news, the Senior Center is currently seeking volunteer drivers for medical rides.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-08",
-    "updateDate": "2026-12-08T12:05:46.339Z",
+    "updateDate": "2026-12-08T13:05:15.383Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking for something to do? We have plenty of trivia options today at Hop Haus, Lake Lou-ee at Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza and a pitcher at Wisconsin Brewing Company.",
+    "mainText": "For upcoming local outings, check out trivia games taking place today at Hop Haus Brewing Company, Wisconsin Brewing Company, and Paddy Mac's, followed by live music at Paddy Mac's tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-08",
-    "updateDate": "2026-12-08T12:05:46.339Z",
+    "updateDate": "2026-12-08T13:05:15.383Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our police report, on November 29th, a 17-year-old Verona girl reported a crash, but an investigation revealed she had actually hit a parked vehicle herself, resulting in citations for hit-and-run and obstruction.",
+    "mainText": "In police news, on Tuesday, December 2nd, an off-center construction lift caused a trailer to overturn on the on-ramp to US Highway 18 and 151, resulting in a temporary ramp closure and citations for the driver and construction company.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-08",
-    "updateDate": "2026-12-08T12:05:46.339Z",
+    "updateDate": "2026-12-08T13:05:15.383Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are craving something sweet, today's flavor is Georgia Peach. The restaurant is currently closed for the morning but will open today at 10:00 AM.",
+    "mainText": "Culver's opens today at 10:00 AM, featuring Georgia Peach as today's flavor of the day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
