@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T06:08:19.286Z",
+    "updateDate": "2026-12-09T07:06:06.209Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, we have clear skies at Badger Prairie County Park with a temperature of 30 degrees that feels like 24. We have a new moon, and the space station passes overhead tonight, but you will not be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. It is a foggy 29 degrees near the Verona Area High School. Under a New Moon, the ISS will pass overhead, though it will remain hidden behind the clouds tonight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T06:08:19.286Z",
+    "updateDate": "2026-12-09T07:06:06.209Z",
     "titleText": "Verona City News",
-    "mainText": "Applications for 2027 dog licenses are now being accepted at City Hall, where you can drop off your forms and vaccination records, and you can also stay updated on city projects by subscribing to the official digital newsletter.",
+    "mainText": "Residents can now apply for 2027 dog licenses by submitting a form and fee to City Hall. Additionally, the City of Verona invites you to stay informed on municipal projects by subscribing to their digital newsletter.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T06:08:19.286Z",
+    "updateDate": "2026-12-09T07:06:06.209Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town with live music at Paddy Mac's, yoga classes at Insight Wellness, and Wednesday pizza and a pitcher at Lake Lou-ee all happening today.",
+    "mainText": "Looking ahead, our community calendar has no events scheduled for the next 30 days, though the Century School Park Ice Rink is officially open for the season for public skating.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T06:08:19.286Z",
+    "updateDate": "2026-12-09T07:06:06.209Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local public safety, an incident occurred on November 29 where a 17-year-old girl was cited for hit and run and obstruction after investigating a vehicle crash report.",
+    "mainText": "On November 29, officers investigated a report where a 17-year-old girl claimed her parked vehicle was struck, but police determined she had actually been the driver involved in the collision and she was subsequently cited.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T06:08:19.286Z",
+    "updateDate": "2026-12-09T07:06:06.209Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Caramel Peanut Buttercup, and you can head over to the restaurant when it opens today at 10:00 AM.",
+    "mainText": "Today's featured flavor is Caramel Peanut Buttercup. Culver's is currently closed, but they will be ready to serve you when they open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
