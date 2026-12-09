@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T15:04:42.960Z",
+    "updateDate": "2026-12-09T16:04:50.483Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: it is 32 degrees with foggy conditions near Badger Ridge Middle School.",
+    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish. We are seeing a foggy morning with temperatures at 32 degrees near the Verona Area High School under a New Moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T15:04:42.960Z",
+    "updateDate": "2026-12-09T16:04:50.483Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall is currently accepting dog license applications for 2027, which can be submitted by mail or in person, and residents are encouraged to sign up for the city newsletter to stay informed on municipal projects.",
+    "mainText": "The city has announced that 2027 dog license applications are now available at City Hall or online, and you can also subscribe to the city newsletter to stay informed on local projects.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T15:04:42.960Z",
+    "updateDate": "2026-12-09T16:04:50.483Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There are currently no local events listed for the next 30 days in Verona, but we will keep you updated as new community gatherings are added to the schedule.",
+    "mainText": "There is plenty to do, including Yoga at Insight Wellness, Pizza and a Pitcher at Lake Lou-ee, and Live Music at Paddy Mac's all taking place today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T15:04:42.960Z",
+    "updateDate": "2026-12-09T16:04:50.483Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 29, a 17-year-old girl was cited for hit and run and obstruction after she was involved in a collision with an unoccupied parked vehicle.",
+    "mainText": "In a report regarding a noteworthy call for service, on December 2, a trailer carrying a construction lift overturned on the on-ramp to Highway 18-151, resulting in a citation for the driver.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T15:04:42.960Z",
+    "updateDate": "2026-12-09T16:04:50.483Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is the delicious Caramel Peanut Buttercup, and you can head over when they open today at 10:00 AM.",
+    "mainText": "Today at Culver's, you can enjoy the Caramel Peanut Buttercup flavor of the day. The restaurant is currently open for business and will remain open until 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
