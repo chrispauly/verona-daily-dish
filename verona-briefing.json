@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T12:07:01.745Z",
+    "updateDate": "2026-12-09T13:04:49.004Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish. We are starting off with overcast skies and 28 degrees near Fireman's Park, which feels like 21 degrees with the wind chill. The International Space Station will pass overhead tonight under a New Moon, though cloud cover will prevent us from seeing it.",
+    "mainText": "Hello, Verona! At 7 AM, we are seeing 27 degrees with mainly clear skies at Badger Prairie County Park under the light of a New Moon.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T12:07:01.745Z",
+    "updateDate": "2026-12-09T13:04:49.004Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall announced that 2027 Dog License Applications are now open. To license your dog, submit a completed form, rabies vaccination copy, separate check, and self-addressed stamped envelope in person, by mail, or via the 24-hour drop box at City Hall. Additionally, the Senior Center is currently seeking volunteer drivers for medical rides.",
+    "mainText": "Applications for 2027 dog licenses are now available to submit in person, by mail, or via the 24/7 drop box at City Hall. Additionally, residents are encouraged to subscribe to the official city newsletter to stay informed on local projects and Public Works department updates.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T12:07:01.745Z",
+    "updateDate": "2026-12-09T13:04:49.004Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For events today, stop by Lake Lou-ee for Wednesday Pizza and a Pitcher, or drop by Paddy Mac's for live music. Looking ahead to tomorrow, ART House 360 hosts its Thursday night events, and Christkindlmarket opens this Friday at Century School Park.",
+    "mainText": "Today features a variety of local happenings including Live Music at Paddy Mac's, Yoga at Insight Wellness, and Pizza and a Pitcher at Lake Lou-ee. Looking ahead, tomorrow brings Trivia Night at The Mill, Trivia Night at The Bogey Factory, and ART House 360 Thursday nights.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T12:07:01.745Z",
+    "updateDate": "2026-12-09T13:04:49.004Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the Verona Police Department weekly recap, on Wednesday, December 2nd, an off-center construction lift caused a trailer to overturn on the U.S. Highway 18 and 151 on-ramp from County Highway PB, closing the ramp while crews cleared the scene.",
+    "mainText": "In a noteworthy call from November 29, a 17-year-old Verona girl was cited for hit and run into an unattended vehicle and obstruction following an investigation into a vehicle collision.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T12:07:01.745Z",
+    "updateDate": "2026-12-09T13:04:49.004Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Over at Culver's, doors open today at 10:00 AM featuring Caramel Peanut Buttercup as today's Flavor of the Day. Tomorrow's flavor will be Dark Chocolate PB Crunch.",
+    "mainText": "Today's flavor of the day is Caramel Peanut Buttercup. The store opens today at 10:00 AM and will remain open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
