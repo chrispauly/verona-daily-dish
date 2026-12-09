@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T03:06:01.093Z",
+    "updateDate": "2026-12-09T04:05:32.498Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, it is a clear 32 degrees near Verona Area High School under a New Moon. The ISS will be visible tonight rising in the south over Belleville and moving toward the east over Fitchburg. Expect an overnight low of 31 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: skies are clear near Badger Ridge Middle School under a new moon. You can spot the ISS passing by as it rises in the south over Belleville and travels east toward Fitchburg. The temperature is 32 degrees, dropping to an overnight low of 31 with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T03:06:01.093Z",
+    "updateDate": "2026-12-09T04:05:32.498Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released 2027 dog license applications, which you can submit in person at City Hall, by mail, or via the 24/7 drop box. Additionally, remember to subscribe to the digital city newsletter to keep up with important local projects and news.",
+    "mainText": "The city is accepting 2027 dog license applications in person or by mail at City Hall, and you can stay updated on all local projects by subscribing to the city digital newsletter.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T03:06:01.093Z",
+    "updateDate": "2026-12-09T04:05:32.498Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town! Join us for trivia today at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's. Looking ahead to tomorrow, enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza at Lake Lou-ee.",
+    "mainText": "There is plenty to do today including trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza at Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T03:06:01.093Z",
+    "updateDate": "2026-12-09T04:05:32.498Z",
     "titleText": "Verona Police Report",
-    "mainText": "The Verona Police Department reported that on December 2, a construction lift being towed on the on-ramp to US Highways 18/151 overturned, resulting in a temporary ramp closure and citations for the driver and construction company.",
+    "mainText": "Regarding the weekly report, on November 29 at 12:32 a.m., an officer investigated a reported vehicle crash and determined that the caller had actually collided with a parked vehicle, resulting in citations for hit and run and obstruction.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T03:06:01.093Z",
+    "updateDate": "2026-12-09T04:05:32.498Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the classic Georgia Peach. The restaurant is currently open, though it will be closing in 54 minutes, so be sure to stop by soon to grab a scoop before they close for the night.",
+    "mainText": "Today's flavor was Georgia Peach, but since the store is currently closed, please note that we will reopen tomorrow at 10:00 AM featuring Caramel Peanut Buttercup.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
