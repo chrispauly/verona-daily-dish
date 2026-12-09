@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T10:05:05.854Z",
+    "updateDate": "2026-12-09T11:04:51.077Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish. We are seeing clear skies and 28 degrees near Badger Ridge Middle School under a new moon. The ISS will be visible tonight starting at 6:37 AM, rising in the south over Belleville and traveling toward the east in the direction of Fitchburg, appearing low near the horizon.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: currently it is 27 degrees outside the Verona Public Library, though it feels like 19 under clear night skies and a New Moon. The Space Station will pass overhead tonight, but clouds will block the view.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T10:05:05.854Z",
+    "updateDate": "2026-12-09T11:04:51.077Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall reminds residents that 2027 dog license applications are now available; you can submit these in person, by mail, or through the 24/7 drop box at 111 Lincoln Street. Additionally, remember to subscribe to the city newsletter to stay updated on all local programs and public works projects.",
+    "mainText": "City Hall announced that 2027 dog license applications are now available. Owners can submit their completed form, fee, rabies certificate, and self-addressed stamped envelope in person, by mail, or at the 24/7 City Hall drop box. You can also get ready for winter fun at the Century School Park Ice Rink, which is now open for the season.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T10:05:05.854Z",
+    "updateDate": "2026-12-09T11:04:51.077Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona starting today with live music at Paddy Mac's, yoga sessions at Insight Wellness, and pizza and a pitcher at Lake Lou-ee. Tomorrow, look forward to trivia nights at The Mill and The Bogey Factory, followed by ART House 360 events on Thursday.",
+    "mainText": "For local events today, you can check out Yoga at Insight Wellness, enjoy Pizza and a Pitcher at Lake Lou-ee, or catch Live Music at Paddy Mac's. Looking ahead to tomorrow, ART House 360 hosts their Thursday Night event, and Friday brings the festive Christkindlmarket to Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T10:05:05.854Z",
+    "updateDate": "2026-12-09T11:04:51.077Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 29, officers investigated a report where a 17-year-old girl was cited for hit-and-run into an unattended vehicle and obstruction after providing an initial false report.",
+    "mainText": "In police news, on Wednesday morning, officers responded to CTH-PB where an overturned construction lift trailer closed the Highway 18 and 151 on-ramp while crews cleaned up the mess. The driver was cited for failing to secure the load and operating without a commercial driver's license.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T10:05:05.854Z",
+    "updateDate": "2026-12-09T11:04:51.077Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Caramel Peanut Buttercup. The store is currently closed but will open today at 10:00 AM to serve you.",
+    "mainText": "Over at Culver's, doors open today at 10:00 AM. Today's delicious flavor of the day is Caramel Peanut Buttercup.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
