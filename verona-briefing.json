@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T22:04:24.307Z",
+    "updateDate": "2026-12-09T23:04:57.633Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we have clear skies at Reddan Soccer Park with a temperature of 41 degrees.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: skies are clear near Verona City Hall with a temperature of 38 degrees. Tonight's overnight low will be 31 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T22:04:24.307Z",
+    "updateDate": "2026-12-09T23:04:57.633Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona encourages residents to stay informed by subscribing to the digital newsletter for project updates, and remember that 2027 dog license applications are now being accepted at City Hall.",
+    "mainText": "The City of Verona has announced that 2027 dog license applications are now available for submission by mail or in-person. Additionally, the Recreation Department now offers a convenient online portal for registering for classes 24 hours a day.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T22:04:24.307Z",
+    "updateDate": "2026-12-09T23:04:57.633Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do today, including live music at Paddy Mac and yoga at Insight Wellness, followed by Trivia Night tomorrow at The Mill and The Bogey Factory.",
+    "mainText": "There is plenty to do in town, starting with Live Music at Paddy Mac's, Yoga at Insight Wellness, and Pizza and a Pitcher at Lake Lou-ee, all happening today. Looking ahead, you can enjoy Trivia Night at The Mill and The Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T22:04:24.307Z",
+    "updateDate": "2026-12-09T23:04:57.633Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call for service on November 29, a 17-year-old was cited for hit-and-run and obstruction following a vehicle collision.",
+    "mainText": "In a recent report, the Verona Police Department noted that on December 4, officers arrested a 38-year-old Verona man for disorderly conduct at a residence on Berkley Road.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T22:04:24.307Z",
+    "updateDate": "2026-12-09T23:04:57.633Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for today's delicious Flavor of the Day, Caramel Peanut Buttercup; the store is open until 10 PM tonight.",
+    "mainText": "Culver's of Verona is currently open until 10 PM tonight, serving up today's delicious Flavor of the Day, Caramel Peanut Buttercup. Be sure to stop by before they close for the evening.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
