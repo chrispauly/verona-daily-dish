@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T08:07:47.544Z",
+    "updateDate": "2026-12-09T09:05:52.989Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 AM, there is a New Moon and conditions are foggy near the Verona Public Library with a temperature of 29 degrees. The International Space Station is scheduled to pass overhead tonight, but unfortunately, we will not be able to see it because of the cloudy skies.",
+    "mainText": "Hello, Verona! At 3 AM, we have clear skies at Fireman's Park. Tonight's new moon makes for great viewing of the International Space Station, which will be visible tonight starting at 6:37 AM as it rises over Belleville and moves east toward the Fitchburg area, staying low near the horizon for four minutes.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T08:07:47.544Z",
+    "updateDate": "2026-12-09T09:05:52.989Z",
     "titleText": "Verona City News",
-    "mainText": "We have no new city news articles or important emails to share with residents this morning.",
+    "mainText": "City Hall is now accepting applications for 2027 dog licenses, which can be submitted by mail, in person, or via the 24/7 drop box. Also, residents are encouraged to subscribe to the city newsletter to stay updated on public works projects and general city news.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T08:07:47.544Z",
+    "updateDate": "2026-12-09T09:05:52.989Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty happening in town. Today features yoga at Insight Wellness, live music at Paddy Mac's, and pizza night at Lake Lou-ee. Tomorrow, look out for trivia at The Mill and The Bogey Factory, as well as ART House 360 activities. Finally, Thursday includes Hop Haus trivia, live music at Bailey's Run, and the Christkindlmarket in Century School Park.",
+    "mainText": "Today, you can check out live music at Paddy Mac's, yoga at Insight Wellness, or grab a slice during the pizza and pitcher event at Lake Lou-ee. Looking ahead, trivia fans have plenty of options with events at The Mill and The Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T08:07:47.544Z",
+    "updateDate": "2026-12-09T09:05:52.989Z",
     "titleText": "Verona Police Report",
-    "mainText": "The Verona Police Department has not issued any reports regarding incidents for this week.",
+    "mainText": "On November 29, police responded to a call where a driver attempted to report a collision with a parked vehicle, but an investigation revealed she was the driver who struck the unoccupied car, leading to citations for hit and run and obstruction.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T08:07:47.544Z",
+    "updateDate": "2026-12-09T09:05:52.989Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor is Caramel Peanut Buttercup. Please note that the store is currently closed, but it will open today at 10:00 AM for you to enjoy your treat.",
+    "mainText": "You are in for a treat today with the Caramel Peanut Buttercup flavor of the day. The restaurant opens today at 10:00 AM and will serve customers until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
