@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T07:06:06.209Z",
+    "updateDate": "2026-12-09T08:07:47.544Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. It is a foggy 29 degrees near the Verona Area High School. Under a New Moon, the ISS will pass overhead, though it will remain hidden behind the clouds tonight.",
+    "mainText": "Hello, Verona! At 2 AM, there is a New Moon and conditions are foggy near the Verona Public Library with a temperature of 29 degrees. The International Space Station is scheduled to pass overhead tonight, but unfortunately, we will not be able to see it because of the cloudy skies.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T07:06:06.209Z",
+    "updateDate": "2026-12-09T08:07:47.544Z",
     "titleText": "Verona City News",
-    "mainText": "Residents can now apply for 2027 dog licenses by submitting a form and fee to City Hall. Additionally, the City of Verona invites you to stay informed on municipal projects by subscribing to their digital newsletter.",
+    "mainText": "We have no new city news articles or important emails to share with residents this morning.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T07:06:06.209Z",
+    "updateDate": "2026-12-09T08:07:47.544Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking ahead, our community calendar has no events scheduled for the next 30 days, though the Century School Park Ice Rink is officially open for the season for public skating.",
+    "mainText": "There is plenty happening in town. Today features yoga at Insight Wellness, live music at Paddy Mac's, and pizza night at Lake Lou-ee. Tomorrow, look out for trivia at The Mill and The Bogey Factory, as well as ART House 360 activities. Finally, Thursday includes Hop Haus trivia, live music at Bailey's Run, and the Christkindlmarket in Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T07:06:06.209Z",
+    "updateDate": "2026-12-09T08:07:47.544Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 29, officers investigated a report where a 17-year-old girl claimed her parked vehicle was struck, but police determined she had actually been the driver involved in the collision and she was subsequently cited.",
+    "mainText": "The Verona Police Department has not issued any reports regarding incidents for this week.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T07:06:06.209Z",
+    "updateDate": "2026-12-09T08:07:47.544Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor is Caramel Peanut Buttercup. Culver's is currently closed, but they will be ready to serve you when they open today at 10:00 AM.",
+    "mainText": "Today's featured flavor is Caramel Peanut Buttercup. Please note that the store is currently closed, but it will open today at 10:00 AM for you to enjoy your treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
