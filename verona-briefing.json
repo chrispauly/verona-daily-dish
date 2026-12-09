@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-09",
-    "updateDate": "2026-12-09T20:04:58.074Z",
+    "updateDate": "2026-12-09T21:04:11.047Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish on the weather, featuring clear skies and a comfortable 44 degrees down by Harriet Park.",
+    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: skies are clear at Badger Prairie County Park with a temperature of 44 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-09",
-    "updateDate": "2026-12-09T20:04:58.074Z",
+    "updateDate": "2026-12-09T21:04:11.047Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona encourages residents to stay informed by subscribing to the digital newsletter for project updates, and reminds families that the Century School Park ice rink is now open for the season.",
+    "mainText": "The City of Verona encourages residents to subscribe to their digital newsletter for updates on public works projects and city news. Additionally, residents can now register for various recreation programs online via the city website or in person at the Recreation Department office.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-09",
-    "updateDate": "2026-12-09T20:04:58.074Z",
+    "updateDate": "2026-12-09T21:04:11.047Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do with Live Music at Paddy Mac today, Yoga at Insight Wellness today, and Wednesday Pizza and a Pitcher at Lake Lou-ee also happening today.",
+    "mainText": "Today is a busy one with live music at Paddy Mac's and Pizza and a Pitcher at Lake Lou-ee. Tomorrow, you can look forward to trivia night at The Mill or The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-09",
-    "updateDate": "2026-12-09T20:04:58.074Z",
+    "updateDate": "2026-12-09T21:04:11.047Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a recent report, on December 4, a 25-year-old Madison woman was cited for failure to yield the right of way following a two-vehicle crash in the 300 block of Northern Lights Drive.",
+    "mainText": "Regarding local safety, on December 4, an 18-year-old Madison man was cited for unreasonable and imprudent speed after his vehicle struck a curb on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-09",
-    "updateDate": "2026-12-09T20:04:58.074Z",
+    "updateDate": "2026-12-09T21:04:11.047Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day to stop by for the Caramel Peanut Buttercup flavor of the day, as the store remains open until 10 PM this evening.",
+    "mainText": "Today's flavor of the day is Caramel Peanut Buttercup. The store is currently open until 10:00 PM, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
