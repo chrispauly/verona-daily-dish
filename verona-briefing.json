@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T06:09:02.841Z",
+    "updateDate": "2026-12-10T07:06:21.198Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 31 degrees and feels like 24, with partly cloudy skies over Harriet Park and a new moon in the sky.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: current temperatures are holding at 31 degrees with overcast skies near Badger Prairie County Park and a new moon above.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T06:09:02.841Z",
+    "updateDate": "2026-12-10T07:06:21.198Z",
     "titleText": "Verona City News",
-    "mainText": "Looking at the city updates, there is nothing new to report today and no pending emails.",
+    "mainText": "Registration for recreation programs is now open online or at the City Hall office, and residents can also begin applying for 2027 dog licenses by submitting their forms with a copy of rabies vaccination.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T06:09:02.841Z",
+    "updateDate": "2026-12-10T07:06:21.198Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a variety of things to look forward to, including Yoga at Insight Wellness happening today, Art House 360 festivities today, and Hop Haus Trivia coming up tomorrow.",
+    "mainText": "Today features Yoga at Insight Wellness, followed by a busy tomorrow including the Christkindlmarket at Century School Park and live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T06:09:02.841Z",
+    "updateDate": "2026-12-10T07:06:21.198Z",
     "titleText": "Verona Police Report",
-    "mainText": "The police department has not provided a weekly report, so there are no incidents to review for this period.",
+    "mainText": "During the week of November 29 through December 5, officers responded to a disturbance on December 4 in the 100 block of Berkley Road, resulting in an arrest for disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T06:09:02.841Z",
+    "updateDate": "2026-12-10T07:06:21.198Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Enjoy the Dark Chocolate PB Crunch today at Culver's. The restaurant opens today at 10:00 AM.",
+    "mainText": "The Culver's flavor of the day is Dark Chocolate PB Crunch, and the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
