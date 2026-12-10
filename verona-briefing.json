@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T13:05:27.491Z",
+    "updateDate": "2026-12-10T14:05:07.657Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. Expect overcast skies around the Verona Public Library with a temperature of 31 degrees that feels like 24 degrees under a New Moon.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish. We are starting the morning with overcast skies and a temperature of 32 degrees near the Verona Public Library. Feels like temperatures are sitting at 25 degrees, and we have a New Moon in the sky.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T13:05:27.491Z",
+    "updateDate": "2026-12-10T14:05:07.657Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park Ice Rink is now open for the winter season, offering skate rentals and fire pits. Additionally, 2027 dog license applications are now available at City Hall.",
+    "mainText": "In city news, 2027 dog license applications are officially available. You can submit your application, rabies documentation, and fee in person, by mail, or using the City Hall drop box. Also, winter fun is underway with the Century School Park Ice Rink now open for the season, featuring open skating, fire pits, and skate rentals.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T13:05:27.491Z",
+    "updateDate": "2026-12-10T14:05:07.657Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For local activities, drop into Yoga at Insight Wellness today or check out ART House 360 Thursday Nights today. Tomorrow, you can enjoy the holiday spirit at the Christkindlmarket at Century School Park.",
+    "mainText": "There are several exciting events happening around town. Today, you can attend Yoga at Insight Wellness, enjoy Hop Haus Trivia, or head to ART House 360 Thursday Nights for live comedy, music, and art. Tomorrow, get ready for holiday cheer with the Christkindlmarket at Century School Park and live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T13:05:27.491Z",
+    "updateDate": "2026-12-10T14:05:07.657Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the weekly police recap, on Friday, December 4th, officers responded to a single-vehicle crash on Wildcat Way where an 18-year-old driver was cited for unreasonable speed after spinning out and striking a curb.",
+    "mainText": "In police news, officers responded to a notable traffic incident on Wednesday morning. A towed construction lift became off-center and caused its trailer to overturn on the on-ramp to Highway 18 and 151 from County Highway PB. The driver was cited for failing to secure the load and operating without a commercial license, while the construction company was cited for permitting an unauthorized driver.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T13:05:27.491Z",
+    "updateDate": "2026-12-10T14:05:07.657Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Over at Culver's, doors open today at 10:00 AM. Stop by to try today's flavor of the day, Dark Chocolate PB Crunch.",
+    "mainText": "To top off your day, Culver's opens today at 10:00 AM. Today's Flavor of the Day is Dark Chocolate PB Crunch, perfect for satisfying your sweet tooth!",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.5-flash"
   }
