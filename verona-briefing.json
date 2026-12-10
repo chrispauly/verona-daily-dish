@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T16:05:30.624Z",
+    "updateDate": "2026-12-10T17:04:58.446Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish. Overcast skies linger over the area with a temperature of 37 degrees that feels like 28 degrees around Verona Community Park.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish. We have mainly clear skies around Verona City Hall with a temperature of 38 degrees, feeling like 29 degrees with the breeze.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T16:05:30.624Z",
+    "updateDate": "2026-12-10T17:04:58.446Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, 2027 dog license applications are now available to submit to City Hall with proof of rabies vaccination. Also, registration for winter recreation programs remains open online, and residents are encouraged to sign up for the city's digital newsletter for regular updates.",
+    "mainText": "City Hall announced that 2027 dog license applications are now available. Residents can submit their completed form, rabies documentation, fee, and self-addressed stamped envelope in person, by mail, or at the 24-seven drop box. Additionally, residents are encouraged to subscribe to the official digital city newsletter to stay updated on local news and ongoing public projects.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T16:05:30.624Z",
+    "updateDate": "2026-12-10T17:04:58.446Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Local events featuring today include Yoga at Insight Wellness, ART House 360 Thursday Nights, and trivia at Hop Haus Brewing Company. Tomorrow, check out live music at Bailey's Run Vineyard or visit the holiday Christkindlmarket at Century School Park.",
+    "mainText": "Local activities today include yoga classes at Insight Wellness and open hours at ART House 360. Tomorrow, you can enjoy live music at Bailey's Run Vineyard or visit the holiday Christkindlmarket at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T16:05:30.624Z",
+    "updateDate": "2026-12-10T17:04:58.446Z",
     "titleText": "Verona Police Report",
-    "mainText": "For the weekly police update, officers responded on Tuesday to a traffic incident where an off-center construction lift caused a trailer to overturn on the on-ramp to Highway 18 and 151. Citations were issued for failing to secure the load and driving without a commercial license.",
+    "mainText": "In police news, officers responded to an incident on Tuesday, December 2nd, when a towed construction lift became off-center, causing a trailer to overturn on the on-ramp to Highways 18 and 151 from CTH-PB. The ramp was temporarily closed for cleanup, and citations were issued for failing to secure the load and operating without a commercial driver license.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T16:05:30.624Z",
+    "updateDate": "2026-12-10T17:04:58.446Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is open today until 10:00 PM, where you can stop by to grab today's flavor of the day, Dark Chocolate PB Crunch.",
+    "mainText": "Culver's of Verona is currently open until 10 PM tonight. Today's flavor of the day is Dark Chocolate PB Crunch, and tomorrow's featured flavor will be OREO Cookie Cheesecake.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.5-flash"
   }
