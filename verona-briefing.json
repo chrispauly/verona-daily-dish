@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T20:04:22.508Z",
+    "updateDate": "2026-12-10T21:03:54.832Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: expect overcast skies at Reddan Soccer Park with a chilly feel of 29 degrees.",
+    "mainText": "Hello, Verona! At 3 PM, our local weather near Verona Area High School is 38 degrees with overcast skies, though it feels like 28 degrees out there.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T20:04:22.508Z",
+    "updateDate": "2026-12-10T21:03:54.832Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released engineering reports through the end of 2026, and residents can also now apply for their 2027 dog licenses online or at City Hall.",
+    "mainText": "City Hall reminds residents that 2027 dog license applications are now available, and you can conveniently register for local recreation programs online or in person at 130 North Franklin Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T20:04:22.508Z",
+    "updateDate": "2026-12-10T21:03:54.832Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a lot going on, including Yoga at Insight Wellness today and ART House 360 tonight, followed by Hop Haus Trivia tomorrow.",
+    "mainText": "Today, you can enjoy Yoga at Insight Wellness or catch Thursday night events at Art House 360. Tomorrow, don't miss live music at Bailey's Run Vineyard or the wonderful Christkindlmarket at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T20:04:22.508Z",
+    "updateDate": "2026-12-10T21:03:54.832Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a recent report, on December 4, a Madison man was cited for unreasonable and imprudent speed following a single-vehicle crash on Wildcat Way.",
+    "mainText": "During the week of November 29 through December 5, officers handled several incidents, including a December 4 disturbance in the 100 block of Berkley Road where a 38-year-old man was arrested for disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T20:04:22.508Z",
+    "updateDate": "2026-12-10T21:03:54.832Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for today's flavor, Dark Chocolate PB Crunch; the store is currently open and will be serving customers until 10 PM.",
+    "mainText": "Satisfy your cravings with today's flavor, Dark Chocolate PB Crunch. The restaurant is currently open and will be serving guests until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
