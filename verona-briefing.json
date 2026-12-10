@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T22:04:15.462Z",
+    "updateDate": "2026-12-10T23:04:11.902Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, we are looking at 37 degrees under overcast skies near the Verona Area High School.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We are seeing 36 degrees with overcast skies near the Verona Public Library under a new moon phase. The overnight low will reach 26 degrees, and no rain is predicted for tonight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T22:04:15.462Z",
+    "updateDate": "2026-12-10T23:04:11.902Z",
     "titleText": "Verona City News",
-    "mainText": "City officials announced that the Century School Park ice rink is now open for the season, but please note that from December 11 through 13, access is restricted to those attending the Christkindl Market. In other updates, residents can now apply for 2027 dog licenses at City Hall.",
+    "mainText": "City residents should note that the Century School Park Ice Rink is now open for the season, with specific hours and admission fees for residents and non-residents. Additionally, applications are now available for 2027 dog licenses at City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T22:04:15.462Z",
+    "updateDate": "2026-12-10T23:04:11.902Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule ahead! You can catch Yoga at Insight Wellness and ART House 360 events today. Tomorrow, be sure to check out the Christkindlmarket at Century School Park and live music at Bailey's Run.",
+    "mainText": "There is plenty to do, including Yoga at Insight Wellness today, followed by Hop Haus Trivia tomorrow, and Live Music at Bailey's Run also starting tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T22:04:15.462Z",
+    "updateDate": "2026-12-10T23:04:11.902Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly police report, on November 29, officers investigated a crash where a 17-year-old girl initially reported her parked car was hit, but they discovered she was the one driving the vehicle and cited her for hit-and-run into an unattended vehicle.",
+    "mainText": "On December 2, officers responded to a traffic hazard where a construction lift trailer overturned on the highway ramp, resulting in citations for the driver and the construction company.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T22:04:15.462Z",
+    "updateDate": "2026-12-10T23:04:11.902Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Dark Chocolate PB Crunch. The store is currently open and will remain open until 10 PM tonight.",
+    "mainText": "Today's flavor of the day is Georgia Peach, and the restaurant is currently open until 10 PM, so there is still time to stop by for a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
