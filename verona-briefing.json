@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T18:04:53.550Z",
+    "updateDate": "2026-12-10T19:04:13.827Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing clear skies over the Military Ridge State Trail and are currently under a new moon phase.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have overcast skies and a temperature of 39 degrees, though it feels like 29 near the Verona Public Library.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T18:04:53.550Z",
+    "updateDate": "2026-12-10T19:04:13.827Z",
     "titleText": "Verona City News",
-    "mainText": "Residents can now submit their 2027 dog license applications in person, by mail, or via the city drop box. Additionally, the city reminds everyone that online registration for recreation programs is available 24/7.",
+    "mainText": "City residents can now access the 2027 dog license application forms online or at City Hall, and please remember to submit a separate check for your licensing fees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T18:04:53.550Z",
+    "updateDate": "2026-12-10T19:04:13.827Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty going on in town. Today, you can head to Insight Wellness for yoga or enjoy Thursday night festivities at Art House 360. Tomorrow, check out live music at Bailey's Run or enjoy the Christkindlmarket at Century School Park.",
+    "mainText": "There is plenty to do, including Yoga at Insight Wellness happening today and ART House 360 Thursday nights also taking place today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T18:04:53.550Z",
+    "updateDate": "2026-12-10T19:04:13.827Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly report, on November 29, officers investigated a incident where a driver collided with a parked vehicle and was subsequently cited for hit-and-run and obstruction.",
+    "mainText": "On Friday November 29, a 17 year old Verona girl was cited for hit and run into an unattended vehicle and for obstruction following a collision.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T18:04:53.550Z",
+    "updateDate": "2026-12-10T19:04:13.827Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is open until 10 PM today, so stop by to check out their latest flavor of the day.",
+    "mainText": "Today we featured Dark Chocolate Decadence, but as the shop is closed for the evening, we look forward to serving Georgia Peach when we reopen tomorrow at 10 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
