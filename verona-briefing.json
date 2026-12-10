@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-10",
-    "updateDate": "2026-12-10T08:11:45.077Z",
+    "updateDate": "2026-12-10T09:05:18.874Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 AM, it is a chilly 31 degrees near Badger Prairie County Park, with partly cloudy skies and a New Moon overhead.",
+    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish. Over near Harriet Park, we have overcast skies with a temperature of 31 degrees that feels like 26 under a New Moon.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-10",
-    "updateDate": "2026-12-10T08:11:45.077Z",
+    "updateDate": "2026-12-10T09:05:18.874Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that 2027 dog license applications are now being accepted. You can submit your application, fee, and rabies vaccination records in person, by mail, or through the 24/7 drop box at City Hall.",
+    "mainText": "In city news, 2027 dog license applications are now available through City Hall by mail, in person, or via drop box. Also, the ice rink at Century School Park is open for the winter season offering skate rentals, fire pits, and concessions.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-10",
-    "updateDate": "2026-12-10T08:11:45.077Z",
+    "updateDate": "2026-12-10T09:05:18.874Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule! Yoga at Insight Wellness and the ART House 360 events are both happening today. Tomorrow, you can look forward to Hop Haus Trivia, live music at Bailey's Run, and the Christkindlmarket.",
+    "mainText": "There are great local events on the calendar, including ART House 360 Thursday Nights and Hop Haus Trivia today. Tomorrow, look out for live music at Bailey's Run Vineyard and the festive Christkindlmarket at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-10",
-    "updateDate": "2026-12-10T08:11:45.077Z",
+    "updateDate": "2026-12-10T09:05:18.874Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering late November to early December, officers responded to a situation on November 29 where a driver attempted to misrepresent the circumstances of a crash, resulting in citations for hit-and-run and obstruction.",
+    "mainText": "In the weekly police recap, on Tuesday, December 2nd, an off-center construction lift caused a trailer to overturn on the US Highway 18 and 151 on-ramp from County Highway PB, closing the ramp while crews cleared the scene.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-10",
-    "updateDate": "2026-12-10T08:11:45.077Z",
+    "updateDate": "2026-12-10T09:05:18.874Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the indulgent Dark Chocolate PB Crunch. The store opens today at 10:00 AM so be sure to stop by for a scoop.",
+    "mainText": "Head down to Culver's when doors open today at 10:00 AM to grab today's flavor of the day, Dark Chocolate PB Crunch.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
