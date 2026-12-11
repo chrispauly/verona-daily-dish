@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-11",
-    "updateDate": "2026-12-11T20:04:14.849Z",
+    "updateDate": "2026-12-11T21:04:17.516Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, we are looking at clear skies around the Military Ridge State Trail under a waxing crescent moon.",
+    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: it is 40 degrees under clear skies near the Verona Public Library, and we are seeing a waxing crescent moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-11",
-    "updateDate": "2026-12-11T20:04:14.849Z",
+    "updateDate": "2026-12-11T21:04:17.516Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared the latest engineering reports from AECOM, while the recreation department reminds residents that online registration for programs is available 24/7.",
+    "mainText": "Century School Park has opened its ice rink for the winter season, though please note that through December 13, it is reserved for Christkindl Market event goers. Also, the city continues to provide ongoing engineering service updates through their partnership with AECOM.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-11",
-    "updateDate": "2026-12-11T20:04:14.849Z",
+    "updateDate": "2026-12-11T21:04:17.516Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days with the Christkindlmarket happening today, followed by live music at Lake Lou-ee tomorrow and additional events like yoga and trivia throughout the coming week.",
+    "mainText": "We have plenty to look forward to, including live music at Bailey's Run today and the charming Christkindlmarket also taking place today.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-11",
-    "updateDate": "2026-12-11T20:04:14.849Z",
+    "updateDate": "2026-12-11T21:04:17.516Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 2, a construction lift overturned on the on-ramp to Highway 18 and 151, resulting in citations for failing to secure the load and operating without a license.",
+    "mainText": "In a noteworthy update, on November 29, a 17-year-old Verona resident was cited for hit and run and obstruction after an investigation into a vehicle collision.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-11",
-    "updateDate": "2026-12-11T20:04:14.849Z",
+    "updateDate": "2026-12-11T21:04:17.516Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day to stop by Culver's for the OREO Cookie Cheesecake flavor of the day; they are open until 10:30 PM so you can head over anytime.",
+    "mainText": "Stop by Culver's of Verona while they are open today until 10 PM to enjoy their current flavor of the day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
