@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-11",
-    "updateDate": "2026-12-11T03:06:15.858Z",
+    "updateDate": "2026-12-11T04:06:06.469Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, conditions are clear at Badger Ridge Middle School with a temperature of 31 degrees. We expect an overnight low of 29 degrees with no rain in the forecast. Look toward the south southwest over Belleville tonight to see the ISS passing halfway up the sky as it travels toward the east northeast.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. We have clear skies and 31 degrees near the Military Ridge State Trail. We are under a New Moon phase, and you can spot the ISS passing over from Belleville toward Fitchburg and Madison tomorrow morning at 6:36 AM, reaching about halfway up the sky. The overnight low will be 28 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-11",
-    "updateDate": "2026-12-11T03:06:15.858Z",
+    "updateDate": "2026-12-11T04:06:06.469Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink is now open for the season with concessions and fire pits available, but note that access is restricted to event goers during the Christkindl Market through December 13. Also, dog license applications for 2027 are officially available at City Hall.",
+    "mainText": "In city news, the Century School Park Ice Rink is open daily through March 1. Fees are 2 dollars for residents and 5 dollars for non-residents, with skate rentals available. Also, 2027 dog license applications are now being accepted at City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-11",
-    "updateDate": "2026-12-11T03:06:15.858Z",
+    "updateDate": "2026-12-11T04:06:06.469Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can head to Yoga at Insight Wellness, while tomorrow is packed with the Christkindlmarket at Century School Park and live music at Bailey's Run.",
+    "mainText": "Looking at the calendar, there are no specific local events scheduled for the next 30 days, so keep an eye out for updates as the month progresses.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-11",
-    "updateDate": "2026-12-11T03:06:15.858Z",
+    "updateDate": "2026-12-11T04:06:06.469Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 2, a construction vehicle lost its load on the highway 18/151 on-ramp from County Trunk PB when a trailer overturned, resulting in multiple citations regarding vehicle operation.",
+    "mainText": "In a noteworthy call from December 4, officers responded to a single-vehicle crash on Wildcat Way where an 18-year-old driver was cited for unreasonable and imprudent speed.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-11",
-    "updateDate": "2026-12-11T03:06:15.858Z",
+    "updateDate": "2026-12-11T04:06:06.469Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is a great day to visit for the Dark Chocolate PB Crunch flavor. The store is currently open but will be closing in 54 minutes, so stop by soon to get your fix.",
+    "mainText": "Culver's of Verona is currently closed for the night. Today's featured flavor was Dark Chocolate PB Crunch. We will open tomorrow at 10:00 AM with tomorrow's flavor, OREO Cookie Cheesecake.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
