@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-11",
-    "updateDate": "2026-12-11T11:04:47.603Z",
+    "updateDate": "2026-12-11T12:06:14.213Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish. We are starting the morning with clear skies and 24 degrees at Verona Community Park, though it feels like 17 degrees. Early risers can spot the International Space Station beneath the Waxing Crescent moon at 6:36 AM, traveling from over Belleville toward Fitchburg and Madison about halfway up the sky.",
+    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: it is a chilly 23 degrees with clear skies and a waxing crescent moon. If you look up at 6:36 AM, you can spot the ISS as it travels from Belleville toward the Fitchburg and Madison area, reaching about halfway up the sky.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-11",
-    "updateDate": "2026-12-11T11:04:47.603Z",
+    "updateDate": "2026-12-11T12:06:14.213Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, Century School Park Ice Rink is officially open, though rink access today through December 13th is reserved for Christkindlmarket ticket holders. Additionally, 2027 dog license applications are now available to submit by mail, drop box, or in person at City Hall.",
+    "mainText": "The Century School Park Ice Rink is now open for the season, though please note that through December 13, access is reserved for Christkindl Market event goers. Additionally, 2027 dog license applications are now available at City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-11",
-    "updateDate": "2026-12-11T11:04:47.603Z",
+    "updateDate": "2026-12-11T12:06:14.213Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking at local events, the festive Christkindlmarket takes place today at Century School Park alongside live music at Bailey's Run. Tomorrow, you can catch live music at Paddy Mac's, and look forward to trivia nights next week.",
+    "mainText": "We have a busy lineup with Live Music at Bailey's Run and the Christkindlmarket both happening today. Looking ahead, you can catch Live Music at Lake Lou-ee tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-11",
-    "updateDate": "2026-12-11T11:04:47.603Z",
+    "updateDate": "2026-12-11T12:06:14.213Z",
     "titleText": "Verona Police Report",
-    "mainText": "In law enforcement updates, on Tuesday, December 2nd, an off-center construction lift caused a trailer to overturn on the on-ramp to Highway 18 and 151 from County Road PB, resulting in citations for the driver and the company.",
+    "mainText": "Regarding local safety, on November 29, a 17-year-old girl was cited for hit-and-run into an unattended vehicle and obstruction after a crash was reported.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-11",
-    "updateDate": "2026-12-11T11:04:47.603Z",
+    "updateDate": "2026-12-11T12:06:14.213Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "To wrap up, Culver's opens today at 10:00 AM, offering OREO Cookie Cheesecake as today's flavor of the day.",
+    "mainText": "Today's flavor is the classic OREO Cookie Cheesecake. The restaurant opens today at 10:00 AM so make sure to stop by and satisfy your sweet tooth.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
