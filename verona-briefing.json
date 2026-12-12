@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-11",
-    "updateDate": "2026-12-11T23:04:22.158Z",
+    "uid": "verona-balanced-weather-2026-12-12",
+    "updateDate": "2026-12-12T00:12:05.414Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We have clear skies at Badger Prairie County Park with a temperature of 35 degrees, and you can look forward to a waxing crescent moon tonight with an overnight low of 34 and no rain.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish. We have clear skies at Badger Prairie County Park with a temperature of 35 degrees. The moon is in a waxing crescent phase, and keep an eye out for the space station rising over Belleville towards Fitchburg at 5:48 AM, appearing about halfway up the sky. Tonight will be cold with a low of 34 degrees and no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-11",
-    "updateDate": "2026-12-11T23:04:22.158Z",
+    "uid": "verona-balanced-news-2026-12-12",
+    "updateDate": "2026-12-12T00:12:05.414Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared that the Century School Park ice rink is now open for the season, though it will be restricted to paid Christkindl Market event-goers from December 11 through December 13. Additionally, the city continues to provide engineering updates via their council meeting reports.",
+    "mainText": "In city news, the Century School Park Ice Rink is open for the 2026-2027 season, but please note that access is limited for Christkindl Market attendees through December 13. Additionally, the city continues to provide ongoing engineering service updates, with the latest reports available through the city website.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-11",
-    "updateDate": "2026-12-11T23:04:22.158Z",
+    "uid": "verona-balanced-events-2026-12-12",
+    "updateDate": "2026-12-12T00:12:05.414Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a lot going on in town today, including live music at Bailey's Run Vineyard and the festive Christkindlmarket at Century School Park. Looking ahead, you can catch more live music at the Wisconsin Brewing Company tomorrow.",
+    "mainText": "Looking ahead, there are currently no public events scheduled in the city for the next 30 days, but we will be sure to keep you informed as new activities are announced.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-11",
-    "updateDate": "2026-12-11T23:04:22.158Z",
+    "uid": "verona-balanced-police-2026-12-12",
+    "updateDate": "2026-12-12T00:12:05.414Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 4, officers were dispatched to a residence in the 100 block of Berkley Road where a 38-year-old man was arrested for disorderly conduct.",
+    "mainText": "In a noteworthy call from November 29, a 17-year-old driver was cited for hit and run and obstruction after she initially reported that another vehicle had struck her own parked car.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-11",
-    "updateDate": "2026-12-11T23:04:22.158Z",
+    "uid": "verona-balanced-culvers-2026-12-12",
+    "updateDate": "2026-12-12T00:12:05.414Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is a great day to stop by Culver's of Verona for the flavor of the day, OREO Cookie Cheesecake. The restaurant is currently open and will remain open until 10:30 PM tonight.",
+    "mainText": "Stop by Culver's of Verona today to enjoy the delicious OREO Cookie Cheesecake flavor. The store is currently open and serving customers until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
