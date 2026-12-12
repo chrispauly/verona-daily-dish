@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T21:03:44.413Z",
+    "updateDate": "2026-12-12T22:03:53.400Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: it is 52 degrees with overcast skies near the Verona Public Library, and we are under a waxing crescent moon.",
+    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we are looking at 50 degrees under overcast skies near Harriet Park.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T21:03:44.413Z",
+    "updateDate": "2026-12-12T22:03:53.400Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is open for the 2026-2027 season, but please note that access is reserved for Christkindl Market ticket holders through December 13. Additionally, the City Council continues to receive regular engineering updates from AECOM Inc. regarding local projects.",
+    "mainText": "City engineering reports are now updated through mid-December, and residents should note that the Century School Park Ice Rink is open, though access is restricted to Christkindl Market event goers today through December 13.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T21:03:44.413Z",
+    "updateDate": "2026-12-12T22:03:53.400Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do today, including the Christkindlmarket at Century School Park and live music at Bailey's Run Vineyard and Paddy Mac's. Looking ahead, you can catch trivia on December 16 at Hop Haus, Lake Lou-ee, and Paddy Mac's.",
+    "mainText": "We have a packed schedule with live music today at both Bailey's Run Vineyard and Paddy Mac's, plus the Christkindlmarket is underway at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T21:03:44.413Z",
+    "updateDate": "2026-12-12T22:03:53.400Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on November 29, a 17-year-old girl was cited for hit and run into an unattended vehicle and obstruction after an investigation into a crash.",
+    "mainText": "The Verona Police Department reported that on December 2, a construction lift being towed overturned on the on-ramp to Highway 18 and 151, resulting in citations for the driver and company.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T21:03:44.413Z",
+    "updateDate": "2026-12-12T22:03:53.400Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Caramel Fudge Cookie Dough. The store is currently open and will be serving up treats until 10:30 PM tonight.",
+    "mainText": "The Culver's flavor of the day is Caramel Fudge Cookie Dough, and with the store open until 10:30 PM, you have plenty of time to stop by for a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
