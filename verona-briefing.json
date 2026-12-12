@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T18:05:20.443Z",
+    "updateDate": "2026-12-12T19:03:52.228Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, we are looking at overcast skies and a temperature of 50 degrees near Badger Ridge Middle School.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we are seeing overcast skies at Fireman's Park with a current temperature of 52 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T18:05:20.443Z",
+    "updateDate": "2026-12-12T19:03:52.228Z",
     "titleText": "Verona City News",
-    "mainText": "We have no new city news or updates from the city email inbox to share with you at this hour.",
+    "mainText": "The Century School Park ice rink is open for the season with skating available through March 1, though please note that access is limited today through December 13 for the Christkindl Market.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T18:05:20.443Z",
+    "updateDate": "2026-12-12T19:03:52.228Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "It is a busy day in town. You can catch live music at Bailey's Run Vineyard or Paddy Mac's today, or soak in the holiday spirit at the Christkindlmarket in Century School Park.",
+    "mainText": "We have a busy weekend ahead, starting with live music today at Bailey's Run Vineyard and the festive Christkindlmarket at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T18:05:20.443Z",
+    "updateDate": "2026-12-12T19:03:52.228Z",
     "titleText": "Verona Police Report",
-    "mainText": "The Verona Police Department did not issue a weekly recap, so there is no specific incident information to share for the week.",
+    "mainText": "Regarding recent activity, on December 4, a 38-year-old Verona man was arrested for disorderly conduct at a residence on Berkley Road.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T18:05:20.443Z",
+    "updateDate": "2026-12-12T19:03:52.228Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Caramel Fudge Cookie Dough. The store is currently open for business and will remain open until 10:30 PM tonight.",
+    "mainText": "Today is the perfect day to enjoy the Caramel Fudge Cookie Dough flavor of the day, and you can head over to grab a scoop anytime until the store closes at 10:30 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
