@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T17:03:47.931Z",
+    "updateDate": "2026-12-12T18:05:20.443Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing clear skies and a temperature of 48 degrees, feeling like 36 at City Hall, under a waxing crescent moon.",
+    "mainText": "Hello, Verona! At 12 PM, we are looking at overcast skies and a temperature of 50 degrees near Badger Ridge Middle School.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T17:03:47.931Z",
+    "updateDate": "2026-12-12T18:05:20.443Z",
     "titleText": "Verona City News",
-    "mainText": "Century School Park's ice rink is open for the season, with special access rules through December 13 for the Christkindl Market. Additionally, the city continues to provide ongoing engineering service reports via AECOM Inc.",
+    "mainText": "We have no new city news or updates from the city email inbox to share with you at this hour.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T17:03:47.931Z",
+    "updateDate": "2026-12-12T18:05:20.443Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Enjoy a variety of local entertainment today, including live music at Bailey's Run Vineyard and the festive Christkindlmarket at Century School Park.",
+    "mainText": "It is a busy day in town. You can catch live music at Bailey's Run Vineyard or Paddy Mac's today, or soak in the holiday spirit at the Christkindlmarket in Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T17:03:47.931Z",
+    "updateDate": "2026-12-12T18:05:20.443Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 29, a 17-year-old girl was cited for hit-and-run into an unattended vehicle and for obstruction after police determined she had collided with a parked vehicle.",
+    "mainText": "The Verona Police Department did not issue a weekly recap, so there is no specific incident information to share for the week.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T17:03:47.931Z",
+    "updateDate": "2026-12-12T18:05:20.443Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Caramel Fudge Cookie Dough. The restaurant is currently open for your enjoyment and will remain open until 10:30 PM tonight.",
+    "mainText": "Today's delicious flavor of the day is Caramel Fudge Cookie Dough. The store is currently open for business and will remain open until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
