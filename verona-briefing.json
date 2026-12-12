@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T04:05:23.902Z",
+    "updateDate": "2026-12-12T05:06:36.208Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, it is a clear 35 degrees at Verona Community Park with a waxing crescent moon. The ISS passes overhead tonight, but you will not be able to see it due to the clouds. Tonight's low will be 35 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 36 degrees with overcast skies at the Verona Public Library and a waxing crescent moon. The overnight low will be 35 degrees with no rain expected. We have an ISS flyover tonight, but you will not be able to see it due to the cloud cover.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T04:05:23.902Z",
+    "updateDate": "2026-12-12T05:06:36.208Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is now open for the season with concessions and fire pits available, though access is restricted to Christkindl Market event goers through December 13. Additionally, the city continues to provide ongoing engineering service reports through AECOM, which are updated regularly for City Council meetings.",
+    "mainText": "The Century School Park Ice Rink is now open for the 2026-2027 season, featuring fire pits and skate rentals, though please note that access is restricted to ticketed Christkindl Market attendees from December 11 to 13.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T04:05:23.902Z",
+    "updateDate": "2026-12-12T05:06:36.208Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of activity this week, starting with live music at Bailey's Run and the Christkindlmarket both happening today. Looking ahead, you can catch live music at the Wisconsin Brewing Company tomorrow, followed by trivia and wellness events later in the week.",
+    "mainText": "Tomorrow is a busy day with live music at Bailey's Run and Paddy Mac's, along with the Christkindlmarket at Century School Park. Looking further ahead, join us for Yoga at Insight Wellness on December 14 or trivia nights at Hop Haus and Lake Lou-ee on December 16.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T04:05:23.902Z",
+    "updateDate": "2026-12-12T05:06:36.208Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 4, a disturbance on Berkley Road resulted in a local man being arrested for disorderly conduct.",
+    "mainText": "In our weekly police report, on December 4, a 25-year-old Madison woman was cited for failure to yield following a two-vehicle crash in the 300 block of Northern Lights Drive.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T04:05:23.902Z",
+    "updateDate": "2026-12-12T05:06:36.208Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is OREO Cookie Cheesecake. The restaurant is currently open, but please note they are closing in 25 minutes, so make sure to get there soon.",
+    "mainText": "Today's flavor was the delicious OREO Cookie Cheesecake. As the shop is now closed for the night, please look forward to tomorrow's flavor, Caramel Fudge Cookie Dough, when we reopen tomorrow at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
