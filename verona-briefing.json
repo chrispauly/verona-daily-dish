@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T14:04:07.599Z",
+    "updateDate": "2026-12-12T15:04:17.264Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we are looking at clear skies and 37 degrees by the Verona Public Library, though it feels like 26, so dress warmly.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish. We have clear skies by the Verona Area High School with an actual temperature of 40 degrees, though it certainly feels much cooler at 29 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T14:04:07.599Z",
+    "updateDate": "2026-12-12T15:04:17.264Z",
     "titleText": "Verona City News",
-    "mainText": "Century School Park is the place to be for the Christkindl Market running through December 13, where public ice skating is limited to ticket holders. Also, remember that the Recreation Department is available online or in person for your winter activity registrations.",
+    "mainText": "In city news, there are no updates or new emails to report, so we are keeping things simple today.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T14:04:07.599Z",
+    "updateDate": "2026-12-12T15:04:17.264Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a great lineup today with live music at Bailey's Run Vineyard and Paddy Mac's, plus the Christkindl Market at Century School Park. Tomorrow you can catch more music at Wisconsin Brewing Company.",
+    "mainText": "There is plenty to do with live music at Bailey's Run and Paddy Mac's happening today, and do not miss the festive Christkindlmarket over at Century School Park.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T14:04:07.599Z",
+    "updateDate": "2026-12-12T15:04:17.264Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on November 29, officers cited a 17-year-old girl for hit and run and obstruction following a vehicle crash.",
+    "mainText": "There is no police activity to report for this week, keeping our community updates light.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T14:04:07.599Z",
+    "updateDate": "2026-12-12T15:04:17.264Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Treat yourself to today's flavor, which is Caramel Fudge Cookie Dough. The store opens today at 10:00 AM and will remain open until 10:30 PM.",
+    "mainText": "You can look forward to the delicious Caramel Fudge Cookie Dough as the flavor of the day, and please remember that the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
