@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-12",
-    "updateDate": "2026-12-12T22:03:53.400Z",
+    "updateDate": "2026-12-12T23:03:39.554Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we are looking at 50 degrees under overcast skies near Harriet Park.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We are seeing temperatures of 49 degrees with light drizzle by the Verona Area High School. We have a Waxing Crescent moon, and while the space station will pass overhead tonight, you won't be able to see it due to the clouds. Expect the temperature to drop to an overnight low of 30 degrees with rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-12",
-    "updateDate": "2026-12-12T22:03:53.400Z",
+    "updateDate": "2026-12-12T23:03:39.554Z",
     "titleText": "Verona City News",
-    "mainText": "City engineering reports are now updated through mid-December, and residents should note that the Century School Park Ice Rink is open, though access is restricted to Christkindl Market event goers today through December 13.",
+    "mainText": "In city news, the Century School Park Ice Rink is officially open for the season, though please note that access is restricted to Christkindl Market ticket holders through December 13. Additionally, the city has released the latest engineering reports from AECOM, which are available for public review on the city website.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-12",
-    "updateDate": "2026-12-12T22:03:53.400Z",
+    "updateDate": "2026-12-12T23:03:39.554Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a packed schedule with live music today at both Bailey's Run Vineyard and Paddy Mac's, plus the Christkindlmarket is underway at Century School Park.",
+    "mainText": "It is a busy day in Verona today. You can enjoy live music at Bailey's Run or Paddy Mac's, and soak in the holiday spirit at the Christkindlmarket at Century School Park. Looking ahead, Wisconsin Brewing Company hosts live music tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-12",
-    "updateDate": "2026-12-12T22:03:53.400Z",
+    "updateDate": "2026-12-12T23:03:39.554Z",
     "titleText": "Verona Police Report",
-    "mainText": "The Verona Police Department reported that on December 2, a construction lift being towed overturned on the on-ramp to Highway 18 and 151, resulting in citations for the driver and company.",
+    "mainText": "The Verona Police Department reported that on November 29, a 17-year-old girl was involved in a vehicle collision and subsequently cited for hit and run into an unattended vehicle as well as obstruction.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-12",
-    "updateDate": "2026-12-12T22:03:53.400Z",
+    "updateDate": "2026-12-12T23:03:39.554Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is Caramel Fudge Cookie Dough, and with the store open until 10:30 PM, you have plenty of time to stop by for a scoop.",
+    "mainText": "Today's delicious flavor of the day is Caramel Fudge Cookie Dough. The store is currently open and will be serving until 10:30 PM, so there is still time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
