@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T19:03:45.895Z",
+    "updateDate": "2026-12-13T20:04:01.194Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we are seeing clear skies over Reddan Soccer Park with a temperature of 38 degrees.",
+    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: we have clear skies at Reddan Soccer Park with an actual temperature of 38 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T19:03:45.895Z",
+    "updateDate": "2026-12-13T20:04:01.194Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is now open for the 2026-2027 season, but please note that from December 11 through December 13, rink access is limited to Christkindl Market event goers.",
+    "mainText": "The Century School Park Ice Rink is open for the 2026-2027 season, featuring concessions and rentals. Please note that access is limited today for the Christkindlmarket event.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T19:03:45.895Z",
+    "updateDate": "2026-12-13T20:04:01.194Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "While there are no events scheduled for the next 30 days, we encourage residents to visit the city website for future updates on community happenings.",
+    "mainText": "We have a busy couple of days ahead. We have the Christkindlmarket today and live music at Bailey's Run today. Looking ahead to tomorrow, enjoy music at Wisconsin Brewing Company or check out yoga at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T19:03:45.895Z",
+    "updateDate": "2026-12-13T20:04:01.194Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly police report, on December 4, a 25-year-old was cited for failure to yield the right of way following a two-vehicle crash on Northern Lights Drive.",
+    "mainText": "On December 4th, officers responded to a disturbance at a residence on Berkley Road, which resulted in an arrest for disorderly conduct.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T19:03:45.895Z",
+    "updateDate": "2026-12-13T20:04:01.194Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Treat yourself to today's flavor of the day, Mint Cookie; the store is currently open and will remain open until 10 PM tonight.",
+    "mainText": "Treat yourself to today's delicious Mint Cookie flavor of the day. The store is currently open and will remain open until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
