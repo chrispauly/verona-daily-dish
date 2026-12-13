@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T09:04:21.446Z",
+    "updateDate": "2026-12-13T10:04:03.200Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish. It is a clear 30 degrees near the Military Ridge State Trail under a waxing crescent moon. Also, look up at 5:01 AM to spot the ISS as it rises over Belleville and travels toward Fitchburg.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: we have clear skies with a temperature of 30 degrees, feeling like 21 near Harriet Park under a waxing crescent moon. Also, keep an eye out for the International Space Station as it passes from the direction of Belleville toward Fitchburg, appearing low near the horizon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T09:04:21.446Z",
+    "updateDate": "2026-12-13T10:04:03.200Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink is open for the season until March 1st. Skating costs $2 for residents and $5 for non-residents, with equipment rentals available. Additionally, city engineering reports remain available for public review through the city website.",
+    "mainText": "City updates include the opening of the Century School Park ice rink, which runs through March 1. Please note that through December 13, access is reserved for Christkindl Market ticket holders. Additionally, the city has released updated engineering reports from the latest council meetings.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T09:04:21.446Z",
+    "updateDate": "2026-12-13T10:04:03.200Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can enjoy live music at Bailey's Run or visit the Christkindlmarket at Century School Park. Looking ahead, you can catch live music at Wisconsin Brewing Company tomorrow or try a yoga class at Insight Wellness.",
+    "mainText": "There is plenty to do this weekend, starting with live music today at Bailey's Run and the festive Christkindl Market at Century School Park. Tomorrow, you can catch more live music at Wisconsin Brewing Company or check out a yoga session at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T09:04:21.446Z",
+    "updateDate": "2026-12-13T10:04:03.200Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police recap, on November 29 officers investigated a vehicle crash where the driver was eventually cited for hit and run and obstruction after providing a false report.",
+    "mainText": "Regarding the weekly report, on November 29, officers investigated a vehicle collision where a 17-year-old girl was eventually cited for hit-and-run into an unattended vehicle and obstruction.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T09:04:21.446Z",
+    "updateDate": "2026-12-13T10:04:03.200Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Mint Cookie and the store opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day is Mint Cookie. The store is currently closed, but you can head over when it opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
