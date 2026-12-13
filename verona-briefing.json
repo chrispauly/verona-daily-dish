@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T07:03:59.817Z",
+    "updateDate": "2026-12-13T08:05:52.890Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. We are seeing overcast skies at Badger Prairie County Park with temperatures at 33 degrees and a waxing crescent moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is 31 degrees with clear skies at Fireman's Park and a waxing crescent moon. Look to the sky at 5:01 AM as the International Space Station rises over Belleville and heads toward Fitchburg.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T07:03:59.817Z",
+    "updateDate": "2026-12-13T08:05:52.890Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink is now open for the season, though please note that through December 13, access is restricted to those attending the Christkindl Market event. Additionally, the City of Verona continues to maintain detailed engineering reports via AECOM for ongoing infrastructure oversight.",
+    "mainText": "The Century School Park Ice Rink is now open for the season, though access is limited today for Christkindl Market event-goers. Also, the city continues to provide regular engineering updates through AECOM for public review.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T07:03:59.817Z",
+    "updateDate": "2026-12-13T08:05:52.890Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community today, including live music at Bailey's Run Vineyard and the Christkindlmarket at Century School Park. Looking ahead, you can catch live music at the Wisconsin Brewing Company tomorrow, followed by yoga at Insight Wellness.",
+    "mainText": "Today brings live music to Bailey's Run and the Christkindlmarket at Century School Park. Tomorrow, you can enjoy yoga at Insight Wellness, and look forward to trivia nights at Hop Haus and Wisconsin Brewing Company early next week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T07:03:59.817Z",
+    "updateDate": "2026-12-13T08:05:52.890Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report regarding service calls from the Verona Police Department, on November 29, an incident occurred involving a 17-year-old resident who was cited for hit-and-run into an unattended vehicle and obstruction after a traffic collision investigation.",
+    "mainText": "Looking at the police report for the week of November 29th, on December 4th, a 38-year-old Verona man was arrested for disorderly conduct following a disturbance on Berkley Road.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T07:03:59.817Z",
+    "updateDate": "2026-12-13T08:05:52.890Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "If you are craving something sweet, today's flavor of the day is Mint Cookie. The store opens today at 10:00 AM, so be sure to stop by and enjoy a scoop.",
+    "mainText": "The flavor of the day is Mint Cookie. The store opens today at 10:00 AM and will be serving until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
