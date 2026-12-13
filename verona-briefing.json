@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T03:06:02.953Z",
+    "updateDate": "2026-12-13T04:05:47.372Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, we are seeing overcast skies near Badger Ridge Middle School. The moon is in a waxing crescent phase, and we expect an overnight low of 30 degrees with no rain in the forecast. While there is an ISS pass tonight, we unfortunately cannot view it due to the clouds.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. It is 36 degrees with overcast skies near Reddan Soccer Park. The moon is a waxing crescent, and while the ISS is passing overhead early tomorrow morning, it is too overcast to see it. Expect an overnight low of 30 degrees with no rain.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T03:06:02.953Z",
+    "updateDate": "2026-12-13T04:05:47.372Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that the Century School Park ice rink is open through March 1, though please note that rink access is restricted to Christkindl Market attendees through December 13. Additionally, the latest engineering reports for the City of Verona are now available on the city website.",
+    "mainText": "The Century School Park Ice Rink has officially kicked off its season. Be aware that through December 13, rink access is limited to Christkindl Market event goers. For those keeping up with city infrastructure, engineering reports are available through the city website.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T03:06:02.953Z",
+    "updateDate": "2026-12-13T04:05:47.372Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, you can enjoy live music at Bailey's Run and Paddy Mac's or visit the Christkindl Market at Century School Park. Looking ahead, Wisconsin Brewing Company hosts live music tomorrow, and you can join yoga at Insight Wellness this Sunday.",
+    "mainText": "We have a busy schedule today with the Christkindlmarket at Century School Park, plus live music performances happening at Bailey's Run and Paddy Mac's. Looking ahead, you can catch more music at Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T03:06:02.953Z",
+    "updateDate": "2026-12-13T04:05:47.372Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 4, a single-vehicle crash occurred on Wildcat Way, where an 18-year-old was cited for unreasonable and imprudent speed after striking a curb.",
+    "mainText": "In a report regarding incidents from November 29 through December 5, officers responded to a collision on November 29 involving a 17-year-old who was subsequently cited for hit-and-run into an unattended vehicle and for obstruction.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T03:06:02.953Z",
+    "updateDate": "2026-12-13T04:05:47.372Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Caramel Fudge Cookie Dough. The store is currently open and will remain open until 10:30 PM this evening.",
+    "mainText": "You have just enough time to grab a scoop of today's flavor, Caramel Fudge Cookie Dough. The store is currently open but will be closing its doors in 24 minutes, so head over soon to enjoy your dessert.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
