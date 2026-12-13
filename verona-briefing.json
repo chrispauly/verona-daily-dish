@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T14:04:15.258Z",
+    "updateDate": "2026-12-13T15:03:55.804Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we are looking at clear skies and 30 degrees down by the Military Ridge State Trail.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: we are seeing clear skies at City Hall with a temperature of 31 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T14:04:15.258Z",
+    "updateDate": "2026-12-13T15:03:55.804Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is open for the season, though you should note that access is limited through December 13 for the Christkindl Market. Additionally, the city continues to provide ongoing engineering service updates through AECOM.",
+    "mainText": "Century School Park is hosting the Christkindl Market through December 13, so rink access is limited to event ticket holders. Additionally, engineering reports remain available on the city website for those interested in local infrastructure updates.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T14:04:15.258Z",
+    "updateDate": "2026-12-13T15:03:55.804Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this weekend. Live music is taking place today at Bailey's Run Vineyard and at the Wisconsin Brewing Company tomorrow, while the Christkindlmarket is happening today at Century School Park.",
+    "mainText": "There is plenty to do with the Christkindlmarket and live music at Bailey's Run Vineyard happening today. Tomorrow, you can join a yoga session at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T14:04:15.258Z",
+    "updateDate": "2026-12-13T15:03:55.804Z",
     "titleText": "Verona Police Report",
-    "mainText": "On November 29, officers investigated a collision involving a 17-year-old driver, which resulted in citations for hit-and-run and obstruction.",
+    "mainText": "In our weekly police report, on December 2, a construction lift overturned on the on-ramp to the highway. The driver was cited for failing to secure the load and operating without a license.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T14:04:15.258Z",
+    "updateDate": "2026-12-13T15:03:55.804Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Mint Cookie. The store will open today at 10:00 AM, so be sure to stop by and enjoy a treat.",
+    "mainText": "Today is the perfect day for some Mint Cookie custard, and since the store is currently getting ready for the day, you can head over when they open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
