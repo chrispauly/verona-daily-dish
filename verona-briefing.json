@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-14",
-    "updateDate": "2026-12-14T20:04:29.923Z",
+    "updateDate": "2026-12-14T21:04:11.473Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish. We are looking at overcast skies and 37 degrees near Harriet Park.",
+    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: it is 37 degrees with overcast skies near Verona City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-14",
-    "updateDate": "2026-12-14T20:04:29.923Z",
+    "updateDate": "2026-12-14T21:04:11.473Z",
     "titleText": "Verona City News",
-    "mainText": "The Military Ridge State Trail is undergoing a major transformation. The city is replacing existing bridges and paving the trail with asphalt to provide better connectivity and accessibility for the community, following a long-standing vision from the Department of Natural Resources.",
+    "mainText": "The City of Verona is advancing the Military Ridge State Trail paving project, which aims to improve trail connectivity and accessibility with new asphalt and bridge replacements scheduled through 2027.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-14",
-    "updateDate": "2026-12-14T20:04:29.923Z",
+    "updateDate": "2026-12-14T21:04:11.473Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy week ahead in Verona. Today, you can catch Yoga at Insight Wellness. Tomorrow, we have a variety of trivia options including events at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's and pizza at Lake Lou-ee. Looking further ahead, join us for trivia at The Bogey Factory and arts events on Thursday.",
+    "mainText": "Currently, there are no specific community events scheduled for the next 30 days, but we will keep you updated as soon as new gatherings are added to the city calendar.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-14",
-    "updateDate": "2026-12-14T20:04:29.923Z",
+    "updateDate": "2026-12-14T21:04:11.473Z",
     "titleText": "Verona Police Report",
-    "mainText": "Reviewing the police department records, on November 29, officers investigated a vehicle collision where a 17-year-old girl was cited for hit-and-run into an unattended vehicle and for obstruction.",
+    "mainText": "In a noteworthy call from the past week, on December 2, a construction lift being towed on a trailer overturned on the US Highway 18 and 151 on-ramp from County Trunk PB, requiring a temporary ramp closure.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-14",
-    "updateDate": "2026-12-14T20:04:29.923Z",
+    "updateDate": "2026-12-14T21:04:11.473Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is Chocolate Covered Strawberry. The restaurant is currently open for you to enjoy a scoop, and they will be serving guests until 10 PM tonight.",
+    "mainText": "Today's flavor of the day is Chocolate Covered Strawberry. The restaurant is currently open for business, so stop by anytime before they close their doors at 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
