@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-13",
-    "updateDate": "2026-12-13T23:03:58.850Z",
+    "uid": "verona-balanced-weather-2026-12-14",
+    "updateDate": "2026-12-14T00:12:00.799Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. It is 32 degrees and clear at Fireman Park with a beautiful waxing crescent moon. Tonight, the temperature will drop to an overnight low of 23 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 6 PM, it is 31 degrees with clear skies at Reddan Soccer Park and a waxing crescent moon in the sky. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Tonight, the low will be 24 degrees and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-13",
-    "updateDate": "2026-12-13T23:03:58.850Z",
+    "uid": "verona-balanced-news-2026-12-14",
+    "updateDate": "2026-12-14T00:12:00.799Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona reports that Century School Park ice rink is open for the season, though it is reserved for paid Christkindl Market attendees through December 13. Also, remember that applications for 2027 dog licenses are now available at City Hall.",
+    "mainText": "The city has announced that Century School Park is hosting its ice rink season through March 1, 2026, though access is currently restricted to ticketed Christkindl Market guests. Additionally, registration for 2027 dog licenses is now open, with applications available at City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-13",
-    "updateDate": "2026-12-13T23:03:58.850Z",
+    "uid": "verona-balanced-events-2026-12-14",
+    "updateDate": "2026-12-14T00:12:00.799Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy weekend ahead with the Christkindlmarket today, followed by live music at the Wisconsin Brewing Company tomorrow and yoga at Insight Wellness also taking place tomorrow.",
+    "mainText": "We have a busy weekend ahead, starting today with the Christkindlmarket at Century School Park and live music at Bailey's Run Vineyard. Tomorrow, you can catch more live music at the Wisconsin Brewing Company or check out a yoga session at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-13",
-    "updateDate": "2026-12-13T23:03:58.850Z",
+    "uid": "verona-balanced-police-2026-12-14",
+    "updateDate": "2026-12-14T00:12:00.799Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the police weekly report, on November 29 at 3:24 PM, officers responded to a two vehicle crash on CTH PB at American Way where a 38 year old woman was cited for failure to yield the right of way.",
+    "mainText": "In a recent report, on December 2, an officer responded to a traffic hazard where a construction lift trailer overturned on the on-ramp to the highway from CTH-PB, resulting in a temporary ramp closure.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-13",
-    "updateDate": "2026-12-13T23:03:58.850Z",
+    "uid": "verona-balanced-culvers-2026-12-14",
+    "updateDate": "2026-12-14T00:12:00.799Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for a serving of Double Strawberry today, as the restaurant is currently open and serving until 11:00 PM.",
+    "mainText": "Culver's is serving up their delicious Oreo Reese's Cheesecake flavor today and they are open until 10:00 PM, so make sure to stop by and satisfy your sweet tooth before they close for the night.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
