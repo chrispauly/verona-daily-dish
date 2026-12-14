@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-14",
-    "updateDate": "2026-12-14T16:05:52.128Z",
+    "updateDate": "2026-12-14T17:04:22.209Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: expect overcast skies and a temperature of 31 degrees near the Verona Public Library.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we have overcast skies and a temperature of 34 degrees near the Military Ridge State Trail.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-14",
-    "updateDate": "2026-12-14T16:05:52.128Z",
+    "updateDate": "2026-12-14T17:04:22.209Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park Ice Rink is now open for the season, though please note that through December 13, access is exclusive to Christkindl Market ticket holders. Additionally, the city is now accepting 2027 dog license applications at City Hall.",
+    "mainText": "The Century School Park Ice Rink is officially open for the season, with admission fees of 2 dollars for residents and 5 dollars for non-residents. Also, don't forget to submit your 2027 dog license applications at City Hall via mail or the drop box.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-14",
-    "updateDate": "2026-12-14T16:05:52.128Z",
+    "updateDate": "2026-12-14T17:04:22.209Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a lot going on in our community, starting with Yoga at Insight Wellness today. Tomorrow is packed with local favorites, including trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, as well as live music at Paddy Mac's.",
+    "mainText": "There is plenty to do in town, starting with Yoga at Insight Wellness today. Tomorrow, you can enjoy trivia at Hop Haus, Lake Lou-ee, or Paddy Mac's, plus live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-14",
-    "updateDate": "2026-12-14T16:05:52.128Z",
+    "updateDate": "2026-12-14T17:04:22.209Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the police department's weekly activity, on Friday, November 29, a 17-year-old girl was cited for hit-and-run into an unattended vehicle and obstruction following an investigation into a reported collision.",
+    "mainText": "In our weekly report, on November 29, a local girl was cited for a hit-and-run into an unattended vehicle and obstruction following an investigation into a collision.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-14",
-    "updateDate": "2026-12-14T16:05:52.128Z",
+    "updateDate": "2026-12-14T17:04:22.209Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "For those with a sweet tooth, today's flavor is Chocolate Covered Strawberry. The restaurant is currently open and will remain so until 10 PM tonight.",
+    "mainText": "Stop by Culver's today to enjoy the Chocolate Covered Strawberry flavor of the day; the store is currently open and will remain open until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
