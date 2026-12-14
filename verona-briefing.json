@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-14",
-    "updateDate": "2026-12-14T04:05:55.338Z",
+    "updateDate": "2026-12-14T05:05:44.369Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. We have clear skies at Verona City Hall with a temperature of 26 degrees. The ISS will pass overhead tonight, but you will not be able to see it due to the clouds. Expect an overnight low of 23 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. It is 25 degrees at Verona Community Park with partly cloudy skies and a waxing crescent moon. The ISS passes overhead tonight, but it will be obscured by cloud cover. Overnight, we will see a low of 23 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-14",
-    "updateDate": "2026-12-14T04:05:55.338Z",
+    "updateDate": "2026-12-14T05:05:44.369Z",
     "titleText": "Verona City News",
-    "mainText": "Century School Park Ice Rink is now open for the season, though please note that access is limited for those attending the Christkindl Market through December 13. Additionally, dog owners can now submit their 2027 license applications at City Hall.",
+    "mainText": "The city has announced that the Century School Park ice rink is open for the 2026-2027 season, featuring concessions and fire pits, though access is restricted to Christkindl Market ticket holders through December 13. Additionally, please note that dog license applications for 2027 are now available at City Hall.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-14",
-    "updateDate": "2026-12-14T04:05:55.338Z",
+    "updateDate": "2026-12-14T05:05:44.369Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this weekend, starting with the Christkindl Market today and live music at Bailey's Run today. Tomorrow, you can enjoy live music at Wisconsin Brewing Company or check out a yoga class at Insight Wellness.",
+    "mainText": "There is plenty to do in town this week. You can attend Yoga at Insight Wellness tomorrow. On December 16, head out for trivia at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's, and enjoy live music at Paddy Mac's as well.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-14",
-    "updateDate": "2026-12-14T04:05:55.338Z",
+    "updateDate": "2026-12-14T05:05:44.369Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on November 29, a 17-year-old was cited for hit and run and obstruction following an investigation into a vehicle collision.",
+    "mainText": "Regarding the weekly police report, on December 2, officers responded to a highway ramp incident where a construction lift trailer overturned. The driver was cited for failing to secure the load and operating without a license.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-14",
-    "updateDate": "2026-12-14T04:05:55.338Z",
+    "updateDate": "2026-12-14T05:05:44.369Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's of Verona is currently closed for the night. Tomorrow, you can look forward to the Chocolate Covered Strawberry flavor of the day when they open at 10 AM.",
+    "mainText": "Culver's of Verona is currently closed for the night. Today's flavor was Mint Cookie, but be sure to stop by tomorrow when they open at 10:00 AM to try the featured flavor, Chocolate Covered Strawberry.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
