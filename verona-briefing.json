@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-15",
-    "updateDate": "2026-12-15T19:04:14.122Z",
+    "updateDate": "2026-12-15T20:04:52.730Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have partly cloudy skies and 31 degrees at the Verona Area High School.",
+    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: we are looking at clear skies and 31 degrees at Reddan Soccer Park, with the moon currently in its first quarter phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-15",
-    "updateDate": "2026-12-15T19:04:14.122Z",
+    "updateDate": "2026-12-15T20:04:52.730Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared important updates regarding the Military Ridge State Trail paving project, which aims to provide year-round accessibility. Crews have already finished work on the box culvert bridge near Lincoln Street, with more paving and construction scheduled through next summer.",
+    "mainText": "City officials are moving forward with the Military Ridge State Trail paving project. This initiative, supported by a land use agreement with the DNR, will replace bridges and add asphalt to ensure year-round access for residents.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-15",
-    "updateDate": "2026-12-15T19:04:14.122Z",
+    "updateDate": "2026-12-15T20:04:52.730Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "It is a busy week for fun in Verona! Today, you can catch trivia at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's. Tomorrow, look out for live music at Paddy Mac's, yoga sessions, or pizza and a pitcher night at Lake Lou-ee.",
+    "mainText": "We have a packed schedule of trivia today at Hop Haus, Lake Lou-ee, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza and pitchers at Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-15",
-    "updateDate": "2026-12-15T19:04:14.122Z",
+    "updateDate": "2026-12-15T20:04:52.730Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly police report, on December 11, officers responded to two different vehicle crashes on Northern Lights Road and Wynnwood Drive, with citations issued for lane deviation and inattentive driving.",
+    "mainText": "In the weekly report, on December 8, officers responded to a retail theft on Wildcat Way, where a juvenile was cited for stealing candy, gum, and soda.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-15",
-    "updateDate": "2026-12-15T19:04:14.122Z",
+    "updateDate": "2026-12-15T20:04:52.730Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day at Culver's is the delicious Chocolate Caramel Twist. The restaurant is currently open and will be serving until 10 PM tonight.",
+    "mainText": "Stop by Culver's today to enjoy the delicious Chocolate Caramel Twist. They are currently open and will remain open until 10 PM this evening.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
