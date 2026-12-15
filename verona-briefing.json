@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-15",
-    "updateDate": "2026-12-15T06:08:18.407Z",
+    "updateDate": "2026-12-15T07:06:22.789Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish. We are experiencing fair conditions at Verona Community Park. You might want to set an alarm for 5:03 AM to catch the International Space Station crossing the sky. It will rise in the south southwest over Belleville and travel toward the east northeast over the Fitchburg and Madison area, reaching about halfway up the sky for a three-minute pass.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: we are seeing overcast skies at Harriet Park under a first quarter moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-15",
-    "updateDate": "2026-12-15T06:08:18.407Z",
+    "updateDate": "2026-12-15T07:06:22.789Z",
     "titleText": "Verona City News",
-    "mainText": "Regarding city news, the Verona Area Community Food Drive is currently running through December 31. They are looking for non-perishable food items and monetary donations for the Badger Prairie Needs Network, with drop-off locations available at City Hall, the library, and several other local spots.",
+    "mainText": "The community is currently collecting donations for the Badger Prairie Needs Network through December 31, with drop-off locations at City Hall, the library, and the Senior Center among others.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-15",
-    "updateDate": "2026-12-15T06:08:18.407Z",
+    "updateDate": "2026-12-15T07:06:22.789Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Currently, there are no local events scheduled on our calendar for the next 30 days, but we will be sure to update you as soon as that changes.",
+    "mainText": "Looking ahead at the local calendar, there are currently no upcoming events listed for the next month.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-15",
-    "updateDate": "2026-12-15T06:08:18.407Z",
+    "updateDate": "2026-12-15T07:06:22.789Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from the police department, on December 8, officers handled a retail theft incident on Wildcat Way involving a juvenile who was later detained and cited for stealing approximately 30 dollars worth of items.",
+    "mainText": "Regarding the recent police activity, on December 8, officers handled a report of retail theft at a store on Wildcat Way involving a juvenile suspect.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-15",
-    "updateDate": "2026-12-15T06:08:18.407Z",
+    "updateDate": "2026-12-15T07:06:22.789Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "For your dessert needs today, the flavor of the day is Chocolate Caramel Twist. The restaurant opens today at 10:00 AM, so stop by to enjoy a scoop later this morning.",
+    "mainText": "Today's flavor of the day is Chocolate Caramel Twist, and you can stop by when the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
