@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-15",
-    "updateDate": "2026-12-15T07:06:22.789Z",
+    "updateDate": "2026-12-15T08:06:14.547Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: we are seeing overcast skies at Harriet Park under a first quarter moon.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: we are seeing overcast skies with a temperature of 21 degrees near the Verona Public Library, and we are currently under a first quarter moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-15",
-    "updateDate": "2026-12-15T07:06:22.789Z",
+    "updateDate": "2026-12-15T08:06:14.547Z",
     "titleText": "Verona City News",
-    "mainText": "The community is currently collecting donations for the Badger Prairie Needs Network through December 31, with drop-off locations at City Hall, the library, and the Senior Center among others.",
+    "mainText": "The city is currently promoting the Verona Area Community Food Drive which accepts non-perishable food and monetary donations for the Badger Prairie Needs Network through December 31st. Additionally, public works is continuing the Military Ridge State Trail paving project to improve long-term accessibility.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-15",
-    "updateDate": "2026-12-15T07:06:22.789Z",
+    "updateDate": "2026-12-15T08:06:14.547Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking ahead at the local calendar, there are currently no upcoming events listed for the next month.",
+    "mainText": "There are plenty of ways to get involved today including trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus look for yoga tomorrow at Insight Wellness and Wednesday pizza specials.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-15",
-    "updateDate": "2026-12-15T07:06:22.789Z",
+    "updateDate": "2026-12-15T08:06:14.547Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the recent police activity, on December 8, officers handled a report of retail theft at a store on Wildcat Way involving a juvenile suspect.",
+    "mainText": "During the week of December 6th through December 12th, the police department reported several incidents, including a significant arrest on Monday, December 7th, involving an O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-15",
-    "updateDate": "2026-12-15T07:06:22.789Z",
+    "updateDate": "2026-12-15T08:06:14.547Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Chocolate Caramel Twist, and you can stop by when the store opens today at 10:00 AM.",
+    "mainText": "Today's delicious flavor of the day is Chocolate Caramel Twist, and you can stop by when the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
