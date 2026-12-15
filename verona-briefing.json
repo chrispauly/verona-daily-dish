@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-15",
-    "updateDate": "2026-12-15T16:06:00.544Z",
+    "updateDate": "2026-12-15T17:03:34.248Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: we have fair conditions today at the Military Ridge State Trail, with temperatures holding steady at 70 degrees.",
+    "mainText": "Hello, Verona! At 11 AM, the temperature is 27 degrees with a feels-like temperature of 18 under clear skies at Fireman's Park.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-15",
-    "updateDate": "2026-12-15T16:06:00.544Z",
+    "updateDate": "2026-12-15T17:03:34.248Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is hosting a community food drive until December 31. You can drop off non-perishable food items or personal care supplies at various locations, including City Hall, the Senior Center, the Public Library, or the Chamber of Commerce to support the Badger Prairie Needs Network.",
+    "mainText": "The City of Verona continues progress on the Military Ridge State Trail paving project, which aims to provide year-round accessibility. Recent updates include completed bridge construction near Lincoln Street and upcoming work scheduled for spring 2027.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-15",
-    "updateDate": "2026-12-15T16:06:00.544Z",
+    "updateDate": "2026-12-15T17:03:34.248Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community today, including trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead, you can enjoy live music at Paddy Mac's tomorrow or check out yoga at Insight Wellness.",
+    "mainText": "There is plenty to do in town, starting with trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's happening today, followed by live music and yoga sessions available tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-15",
-    "updateDate": "2026-12-15T16:06:00.544Z",
+    "updateDate": "2026-12-15T17:03:34.248Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on December 8, a convenience store on Wildcat Way reported a retail theft where a juvenile attempted to take items, but the individual was later detained by officers.",
+    "mainText": "In a report covering December 6th through December 12th, the Verona Police Department noted that on Monday December 8th, a juvenile was cited for retail theft following an incident at a convenience store on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-15",
-    "updateDate": "2026-12-15T16:06:00.544Z",
+    "updateDate": "2026-12-15T17:03:34.248Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Chocolate Caramel Twist. The Verona location is currently open and serving until 10:00 PM, so stop by soon to grab your favorite treat.",
+    "mainText": "Stop by Culver's today to enjoy the Chocolate Caramel Twist flavor of the day; the restaurant is currently open and will remain so until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
