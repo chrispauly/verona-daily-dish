@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-14",
-    "updateDate": "2026-12-14T23:04:06.190Z",
+    "uid": "verona-balanced-weather-2026-12-15",
+    "updateDate": "2026-12-15T00:11:37.714Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We are seeing overcast skies at Badger Prairie County Park with a temperature of 32 degrees and a waxing crescent moon. The overnight low will be 21 degrees with no rain predicted. While the ISS passes overhead tonight, you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish. We have overcast skies at Reddan Soccer Park, a first quarter moon, and the ISS will pass overhead tonight, though you won't be able to see it due to the clouds. Expect an overnight low of 20 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-14",
-    "updateDate": "2026-12-14T23:04:06.190Z",
+    "uid": "verona-balanced-news-2026-12-15",
+    "updateDate": "2026-12-15T00:11:37.714Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is reminding residents that the community food drive is underway through December 31, collecting items like canned goods and personal care products at various city buildings, while the Military Ridge State Trail paving project continues with major construction phases scheduled for 2027.",
+    "mainText": "In city news, the Verona Area Community Food Drive is collecting donations through December 31 for the Badger Prairie Needs Network. You can drop off items like canned fruit and chunky soup at City Hall, the library, or the senior center. Additionally, the Military Ridge State Trail paving project continues with design updates as the city works to improve local connectivity.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-14",
-    "updateDate": "2026-12-14T23:04:06.190Z",
+    "uid": "verona-balanced-events-2026-12-15",
+    "updateDate": "2026-12-15T00:11:37.714Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can head to Yoga at Insight Wellness, and tomorrow marks a busy day for trivia fans with events at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "We have a variety of happenings to keep you busy. Yoga at Insight Wellness is taking place today. Looking into tomorrow, you can catch trivia at Hop Haus Brewing Company, Wisconsin Brewing Company, or Paddy Mac's, plus live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-14",
-    "updateDate": "2026-12-14T23:04:06.190Z",
+    "uid": "verona-balanced-police-2026-12-15",
+    "updateDate": "2026-12-15T00:11:37.714Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on December 12, a 22-year-old man was arrested for his first O W I offence after being pulled over for an expired registration.",
+    "mainText": "Looking at the police report from December 8, a 15-year-old juvenile was detained and cited for retail theft after a candy and soda theft at a convenience store on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-14",
-    "updateDate": "2026-12-14T23:04:06.190Z",
+    "uid": "verona-balanced-culvers-2026-12-15",
+    "updateDate": "2026-12-15T00:11:37.714Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Chocolate Covered Strawberry, and since the store is open until 10 PM, you have plenty of time to stop by for a scoop.",
+    "mainText": "Today's flavor of the day is the delicious Chocolate Covered Strawberry. The store is currently open until 10:00 PM, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
