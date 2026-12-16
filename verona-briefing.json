@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-16",
-    "updateDate": "2026-12-16T15:03:26.023Z",
+    "updateDate": "2026-12-16T16:03:14.090Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: expect 16-degree temperatures and partly cloudy skies near Verona City Hall.",
+    "mainText": "Hello, Verona! At 10 AM, we are seeing clear skies and a temperature of 21 degrees outside the Public Library.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-16",
-    "updateDate": "2026-12-16T15:03:26.023Z",
+    "updateDate": "2026-12-16T16:03:14.090Z",
     "titleText": "Verona City News",
-    "mainText": "For city updates, the 2027 Spring Election candidate packets are now available at the City Clerk office, and remember that community members can contribute donations to the food drive at various drop-off locations through December 31.",
+    "mainText": "The City Clerk's office has released candidate packets for the 2027 Spring Election, which must be submitted by January 5, and residents are also encouraged to participate in the community food drive through the end of the month.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-16",
-    "updateDate": "2026-12-16T15:03:26.023Z",
+    "updateDate": "2026-12-16T16:03:14.090Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town with live music at Paddy Mac's, yoga at Insight Wellness, and pizza at Lake Lou-ee all scheduled for today, followed by trivia at The Bogey Factory tomorrow.",
+    "mainText": "Today you can enjoy live music at Paddy Mac or yoga at Insight Wellness, and tomorrow you can look forward to trivia nights at The Bogey Factory and the Art House 360 Thursday events.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-16",
-    "updateDate": "2026-12-16T15:03:26.023Z",
+    "updateDate": "2026-12-16T16:03:14.090Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from the police department, a 30-year-old man was arrested for his third O W I offence on Tuesday, December 9.",
+    "mainText": "In a recent report, on December 11, a 30 year old man was cited for unsafe lane deviation following a two vehicle crash on Northern Lights Road.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-16",
-    "updateDate": "2026-12-16T15:03:26.023Z",
+    "updateDate": "2026-12-16T16:03:14.090Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can satisfy your sweet tooth with today's flavor, Devil's Food Cake, and the store will be ready to serve you when they open today at 10:00 AM.",
+    "mainText": "Culver's of Verona is open until 10 PM today, so stop by to enjoy their featured flavor of the day, Devil's Food Cake.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
