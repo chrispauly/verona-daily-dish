@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-16",
-    "updateDate": "2026-12-16T04:06:19.861Z",
+    "updateDate": "2026-12-16T05:03:38.457Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: skies are clear over Verona Area High School with a temperature of 17 degrees that feels like 10 under a First Quarter moon. Expect overnight temperatures to drop to around 12 degrees with no rain predicted. Early risers can spot the International Space Station at 5:51 AM, rising near Mount Horeb in the west southwest and traveling about halfway up the sky toward Madison.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. It is 15 degrees with clear skies at Verona City Hall and a first quarter moon. The overnight low will be 11 degrees with no rain predicted. If you are an early riser, the ISS will be visible tomorrow at 5:51 AM, rising in the west southwest over Mount Horeb and traveling toward the northeast near the Home Depot.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-16",
-    "updateDate": "2026-12-16T04:06:19.861Z",
+    "updateDate": "2026-12-16T05:03:38.457Z",
     "titleText": "Verona City News",
-    "mainText": "City news highlights the Military Ridge State Trail project, a long-standing initiative designed to replace existing bridges and pave the trail with asphalt for year-round accessibility. Additionally, the Verona Area Community Food Drive is collecting non-perishable food and personal care items through December 31st at City Hall and the library to support the Badger Prairie Needs Network.",
+    "mainText": "The City of Verona is progressing on the Military Ridge State Trail paving project, which aims to provide year round accessibility. Recent meetings have finalized plans for trail closures and bridge designs, with paving scheduled for the summer of 2027.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-16",
-    "updateDate": "2026-12-16T04:06:19.861Z",
+    "updateDate": "2026-12-16T05:03:38.457Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Local events feature several trivia opportunities today, including Hop Haus Trivia at Hop Haus Brewing Co and Quizmasters Trivia at Lake Lou-ee. Looking ahead to tomorrow, Paddy Mac's hosts live music and Lake Lou-ee offers Wednesday Pizza and a Pitcher.",
+    "mainText": "There is plenty to do in Verona tomorrow, including live music at Paddy Mac's, yoga sessions at Insight Wellness, and a pizza and a pitcher event at the Wisconsin Brewing Company.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-16",
-    "updateDate": "2026-12-16T04:06:19.861Z",
+    "updateDate": "2026-12-16T05:03:38.457Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the police recap, officers conducted a traffic stop on Wednesday, December 9th, arresting a 30-year-old Verona man for O W I third offence, operating after revocation, and failing to install an interlock device.",
+    "mainText": "Looking at recent reports, a notable incident occurred on December 11, when a 16-year-old was cited for inattentive driving following a collision with a parked vehicle on Wynnwood Drive.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-16",
-    "updateDate": "2026-12-16T04:06:19.861Z",
+    "updateDate": "2026-12-16T05:03:38.457Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is currently closed for the night. You can grab tomorrow's flavor of the day, Devil's Food Cake, when they reopen tomorrow at 10:00 AM.",
+    "mainText": "The Culver's of Verona is currently closed for the night. We look forward to seeing you tomorrow morning at 10:00 AM when we will be serving our flavor of the day, Andes Mint Avalanche.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
