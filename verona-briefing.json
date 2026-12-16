@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-16",
-    "updateDate": "2026-12-16T03:04:21.536Z",
+    "updateDate": "2026-12-16T04:06:19.861Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, conditions are clear near Harriet Park with a temperature of 19 degrees. The moon is in its first quarter phase, and the International Space Station will be visible tomorrow morning, rising near Mount Horeb and flying toward Madison near Home Depot. Overnight, temperatures will drop to 12 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: skies are clear over Verona Area High School with a temperature of 17 degrees that feels like 10 under a First Quarter moon. Expect overnight temperatures to drop to around 12 degrees with no rain predicted. Early risers can spot the International Space Station at 5:51 AM, rising near Mount Horeb in the west southwest and traveling about halfway up the sky toward Madison.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-16",
-    "updateDate": "2026-12-16T03:04:21.536Z",
+    "updateDate": "2026-12-16T04:06:19.861Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona continues progress on the Military Ridge State Trail paving project. After a series of public meetings and bridge construction over the last two years, the city is moving toward final paving. Residents can contact Public Works at 608-845-6695 with questions.",
+    "mainText": "City news highlights the Military Ridge State Trail project, a long-standing initiative designed to replace existing bridges and pave the trail with asphalt for year-round accessibility. Additionally, the Verona Area Community Food Drive is collecting non-perishable food and personal care items through December 31st at City Hall and the library to support the Badger Prairie Needs Network.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-16",
-    "updateDate": "2026-12-16T03:04:21.536Z",
+    "updateDate": "2026-12-16T04:06:19.861Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this week! Today, you can join trivia at Hop Haus, Lake Lou-ee, or Paddy Mac's. Tomorrow, we have live music at Paddy Mac's, pizza at Lake Lou-ee, and yoga at Insight Wellness. Later this week, look forward to more trivia at The Bogey Factory and live music at Bailey's Run.",
+    "mainText": "Local events feature several trivia opportunities today, including Hop Haus Trivia at Hop Haus Brewing Co and Quizmasters Trivia at Lake Lou-ee. Looking ahead to tomorrow, Paddy Mac's hosts live music and Lake Lou-ee offers Wednesday Pizza and a Pitcher.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-16",
-    "updateDate": "2026-12-16T03:04:21.536Z",
+    "updateDate": "2026-12-16T04:06:19.861Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, officers handled a variety of calls. Notably, on December 12, a driver was arrested for a first offence O W I after being stopped for having expired registration.",
+    "mainText": "In the police recap, officers conducted a traffic stop on Wednesday, December 9th, arresting a 30-year-old Verona man for O W I third offence, operating after revocation, and failing to install an interlock device.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-16",
-    "updateDate": "2026-12-16T03:04:21.536Z",
+    "updateDate": "2026-12-16T04:06:19.861Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day at Culver's is Chocolate Caramel Twist. The store is currently open but will be closing in 56 minutes, so please plan your visit accordingly if you would like to grab a scoop before they close for the evening.",
+    "mainText": "Culver's is currently closed for the night. You can grab tomorrow's flavor of the day, Devil's Food Cake, when they reopen tomorrow at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
