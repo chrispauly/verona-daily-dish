@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T01:04:07.676Z",
+    "updateDate": "2026-12-17T02:04:40.233Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 PM, here is today's balanced dish: we are looking at 27 degrees with overcast skies near Badger Ridge Middle School. The moon is in its first quarter, and while the space station is passing over, you won't be able to see it due to the clouds. Overnight, it will drop to 21 degrees with rain predicted.",
+    "mainText": "Hello, Verona! At 8 PM, it is 28 degrees with overcast skies at Verona Area High School. The moon is currently in its first quarter phase. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Tonight, temperatures will drop to an overnight low of 24 degrees with rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T01:04:07.676Z",
+    "updateDate": "2026-12-17T02:04:40.233Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has several employment opportunities currently open, including positions for an attorney, library staff, and parks maintenance. If you are interested in local government, the city is also accepting registration packets for the 2027 spring election through January 5.",
+    "mainText": "The City of Verona is hiring for several positions including library assistants and maintenance workers, offering great benefits and flexible schedules. Additionally, the Century School Park Ice Rink is now open for the season, providing a fun spot for skating until March.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T01:04:07.676Z",
+    "updateDate": "2026-12-17T02:04:40.233Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town over the next few days. Today you can enjoy live music at Paddy Mac or Pizza and a Pitcher at Lake Lou-ee. Tomorrow, you can head to the Bogey Factory for trivia night or catch an event at Art House 360.",
+    "mainText": "There is plenty to do in Verona. Today, enjoy live music at Paddy Mac's, yoga at Insight Wellness, and pizza and a pitcher at Lake Lou-ee. Tomorrow, check out trivia at The Bogey Factory and ART House 360 night events.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T01:04:07.676Z",
+    "updateDate": "2026-12-17T02:04:40.233Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at recent police activity, on December 11, officers responded to a two-vehicle crash on Northern Lights Road where a driver was cited for unsafe lane deviation.",
+    "mainText": "In a report covering December 6 through December 12, officers noted that on December 11, a two-vehicle crash took place in the 300 block of Northern Lights Road resulting in a citation for unsafe lane deviation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T01:04:07.676Z",
+    "updateDate": "2026-12-17T02:04:40.233Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day to stop by for our flavor of the day, Devil's Food Cake. The store is open until 10 PM tonight, so there is still time to stop in and enjoy a treat.",
+    "mainText": "Today's delicious flavor of the day is Devil's Food Cake. The restaurant is open until 10 PM tonight, so there is still time to stop in for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
