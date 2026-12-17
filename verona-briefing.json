@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T16:03:42.586Z",
+    "updateDate": "2026-12-17T17:03:47.332Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, we are looking at overcast skies over Verona City Hall with a temperature of 31 degrees and a moderate air quality index of 51.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing overcast skies at Reddan Soccer Park with a temperature of 31 degrees and an air quality index of 51.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T16:03:42.586Z",
+    "updateDate": "2026-12-17T17:03:47.332Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is currently looking for applicants to fill several positions, including an attorney and various maintenance roles, with deadlines approaching in late December and January. Additionally, residents can participate in a city-wide snowflake hunt from December 19th through January 3rd to win a prize.",
+    "mainText": "The City of Verona has several job openings including library and parks positions, and you can still participate in the upcoming Snowflake Hunt from December 19 to January 3 to win prizes.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T16:03:42.586Z",
+    "updateDate": "2026-12-17T17:03:47.332Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can join Yoga at Insight Wellness or head to ART House 360 for their Thursday night entertainment series. Tomorrow, stop by Hop Haus for trivia night or enjoy live music at Bailey's Run Vineyard.",
+    "mainText": "Today you can join a yoga session at Insight Wellness or visit ART House 360, while tomorrow you can head to Hop Haus for trivia or check out live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T16:03:42.586Z",
+    "updateDate": "2026-12-17T17:03:47.332Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 11th, local officers responded to a two-vehicle crash on Northern Lights Road where a driver was cited for an unsafe lane deviation.",
+    "mainText": "On December 11, a two-vehicle crash was reported in the 300 block of Northern Lights Road, resulting in a citation for unsafe lane deviation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T16:03:42.586Z",
+    "updateDate": "2026-12-17T17:03:47.332Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today is the perfect day to enjoy Raspberry Cheesecake at Culver's, and since the doors are open until 10 PM tonight, there is plenty of time to stop by for a treat.",
+    "mainText": "Stop by today to enjoy the Raspberry Cheesecake flavor of the day; the store is open until 10:00 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
