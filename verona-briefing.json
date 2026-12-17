@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T14:03:16.413Z",
+    "updateDate": "2026-12-17T15:03:01.504Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: it is 27 degrees with moderate snow at Fireman's Park and an elevated air quality alert level of 51.",
+    "mainText": "Hello, Verona! At 9 AM, it is 28 degrees with overcast skies near the Military Ridge State Trail, and the air quality index is currently at a moderate level of 51.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T14:03:16.413Z",
+    "updateDate": "2026-12-17T15:03:01.504Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced several job openings across multiple departments, including positions for library staff and parks maintenance. Additionally, residents are reminded to prepare for the 2027 spring elections with candidate packets now available at the City Clerk's office.",
+    "mainText": "The city is currently seeking candidates for the 2027 spring election with paperwork due January 5, and residents can also participate in a city-wide snowflake hunt to win a prize by returning forms to the Rec Department by January 3.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T14:03:16.413Z",
+    "updateDate": "2026-12-17T15:03:01.504Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a lot happening in the area starting with Yoga at Insight Wellness today, followed by ART House 360 activities tonight, and Hop Haus Trivia tomorrow.",
+    "mainText": "Today you can head to Yoga at Insight Wellness or catch the Thursday night festivities at Art House 360, while tomorrow features live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T14:03:16.413Z",
+    "updateDate": "2026-12-17T15:03:01.504Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering the week of December 6 to December 12, officers noted that on December 9, a 30-year-old man was arrested for his third O W I offence, along with citations for driving after revocation.",
+    "mainText": "In a weekly police recap, on December 11, officers responded to a two-vehicle crash on Northern Lights Road where a driver was cited for unsafe lane deviation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T14:03:16.413Z",
+    "updateDate": "2026-12-17T15:03:01.504Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Raspberry Cheesecake, and you can stop by to grab a scoop when the doors open today at 10:00 AM.",
+    "mainText": "You can satisfy your cravings with today's flavor, Raspberry Cheesecake, as the Culver of Verona opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
