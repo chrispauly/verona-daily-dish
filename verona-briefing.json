@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T00:08:15.754Z",
+    "updateDate": "2026-12-17T01:04:07.676Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish. It is 25 degrees and overcast near Verona Area High School. The First Quarter moon is present, and while the ISS passes overhead tonight, you won't be able to see it due to the clouds. Expect an overnight low of 23 degrees with rain predicted.",
+    "mainText": "Hello, Verona! At 7 PM, here is today's balanced dish: we are looking at 27 degrees with overcast skies near Badger Ridge Middle School. The moon is in its first quarter, and while the space station is passing over, you won't be able to see it due to the clouds. Overnight, it will drop to 21 degrees with rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T00:08:15.754Z",
+    "updateDate": "2026-12-17T01:04:07.676Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced several job openings across multiple departments, including the fire and library services, with deadlines beginning December 21. Also, the Century School Park Ice Rink is now open for the season, offering skating and concessions through March 1.",
+    "mainText": "The City of Verona has several employment opportunities currently open, including positions for an attorney, library staff, and parks maintenance. If you are interested in local government, the city is also accepting registration packets for the 2027 spring election through January 5.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T00:08:15.754Z",
+    "updateDate": "2026-12-17T01:04:07.676Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "It is a busy week for events in Verona. Today, enjoy live music at Paddy Mac's or check out the yoga schedule at Insight Wellness. Tomorrow, we have Trivia Night at The Bogey Factory and Thursday night events at ART House 360.",
+    "mainText": "There is plenty to do in town over the next few days. Today you can enjoy live music at Paddy Mac or Pizza and a Pitcher at Lake Lou-ee. Tomorrow, you can head to the Bogey Factory for trivia night or catch an event at Art House 360.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T00:08:15.754Z",
+    "updateDate": "2026-12-17T01:04:07.676Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local public safety, on December 9 a 30-year-old local man was arrested for his third O W I offence, along with citations for operating after revocation and failing to install an ignition interlock device.",
+    "mainText": "Looking at recent police activity, on December 11, officers responded to a two-vehicle crash on Northern Lights Road where a driver was cited for unsafe lane deviation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T00:08:15.754Z",
+    "updateDate": "2026-12-17T01:04:07.676Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Devil's Food Cake. The restaurant is currently open and serving until 10 PM, so there is plenty of time to stop by for a treat.",
+    "mainText": "Today is the perfect day to stop by for our flavor of the day, Devil's Food Cake. The store is open until 10 PM tonight, so there is still time to stop in and enjoy a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
