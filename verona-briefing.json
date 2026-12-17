@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-16",
-    "updateDate": "2026-12-16T23:03:04.396Z",
+    "uid": "verona-balanced-weather-2026-12-17",
+    "updateDate": "2026-12-17T00:08:15.754Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: expect 27-degree temperatures under overcast skies near the Military Ridge State Trail. The moon is in its first quarter phase, and tonight will reach a low of 24 degrees with rain predicted overnight.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish. It is 25 degrees and overcast near Verona Area High School. The First Quarter moon is present, and while the ISS passes overhead tonight, you won't be able to see it due to the clouds. Expect an overnight low of 23 degrees with rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-16",
-    "updateDate": "2026-12-16T23:03:04.396Z",
+    "uid": "verona-balanced-news-2026-12-17",
+    "updateDate": "2026-12-17T00:08:15.754Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is currently hiring for numerous positions including an Attorney, a Fire Science Intern, and various Library and Public Works staff, with deadlines ranging from December to February. Additionally, the Century School Park Ice Rink is now open for the season, offering skating sessions, rentals, and concessions through March 1st.",
+    "mainText": "The City of Verona has announced several job openings across multiple departments, including the fire and library services, with deadlines beginning December 21. Also, the Century School Park Ice Rink is now open for the season, offering skating and concessions through March 1.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-16",
-    "updateDate": "2026-12-16T23:03:04.396Z",
+    "uid": "verona-balanced-events-2026-12-17",
+    "updateDate": "2026-12-17T00:08:15.754Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this week in Verona. Today, you can catch live music at Paddy Mac's, attend yoga at Insight Wellness, or stop by Wisconsin Brewing Company for Pizza and a Pitcher. Tomorrow, look out for trivia night at The Bogey Factory and ART House 360 events.",
+    "mainText": "It is a busy week for events in Verona. Today, enjoy live music at Paddy Mac's or check out the yoga schedule at Insight Wellness. Tomorrow, we have Trivia Night at The Bogey Factory and Thursday night events at ART House 360.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-16",
-    "updateDate": "2026-12-16T23:03:04.396Z",
+    "uid": "verona-balanced-police-2026-12-17",
+    "updateDate": "2026-12-17T00:08:15.754Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on December 9, a 30-year-old local man was arrested for a third offence O W I, and was also cited for operating after revocation.",
+    "mainText": "Regarding local public safety, on December 9 a 30-year-old local man was arrested for his third O W I offence, along with citations for operating after revocation and failing to install an ignition interlock device.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-16",
-    "updateDate": "2026-12-16T23:03:04.396Z",
+    "uid": "verona-balanced-culvers-2026-12-17",
+    "updateDate": "2026-12-17T00:08:15.754Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is the rich Devil's Food Cake. The restaurant is currently open, so head over before they close at 10:00 PM.",
+    "mainText": "Today's flavor of the day is Devil's Food Cake. The restaurant is currently open and serving until 10 PM, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
