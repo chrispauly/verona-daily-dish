@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T13:03:14.258Z",
+    "updateDate": "2026-12-17T14:03:16.413Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: we have moderate snow falling near Reddan Soccer Park with a temperature of 27 degrees and an air quality index of 51, which is in the moderate range. We are currently under a first quarter moon phase.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: it is 27 degrees with moderate snow at Fireman's Park and an elevated air quality alert level of 51.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T13:03:14.258Z",
+    "updateDate": "2026-12-17T14:03:16.413Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is currently accepting applications for various roles including maintenance workers and librarians. Please check the employment opportunities page on the city website for details on how to apply before the respective deadlines.",
+    "mainText": "The City of Verona has announced several job openings across multiple departments, including positions for library staff and parks maintenance. Additionally, residents are reminded to prepare for the 2027 spring elections with candidate packets now available at the City Clerk's office.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T13:03:14.258Z",
+    "updateDate": "2026-12-17T14:03:16.413Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule starting today with Yoga at Insight Wellness. Later this evening, ART House 360 kicks off their Thursday night series. Looking ahead, you can enjoy Hop Haus Trivia tomorrow.",
+    "mainText": "There is a lot happening in the area starting with Yoga at Insight Wellness today, followed by ART House 360 activities tonight, and Hop Haus Trivia tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T13:03:14.258Z",
+    "updateDate": "2026-12-17T14:03:16.413Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a weekly recap of notable calls, officers reported that on December 9, a 30-year-old man was arrested for his third O W I offence, along with citations for operating after revocation and failing to install an ignition interlock device.",
+    "mainText": "In a report covering the week of December 6 to December 12, officers noted that on December 9, a 30-year-old man was arrested for his third O W I offence, along with citations for driving after revocation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T13:03:14.258Z",
+    "updateDate": "2026-12-17T14:03:16.413Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Raspberry Cheesecake. Please note that the store opens today at 10:00 AM and will remain open until 10:00 PM.",
+    "mainText": "Today's delicious flavor of the day is Raspberry Cheesecake, and you can stop by to grab a scoop when the doors open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
