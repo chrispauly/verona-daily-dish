@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T22:03:05.843Z",
+    "updateDate": "2026-12-17T23:03:43.440Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, it is 32 degrees with overcast skies near the Verona Area High School, and the moon is in its First Quarter phase.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 70 degrees with fair conditions at Verona Community Park.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T22:03:05.843Z",
+    "updateDate": "2026-12-17T23:03:43.440Z",
     "titleText": "Verona City News",
-    "mainText": "The city is hiring for many roles including park maintenance and library positions with great benefits, plus there is an upcoming public meeting on January 13th regarding South Main Street pedestrian improvements.",
+    "mainText": "The City of Verona has announced it is hiring for numerous roles including public works and library positions with great benefits, and residents are invited to a public meeting on January 13 to discuss pedestrian improvements on South Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T22:03:05.843Z",
+    "updateDate": "2026-12-17T23:03:43.440Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days with Yoga at Insight Wellness today, ART House 360 tonight, Hop Haus trivia tomorrow, and live music at Bailey's Run tomorrow as well.",
+    "mainText": "While there are no events scheduled for the next 30 days, please stay tuned as we update you on any future community gatherings.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T22:03:05.843Z",
+    "updateDate": "2026-12-17T23:03:43.440Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident from December 9th, a 30-year-old local man was arrested and charged with his third O W I.",
+    "mainText": "Regarding the weekly police report, on December 8, a 15-year-old juvenile was cited for retail theft following an incident at a convenience store on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T22:03:05.843Z",
+    "updateDate": "2026-12-17T23:03:43.440Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Raspberry Cheesecake and the restaurant is currently open for you to visit until they close at 10 PM tonight.",
+    "mainText": "The flavor of the day at Culver's is Raspberry Cheesecake and you have plenty of time to enjoy it since they remain open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
