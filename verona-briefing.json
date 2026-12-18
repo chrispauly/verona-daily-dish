@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T02:04:43.217Z",
+    "updateDate": "2026-12-18T03:09:45.196Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish. We have clear skies and 29 degrees near Verona Area High School. Overnight temperatures will drop to 19 degrees with no rain in the forecast. Look up early tomorrow at 5:52 AM to see the space station rising over Mount Horeb and heading toward the Home Depot area in Madison.",
+    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish. Over at Military Ridge State Trail, it is currently 29 degrees with clear skies. The overnight low will be around 20 degrees, with rain unlikely. Tonight we have a First Quarter.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T02:04:43.217Z",
+    "updateDate": "2026-12-18T03:09:45.196Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is actively hiring for many roles including library assistants and maintenance workers, and a public meeting is scheduled for January 13 at the Senior Center regarding South Main Street bike and pedestrian improvements.",
+    "mainText": "In city affairs, the latest update is: Were Hiring.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T02:04:43.217Z",
+    "updateDate": "2026-12-18T03:09:45.196Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can enjoy Yoga at Insight Wellness or explore local culture at ART House 360, while tomorrow features live music at Bailey's Run Vineyard.",
+    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T02:04:43.217Z",
+    "updateDate": "2026-12-18T03:09:45.196Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from December 9, local officers conducted a traffic stop that led to the arrest of a 30-year-old man for his third O W I offence.",
+    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T02:04:43.217Z",
+    "updateDate": "2026-12-18T03:09:45.196Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Raspberry Cheesecake. The store is currently open and will be serving guests until 10:00 PM this evening.",
+    "mainText": "We sign off with today's Culver's Flavor of the Day: Raspberry Cheesecake. The restaurant is open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   }
 ]
