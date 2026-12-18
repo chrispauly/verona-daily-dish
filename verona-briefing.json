@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T17:03:26.074Z",
+    "updateDate": "2026-12-18T18:04:32.657Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing clear skies over Fireman's Park with a temperature of 28 degrees, feeling more like 20.",
+    "mainText": "Hello, Verona! At 12 PM, here is today is balanced dish. We are seeing overcast skies at Harriet Park with a temperature of 29 degrees, though it feels a bit chillier at 21 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T17:03:26.074Z",
+    "updateDate": "2026-12-18T18:04:32.657Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is actively hiring for several departments including Public Works and the Senior Center. Additionally, mark your calendars for a public meeting on January 13 regarding the South Main Street bike and pedestrian improvements.",
+    "mainText": "The city is currently accepting applications for multiple roles including a Parks Maintenance Lead and Library Assistant, so visit the city website for details. Also, remember that city facilities will be closed December 24 and 25 for the holidays, though trash collection remains on schedule.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T17:03:26.074Z",
+    "updateDate": "2026-12-18T18:04:32.657Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "You have plenty to look forward to, including live music at Bailey's Run today and at Wisconsin Brewing Company tomorrow, followed by Yoga at Insight Wellness on December 21.",
+    "mainText": "There is plenty to do this week. Live music is happening today at Bailey is Run, and tomorrow you can catch music at Paddy Mac is. Looking further ahead, mark your calendar for trivia nights on December 23 at Hop Haus, Lake Lou-ee, and Paddy Mac is.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T17:03:26.074Z",
+    "updateDate": "2026-12-18T18:04:32.657Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, we note that on December 9, a 30-year-old man was arrested for his third O W I, along with driving after revocation.",
+    "mainText": "In our weekly police report, on December 8, officers responded to a retail theft on Wildcat Way where a 15-year-old was cited for stealing snacks.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T17:03:26.074Z",
+    "updateDate": "2026-12-18T18:04:32.657Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by Culver's today to enjoy the OREO Cookie Overload flavor of the day; they are open until 10:30 PM.",
+    "mainText": "Today is the perfect day for some O R E O Cookie Overload at Culver is. The store is currently open and serving until 10:30 PM, so stop by for a scoop while you can.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
