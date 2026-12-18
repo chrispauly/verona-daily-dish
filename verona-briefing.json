@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T07:04:08.989Z",
+    "updateDate": "2026-12-18T08:04:39.799Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. It is 29 degrees with clear skies near the Verona Public Library. If you are an early bird, look for the ISS passing overhead at 5:52 AM, rising in the west over Mount Horeb and traveling toward the northeast over Madison near Home Depot, reaching about halfway up the sky.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is 30 degrees with overcast skies near the Verona Public Library and we are in a first quarter moon phase. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T07:04:08.989Z",
+    "updateDate": "2026-12-18T08:04:39.799Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has several employment opportunities available, including library and public works roles, with a January 10 deadline for many positions. Additionally, the city is hosting a public meeting on January 13 regarding bike and pedestrian improvements on South Main Street.",
+    "mainText": "The City of Verona is hiring for several positions including public works, library assistants, and a volunteer coordinator for the senior center, so visit their website for details. Additionally, there is an upcoming public information meeting on January 13 at the Verona Senior Center to discuss proposed bike and pedestrian improvements on South Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T07:04:08.989Z",
+    "updateDate": "2026-12-18T08:04:39.799Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a great lineup of local entertainment. Today, enjoy live music at Bailey's Run. Tomorrow, you can catch more live music at Paddy Mac's, and mark your calendars for trivia nights happening throughout the area next week.",
+    "mainText": "There is a busy couple of days ahead in Verona. We have live music at Bailey's Run today, and tomorrow you can catch music at the Wisconsin Brewing Company and Paddy Mac's. Also, keep an eye out for the snowflake hunt running through January 3.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T07:04:08.989Z",
+    "updateDate": "2026-12-18T08:04:39.799Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 12, officers conducted a traffic stop that resulted in the arrest of a 22-year-old man for his first offence O W I.",
+    "mainText": "Regarding recent activity, on Tuesday, December 8, a 15-year-old was cited for retail theft after an incident at a convenience store on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T07:04:08.989Z",
+    "updateDate": "2026-12-18T08:04:39.799Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious OREO Cookie Overload. The store will be ready to serve you when they open today at 10:00 AM.",
+    "mainText": "Today's delicious flavor of the day is OREO Cookie Overload. The store opens today at 10:00 AM, so be sure to stop by and enjoy a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
