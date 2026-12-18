@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T16:04:11.222Z",
+    "updateDate": "2026-12-18T17:03:26.074Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, conditions are clear near the Verona Public Library with a temperature of 25 degrees, feeling more like 16.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing clear skies over Fireman's Park with a temperature of 28 degrees, feeling more like 20.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T16:04:11.222Z",
+    "updateDate": "2026-12-18T17:03:26.074Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared several updates. Positions are open across multiple departments, including public works and library services. Also, mark your calendars for a public information meeting on January 13 regarding the South Main Street bike and pedestrian improvements.",
+    "mainText": "The City of Verona is actively hiring for several departments including Public Works and the Senior Center. Additionally, mark your calendars for a public meeting on January 13 regarding the South Main Street bike and pedestrian improvements.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T16:04:11.222Z",
+    "updateDate": "2026-12-18T17:03:26.074Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule ahead. Today you can enjoy live music at Bailey's Run Vineyard. Tomorrow, live music continues at Paddy Mac's, and the citywide Snowflake Hunt is ongoing through January 3.",
+    "mainText": "You have plenty to look forward to, including live music at Bailey's Run today and at Wisconsin Brewing Company tomorrow, followed by Yoga at Insight Wellness on December 21.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T16:04:11.222Z",
+    "updateDate": "2026-12-18T17:03:26.074Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding recent activity, on December 9, a 30-year-old local resident was arrested for operating while intoxicated, which was his third O W I offence.",
+    "mainText": "In our weekly report, we note that on December 9, a 30-year-old man was arrested for his third O W I, along with driving after revocation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T16:04:11.222Z",
+    "updateDate": "2026-12-18T17:03:26.074Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day is OREO Cookie Overload. The store is currently open and will be serving until 10:30 PM tonight.",
+    "mainText": "Stop by Culver's today to enjoy the OREO Cookie Overload flavor of the day; they are open until 10:30 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
