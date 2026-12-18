@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-17",
-    "updateDate": "2026-12-17T23:03:43.440Z",
+    "uid": "verona-balanced-weather-2026-12-18",
+    "updateDate": "2026-12-18T00:09:17.103Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 70 degrees with fair conditions at Verona Community Park.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are holding at 30 degrees under clear skies by Badger Ridge Middle School. We have a First Quarter moon out tonight, and you can expect the temperature to dip to an overnight low of 18 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-17",
-    "updateDate": "2026-12-17T23:03:43.440Z",
+    "uid": "verona-balanced-news-2026-12-18",
+    "updateDate": "2026-12-18T00:09:17.103Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced it is hiring for numerous roles including public works and library positions with great benefits, and residents are invited to a public meeting on January 13 to discuss pedestrian improvements on South Main Street.",
+    "mainText": "The City of Verona has announced several important updates. They are currently accepting applications for a wide range of job openings including librarians, maintenance workers, and an attorney. Additionally, the city is hosting a public meeting regarding the South Main Street bike and pedestrian improvements on January 13 at the Senior Center.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-17",
-    "updateDate": "2026-12-17T23:03:43.440Z",
+    "uid": "verona-balanced-events-2026-12-18",
+    "updateDate": "2026-12-18T00:09:17.103Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "While there are no events scheduled for the next 30 days, please stay tuned as we update you on any future community gatherings.",
+    "mainText": "There is plenty to do in Verona this week. Today you can participate in Yoga at Insight Wellness or stop by ART House 360 for their Thursday night series. Looking ahead to tomorrow, there will be live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-17",
-    "updateDate": "2026-12-17T23:03:43.440Z",
+    "uid": "verona-balanced-police-2026-12-18",
+    "updateDate": "2026-12-18T00:09:17.103Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly police report, on December 8, a 15-year-old juvenile was cited for retail theft following an incident at a convenience store on Wildcat Way.",
+    "mainText": "In our weekly police report, on December 9, a 30-year-old Verona man was arrested for his third O W I offence, along with citations for operating after revocation and failing to install an ignition interlock device.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-17",
-    "updateDate": "2026-12-17T23:03:43.440Z",
+    "uid": "verona-balanced-culvers-2026-12-18",
+    "updateDate": "2026-12-18T00:09:17.103Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day at Culver's is Raspberry Cheesecake and you have plenty of time to enjoy it since they remain open until 10:00 PM.",
+    "mainText": "If you are craving something sweet, head over to Culver's today to enjoy their flavor of the day, Raspberry Cheesecake. They are open until 10 PM this evening.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
