@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T22:02:58.190Z",
+    "updateDate": "2026-12-18T23:03:04.104Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish. It is a clear and cold 30 degrees at Verona Community Park, with a real feel of 22 degrees.",
+    "mainText": "Hello, Verona! At 5 PM, conditions are clear at the Verona Public Library. The overnight low will reach 18 degrees, and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T22:02:58.190Z",
+    "updateDate": "2026-12-18T23:03:04.104Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is holding a public information meeting on January 13 at the Senior Center to discuss planned bike and pedestrian improvements on South Main Street. Additionally, the Century School Park Ice Rink is open for the season, though please be aware that technical issues mean they are currently limited to cash or check payments.",
+    "mainText": "The city is hosting a public information meeting on January 13 regarding the South Main Street bike and pedestrian project, and keep in mind that the Century School Park Ice Rink is temporarily limited to cash or check payments.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T22:02:58.190Z",
+    "updateDate": "2026-12-18T23:03:04.104Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town. We have live music at Bailey's Run Vineyard today, live music at Wisconsin Brewing Company tomorrow, and more live music at Paddy Mac's the following day.",
+    "mainText": "We have a full slate of entertainment with live music at Bailey's Run today, plus performances at Wisconsin Brewing Company tomorrow and Paddy Mac's this coming Sunday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T22:02:58.190Z",
+    "updateDate": "2026-12-18T23:03:04.104Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, we noted that on December 12, a 22-year-old man was arrested for his first O W I offence after a traffic stop for expired registration.",
+    "mainText": "On December 9, a 30-year-old Verona man was arrested and charged with a third offence O W I, along with additional traffic citations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T22:02:58.190Z",
+    "updateDate": "2026-12-18T23:03:04.104Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is OREO Cookie Overload. You have plenty of time to satisfy your sweet tooth because the restaurant is open and serving until 10:30 PM tonight.",
+    "mainText": "Today's flavor is OREO Cookie Overload, and you can pick it up at the local Culver's until they close at 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
