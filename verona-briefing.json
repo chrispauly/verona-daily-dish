@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-18",
-    "updateDate": "2026-12-18T09:04:13.003Z",
+    "updateDate": "2026-12-18T10:03:34.900Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: it is 30 degrees and overcast near Harriet Park under a first quarter moon.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: we have a brisk 28 degrees with a feel of 21 and mainly clear skies near the Verona Public Library, while the moon is currently in its first quarter phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-18",
-    "updateDate": "2026-12-18T09:04:13.003Z",
+    "updateDate": "2026-12-18T10:03:34.900Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is hiring for various departments including library and parks staff, and there is a public information meeting regarding the South Main Street bike and pedestrian project on January 13.",
+    "mainText": "The City of Verona has announced they are hiring for multiple positions including library outreach, park maintenance, and public works. Additionally, residents are invited to a public information meeting on January 13 regarding bike and pedestrian improvements on South Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-18",
-    "updateDate": "2026-12-18T09:04:13.003Z",
+    "updateDate": "2026-12-18T10:03:34.900Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full slate of activities, starting with live music at Bailey's Run today and performances at Wisconsin Brewing Company happening tomorrow.",
+    "mainText": "While there are no events scheduled for the next month, we encourage everyone to stay engaged with local updates as the calendar fills up.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-18",
-    "updateDate": "2026-12-18T09:04:13.003Z",
+    "updateDate": "2026-12-18T10:03:34.900Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 8, a juvenile was cited for retail theft after police were called to a convenience store on Wildcat Way.",
+    "mainText": "In our weekly report, on Tuesday, December 8, a juvenile was cited for retail theft after removing items from a convenience store on Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-18",
-    "updateDate": "2026-12-18T09:04:13.003Z",
+    "updateDate": "2026-12-18T10:03:34.900Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Enjoy the delicious OREO Cookie Overload flavor today at Culver's, which opens today at 10:00 AM.",
+    "mainText": "Culver's of Verona is featuring the OREO Cookie Overload as today's flavor, and the restaurant will be open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
