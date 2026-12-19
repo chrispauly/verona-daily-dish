@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T07:03:35.021Z",
+    "updateDate": "2026-12-19T08:04:23.170Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: it is 15 degrees with overcast skies near Verona Area High School, the moon is in a waxing gibbous phase, and the ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: we are looking at 13 degrees with overcast skies near the high school and a waxing gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T07:03:35.021Z",
+    "updateDate": "2026-12-19T08:04:23.170Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is open for the season, though please note they are currently only accepting cash or check payments. Also, the city is hosting a public meeting regarding the South Main Street bike and pedestrian improvements on January 13 at the Senior Center.",
+    "mainText": "City news highlights include an update on the Century School Park Ice Rink which is currently cash or check only, and a public meeting scheduled for January 13 at the Senior Center regarding South Main Street bike and pedestrian improvements.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T07:03:35.021Z",
+    "updateDate": "2026-12-19T08:04:23.170Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full slate of entertainment this weekend, starting with live music at Bailey's Run today. Tomorrow, you can catch live music at the Wisconsin Brewing Company, and yoga sessions begin at Insight Wellness on December 21.",
+    "mainText": "There is plenty to do this weekend with live music today at Bailey's Run and Paddy Mac's, music tomorrow at Wisconsin Brewing Company, and yoga classes at Insight Wellness starting December 21.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T07:03:35.021Z",
+    "updateDate": "2026-12-19T08:04:23.170Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable call for service on December 9, a 30-year-old man was stopped and arrested for an O W I third offence.",
+    "mainText": "In a report covering December 6 through December 12, officers noted that on December 11, a 16-year-old was cited for inattentive driving following a vehicle collision on Wynnwood Drive.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T07:03:35.021Z",
+    "updateDate": "2026-12-19T08:04:23.170Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Turtle, and you can head over when the store opens today at 10:00 AM.",
+    "mainText": "Enjoy the delicious Turtle flavor of the day today, and please note that the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
