@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T05:03:39.365Z",
+    "updateDate": "2026-12-19T06:05:12.114Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. It is 15 degrees and partly cloudy by the Military Ridge State Trail with a waxing gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Overnight, temperatures will dip to 15 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 15 degrees with overcast skies at Fireman's Park under a waxing gibbous moon. Please note the ISS passes overhead tonight, but you will not be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T05:03:39.365Z",
+    "updateDate": "2026-12-19T06:05:12.114Z",
     "titleText": "Verona City News",
-    "mainText": "We have no significant city news or urgent emails to share with the community at this time.",
+    "mainText": "The city has announced that the Century School Park Ice Rink is currently only taking cash or check payments. Additionally, the city is hiring for various roles including public works and library staff, with several deadlines approaching soon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T05:03:39.365Z",
+    "updateDate": "2026-12-19T06:05:12.114Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Tomorrow is a big day for local entertainment with live music performances scheduled at Bailey's Run, Paddy Mac's, and the Wisconsin Brewing Company. Looking ahead, keep an eye out for yoga at Insight Wellness on December 21 and various trivia nights starting December 23.",
+    "mainText": "We have a busy schedule with live music today at Bailey's Run and Paddy Mac's, plus yoga on Sunday and a variety of trivia nights starting next Tuesday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T05:03:39.365Z",
+    "updateDate": "2026-12-19T06:05:12.114Z",
     "titleText": "Verona Police Report",
-    "mainText": "There is no noteworthy incident to report from the Verona Police Department at this time.",
+    "mainText": "In recent activity, on December 9, a 30-year-old local man was taken into custody for an O W I, third offence, along with driving after revocation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T05:03:39.365Z",
+    "updateDate": "2026-12-19T06:05:12.114Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's of Verona is currently closed for the night. We look forward to seeing you tomorrow at 10:00 AM, when the flavor of the day will be Turtle.",
+    "mainText": "Today's flavor of the day is Turtle. Please plan your visit accordingly, as the store opens today at 10:00 AM and will remain open until 10:30 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
