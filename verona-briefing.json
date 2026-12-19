@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T18:04:21.625Z",
+    "updateDate": "2026-12-19T19:02:44.906Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. We are looking at overcast skies and a temperature of 37 degrees near the Military Ridge State Trail.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish. It is 39 degrees under overcast skies near the Verona Public Library.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T18:04:21.625Z",
+    "updateDate": "2026-12-19T19:02:44.906Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced several job openings including roles for library staff and public works, with various deadlines starting soon. Additionally, the city is preparing for a public meeting on January 13 to discuss the proposed bike and pedestrian improvements on South Main Street.",
+    "mainText": "The City of Verona has announced that the Century School Park ice rink is open for the season, though they are currently limited to cash or check payments. Additionally, the city is seeking applicants for various open positions, including fire science internships and library assistant roles.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T18:04:21.625Z",
+    "updateDate": "2026-12-19T19:02:44.906Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is an important public information meeting coming up on January 13 at the Verona Senior Center to discuss design ideas for the South Main Street bike path project.",
+    "mainText": "There is a busy schedule of entertainment starting today with live music at Bailey's Run Vineyard and Paddy Mac's. Looking ahead, you can catch trivia at various locations starting on December 23.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T18:04:21.625Z",
+    "updateDate": "2026-12-19T19:02:44.906Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from the police department, officers handled a call on December 11 involving a driver who was cited for inattentive driving after a crash on Wynnwood Drive.",
+    "mainText": "In our weekly police recap, we noted that on December 9, a 30-year-old Verona man was arrested for operating while intoxicated, which was his third offence O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T18:04:21.625Z",
+    "updateDate": "2026-12-19T19:02:44.906Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today at Culver's, you can enjoy the Turtle flavor of the day. The restaurant is currently open and will remain open until 10:30 PM tonight.",
+    "mainText": "Today's flavor of the day is the delightful Turtle, and because the restaurant is currently open until 10:30 PM, now is a great time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
