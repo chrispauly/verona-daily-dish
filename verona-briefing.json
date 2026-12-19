@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T03:04:40.315Z",
+    "updateDate": "2026-12-19T04:04:38.849Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, we are seeing 17-degree temperatures with clear skies at Badger Ridge Middle School and a beautiful Waxing Gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. The overnight low will drop to 16 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. It is 14 degrees and partly cloudy at Reddan Soccer Park under a waxing gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. The overnight low will be 14 degrees, and there is no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T03:04:40.315Z",
+    "updateDate": "2026-12-19T04:04:38.849Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is currently hiring for various roles including public works and library staff with applications open until early January. Also, please note that the Century School Park Ice Rink is only accepting cash or check payments for now due to a system issue.",
+    "mainText": "City news today includes an update on the Century School Park ice rink, which is currently only able to accept cash or check payments, and a reminder that the city is hiring for various roles like library assistants and maintenance workers with deadlines approaching soon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T03:04:40.315Z",
+    "updateDate": "2026-12-19T04:04:38.849Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is live music at Bailey's Run today and at Lake Lou-ee tomorrow. Additionally, Paddy Mac's will host live music on December 19, and you can test your knowledge at various trivia events held throughout the city next week.",
+    "mainText": "We have a full slate of activities starting with live music today at Bailey is Run and tomorrow at Paddy Mac is. Looking further ahead, join us for yoga on December 21, and plenty of trivia options at Hop Haus and Lake Lou-ee on December 23.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T03:04:40.315Z",
+    "updateDate": "2026-12-19T04:04:38.849Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident from December 9, a 30-year-old Verona man was arrested for O W I third offence and cited for failing to use an ignition interlock device.",
+    "mainText": "In our weekly police report, on December 9, a 30-year-old Verona man was stopped and arrested for his third O W I offence, operating after revocation, and failing to install an ignition interlock device.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T03:04:40.315Z",
+    "updateDate": "2026-12-19T04:04:38.849Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is OREO Cookie Overload. The restaurant is currently open until 10:30 PM, so there is still plenty of time to stop by and enjoy a treat.",
+    "mainText": "Today's flavor of the day is the delicious OREO Cookie Overload. The store is currently open but will be closing soon in 26 minutes, so stop by before they lock up for the night.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
