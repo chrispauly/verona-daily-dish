@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T11:02:56.594Z",
+    "updateDate": "2026-12-19T12:04:29.213Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: it is 16 degrees with overcast skies at Verona Community Park under a waxing gibbous moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: it is 19 degrees with overcast skies at Harriet Park under a waxing gibbous moon, and the ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T11:02:56.594Z",
+    "updateDate": "2026-12-19T12:04:29.213Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is open for the season, but please note that due to technical issues, they can only accept cash or check payments for admissions and concessions. Also, the City of Verona is currently hiring for several positions including library and maintenance roles, so check the city website for details.",
+    "mainText": "The Century School Park Ice Rink is currently experiencing technical issues and can only accept cash or checks for payments, while the city is also looking to fill various positions including library and public works roles.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T11:02:56.594Z",
+    "updateDate": "2026-12-19T12:04:29.213Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead with live music at Bailey's Run and Paddy Mac's happening today, followed by live music at Lake Lou-ee tomorrow.",
+    "mainText": "We have a busy schedule with live music today at Bailey's Run and Paddy Mac's, plus yoga on Sunday and various trivia nights starting Tuesday at Hop Haus and Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T11:02:56.594Z",
+    "updateDate": "2026-12-19T12:04:29.213Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from the police department, on December 9, a 30-year-old Verona man was arrested for operating while intoxicated, his third O W I, and was cited for multiple traffic violations.",
+    "mainText": "Looking at recent reports, on December 9, a 30-year-old man was arrested for operating while intoxicated, which was his third O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T11:02:56.594Z",
+    "updateDate": "2026-12-19T12:04:29.213Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Turtle. Please note that the store is currently closed, but it opens today at 10:00 AM for you to enjoy a treat.",
+    "mainText": "Today's flavor of the day is Turtle, and the store opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
