@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-19",
-    "updateDate": "2026-12-19T22:03:31.682Z",
+    "updateDate": "2026-12-19T23:02:38.609Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we have 37-degree weather with overcast skies over at Badger Prairie County Park.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: expect 34 degree temperatures at Verona Community Park with overcast skies and a waxing gibbous moon. The temperature will drop to an overnight low of 27 degrees, and you will be happy to know there is no rain expected overnight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-19",
-    "updateDate": "2026-12-19T22:03:31.682Z",
+    "updateDate": "2026-12-19T23:02:38.609Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park ice rink is now open for the season, though please note they are only accepting cash or checks for payments right now due to technical issues. Additionally, the city is accepting applications for various roles including library and public works positions through early next year.",
+    "mainText": "The City of Verona has announced that the Century School Park ice rink is officially open for the season, though they are currently limited to cash or check payments. Additionally, the city is hosting a public information meeting on January 13 regarding bike and pedestrian improvements on South Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-19",
-    "updateDate": "2026-12-19T22:03:31.682Z",
+    "updateDate": "2026-12-19T23:02:38.609Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty to look forward to with live music at Bailey's Run Vineyard and Paddy Mac's happening today, plus more music at the Wisconsin Brewing Company tomorrow.",
+    "mainText": "There is plenty to do in town, starting with live music today at Bailey's Run and Paddy Mac's. Looking ahead, you can check out yoga at Insight Wellness on December 21, or join one of the many trivia nights happening around town next week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-19",
-    "updateDate": "2026-12-19T22:03:31.682Z",
+    "updateDate": "2026-12-19T23:02:38.609Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 11, officers responded to a two-vehicle crash in the 300 block of Northern Lights Road, where one driver was cited for unsafe lane deviation.",
+    "mainText": "In our weekly police report, we noted that on December 11, a 16-year-old driver was cited for inattentive driving following a vehicle collision on Wynnwood Drive.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-19",
-    "updateDate": "2026-12-19T22:03:31.682Z",
+    "updateDate": "2026-12-19T23:02:38.609Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Turtle, and the store is open until 10:30 PM, so there is still time to stop in for a scoop.",
+    "mainText": "Today's flavor was Chocolate Volcano, but the shop is now closed for the evening. We look forward to seeing the delicious Turtle Dove flavor when they open tomorrow at 9:30 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
