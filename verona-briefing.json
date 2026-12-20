@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-20",
-    "updateDate": "2026-12-20T18:04:38.675Z",
+    "updateDate": "2026-12-20T19:03:38.433Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing clear skies and a temperature of 45 degrees at Badger Prairie County Park, with an air quality index of 53.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: it is 47 degrees and clear at Verona City Hall. Please note the air quality index is currently 54, which is in the moderate range.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-20",
-    "updateDate": "2026-12-20T18:04:38.675Z",
+    "updateDate": "2026-12-20T19:03:38.433Z",
     "titleText": "Verona City News",
-    "mainText": "The city has announced a public information meeting on January 13 regarding the South Main Street bike and pedestrian improvement project, and residents can also apply for numerous open positions, such as fire science intern or outreach assistant, by late December or January.",
+    "mainText": "Looking at our inbox and city updates, there is no new official business or urgent news to share with the community today.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-20",
-    "updateDate": "2026-12-20T18:04:38.675Z",
+    "updateDate": "2026-12-20T19:03:38.433Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty to look forward to, starting with Live Music at Bailey's Run Vineyard today, followed by Yoga at Insight Wellness happening tomorrow.",
+    "mainText": "We have plenty of local excitement to look forward to. Today features live music at Bailey's Run Vineyard. Tomorrow, you can catch more music at Wisconsin Brewing Company or check out a yoga session at Insight Wellness. Later in the week, look for trivia nights at Hop Haus, Lake Lou-ee, Paddy Mac's, and The Bogey Factory, along with art and comedy events at the ART House.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-20",
-    "updateDate": "2026-12-20T18:04:38.675Z",
+    "updateDate": "2026-12-20T19:03:38.433Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from the week, on December 8, officers responded to a retail theft incident on Wildcat Way where a juvenile was cited for taking merchandise.",
+    "mainText": "There were no reported incidents in this week's update from the Verona Police Department.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-20",
-    "updateDate": "2026-12-20T18:04:38.675Z",
+    "updateDate": "2026-12-20T19:03:38.433Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great day to grab a scoop of the flavor of the day, which is Turtle, and since the restaurant is open, you have plenty of time to stop by before they close at 10 PM.",
+    "mainText": "The flavor of the day is the delightful Crazy for Cookie Dough. The store is currently open and serving until 10 PM tonight, so stop by soon to grab a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
