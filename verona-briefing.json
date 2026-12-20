@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-20",
-    "updateDate": "2026-12-20T04:04:37.507Z",
+    "updateDate": "2026-12-20T05:03:20.451Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, it is 30 degrees at Badger Ridge Middle School with clear skies and a Waxing Gibbous moon overhead. The ISS passes tonight, but you won't be able to see it due to the clouds. Tonight's low will be 28 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. Over at Fireman's Park, it is currently 31 degrees with clear skies. The overnight low will be around 30 degrees, with rain unlikely. Tonight we have a Waxing Gibbous.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-news-2026-12-20",
-    "updateDate": "2026-12-20T04:04:37.507Z",
+    "updateDate": "2026-12-20T05:03:20.451Z",
     "titleText": "Verona City News",
-    "mainText": "City Hall reminds residents that the Century School Park Ice Rink is currently limited to cash or check payments. Additionally, the city is hiring for various roles including library and public works positions, so visit the website to apply.",
+    "mainText": "In city affairs, the latest update is: No new city alerts.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-events-2026-12-20",
-    "updateDate": "2026-12-20T04:04:37.507Z",
+    "updateDate": "2026-12-20T05:03:20.451Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a busy schedule ahead with live music today at Bailey's Run and Paddy Mac's. Looking further out, enjoy yoga on December 21 and various trivia nights on December 23 and 24.",
+    "mainText": "If you are planning your week, we have local events coming up, including Live Music at Bailey's Run tomorrow at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-police-2026-12-20",
-    "updateDate": "2026-12-20T04:04:37.507Z",
+    "updateDate": "2026-12-20T05:03:20.451Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 11, officers responded to a vehicle versus parked car crash on Wynnwood Drive, where a 16-year-old driver was cited for inattentive driving.",
+    "mainText": "From the police department weekly log: recently, No updates from the police department.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-20",
-    "updateDate": "2026-12-20T04:04:37.507Z",
+    "updateDate": "2026-12-20T05:03:20.451Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Turtle. The store is currently open but will be closing soon in 25 minutes, so make sure to stop by before they lock the doors.",
+    "mainText": "Today's Culver's flavor was Turtle. The restaurant is closed for the night and will open tomorrow at 10:00 AM featuring Crazy for Cookie Dough.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   }
 ]
