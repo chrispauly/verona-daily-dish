@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-20",
-    "updateDate": "2026-12-20T14:04:32.919Z",
+    "updateDate": "2026-12-20T15:03:26.961Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we have overcast skies and a temperature of 34 degrees at Fireman's Park.",
+    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish on the weather, with conditions being partly cloudy near Badger Ridge Middle School and a temperature of 36 degrees that feels more like 28.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-20",
-    "updateDate": "2026-12-20T14:04:32.919Z",
+    "updateDate": "2026-12-20T15:03:26.961Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is hosting a public information meeting on January 13 regarding bike and pedestrian improvements on South Main Street, and the City is also actively recruiting for several roles including maintenance workers and librarians.",
+    "mainText": "Regarding city business, the Century School Park ice rink is currently only accepting cash or check payments due to technical issues, and the city is actively recruiting for various municipal roles with deadlines for applicants beginning this month.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-20",
-    "updateDate": "2026-12-20T14:04:32.919Z",
+    "updateDate": "2026-12-20T15:03:26.961Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty to look forward to, including live music at Bailey's Run today, yoga at Insight Wellness tomorrow, and trivia nights coming up on December 23.",
+    "mainText": "While there are no public events on the schedule for the next month, we encourage everyone to stay tuned for future community meetings and local updates.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-20",
-    "updateDate": "2026-12-20T14:04:32.919Z",
+    "updateDate": "2026-12-20T15:03:26.961Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding recent activity, on December 9, a 30-year-old Verona man was taken into custody for operating while intoxicated, specifically a third O W I offence.",
+    "mainText": "In a noteworthy call for service on December 8, the Verona Police Department investigated a retail theft incident on Wildcat Way where a juvenile was eventually cited for taking candy and soda.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-20",
-    "updateDate": "2026-12-20T14:04:32.919Z",
+    "updateDate": "2026-12-20T15:03:26.961Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day is the delicious Crazy for Cookie Dough, and the store opens today at 10:00 AM.",
+    "mainText": "Today is the perfect day to stop by for a scoop of Crazy for Cookie Dough, and please remember that the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
