@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-20",
-    "updateDate": "2026-12-20T22:06:01.593Z",
+    "updateDate": "2026-12-20T23:03:42.161Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we have clear skies near Badger Ridge Middle School with a temperature of 43 degrees and a moderate air quality index of 55.",
+    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish. We have clear skies at Reddan Soccer Park with a temperature of 39 degrees. The air quality index is at 55, which is moderate, and we are looking at a waxing gibbous moon tonight. Expect an overnight low of 25 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-20",
-    "updateDate": "2026-12-20T22:06:01.593Z",
+    "updateDate": "2026-12-20T23:03:42.161Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona reports that the Century School Park Ice Rink is experiencing technical issues and can only accept cash or check payments for admission, rentals, and concessions until further notice.",
+    "mainText": "In city news, the Century School Park ice rink is open for the winter season at 309 West Verona Avenue. Please be aware that due to technical difficulties, you must bring cash or checks for admission and concessions.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-20",
-    "updateDate": "2026-12-20T22:06:01.593Z",
+    "updateDate": "2026-12-20T23:03:42.161Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do, starting with live music at Bailey's Run today, followed by yoga at Insight Wellness tomorrow, and several trivia and music events across town throughout next week.",
+    "mainText": "There is plenty to do in Verona starting with live music today at Bailey's Run Vineyard, followed by more live music at Wisconsin Brewing Company tomorrow, and yoga at Insight Wellness tomorrow as well.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-20",
-    "updateDate": "2026-12-20T22:06:01.593Z",
+    "updateDate": "2026-12-20T23:03:42.161Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly report, on December 8, officers responded to a retail theft incident on Wildcat Way where a juvenile was cited for taking merchandise.",
+    "mainText": "In a report regarding a stop that occurred on December 12, officers arrested a 22-year-old man for an O W I, first offence, after he was pulled over for expired registration.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-20",
-    "updateDate": "2026-12-20T22:06:01.593Z",
+    "updateDate": "2026-12-20T23:03:42.161Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Crazy for Cookie Dough, and since the restaurant is open until 10 PM, there is still plenty of time to stop by for a scoop.",
+    "mainText": "You can enjoy today's flavor, Crazy for Cookie Dough, as the restaurant remains open until 10 PM this evening.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
