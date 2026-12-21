@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T12:05:08.271Z",
+    "updateDate": "2026-12-21T13:04:10.559Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, it is a clear 30 degrees at Reddan Soccer Park. Please note that the air quality is currently in the moderate range. Tonight features a waxing gibbous moon, and you can catch the ISS passing overhead at 6:39 AM, rising near Verona High School and heading toward Madison near Home Depot.",
+    "mainText": "Hello, Verona! At 7 AM, it is 30 degrees with clear skies at City Hall, though we do have an elevated air quality index of 55, and the moon is currently in a Waxing Gibbous phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T12:05:08.271Z",
+    "updateDate": "2026-12-21T13:04:10.559Z",
     "titleText": "Verona City News",
-    "mainText": "If you are planning a trip to the Century School Park Ice Rink, please be aware that they can only accept cash or check payments right now due to technical issues. The rink remains a great spot for winter fun with fire pits and skate rentals available for the season.",
+    "mainText": "Century School Park Ice Rink is open for the 2026-2027 season, but please note that due to technical issues, they are only accepting cash or checks for admission and concessions at this time.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T12:05:08.271Z",
+    "updateDate": "2026-12-21T13:04:10.559Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona! Today you can participate in Yoga at Insight Wellness. Tomorrow, we have several trivia nights to choose from at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "Today you can enjoy Yoga at Insight Wellness. Tomorrow is packed with trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T12:05:08.271Z",
+    "updateDate": "2026-12-21T13:04:10.559Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 9, a 30-year-old Verona man was arrested for operating while intoxicated, which was his third offence, and he was also cited for revocation and interlock device violations.",
+    "mainText": "On December 9, a 30-year-old Verona man was stopped and arrested for operating while intoxicated, which is his third O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T12:05:08.271Z",
+    "updateDate": "2026-12-21T13:04:10.559Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Peanut Butter Fudge Brownie. Culver's of Verona opens today at 10:00 AM, so stop by to grab a treat when they open their doors.",
+    "mainText": "Today's flavor of the day is Peanut Butter Fudge Brownie. Culver's of Verona opens today at 10:00 AM and will remain open until 10:00 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
