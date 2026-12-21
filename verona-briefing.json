@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T03:04:58.610Z",
+    "updateDate": "2026-12-21T04:04:46.136Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, the weather is clear at Fireman's Park with a waxing gibbous moon, but note that the air quality index is 56. While the ISS passes overhead tonight, you will not be able to see it due to the clouds. Tonight, the temperature will drop to an overnight low of 28 degrees, and no rain is in the forecast.",
+    "mainText": "",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T03:04:58.610Z",
+    "updateDate": "2026-12-21T04:04:46.136Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona reports that the Century School Park Ice Rink is currently open for the season, but they are only accepting cash or check for admission and concessions due to technical issues. You can enjoy fire pits and skating, but remember to follow all rink safety rules.",
+    "mainText": "",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T03:04:58.610Z",
+    "updateDate": "2026-12-21T04:04:46.136Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a busy schedule of local events including live music at Bailey's Run today and yoga sessions at Insight Wellness tomorrow. Looking ahead, you can also join for trivia at Hop Haus or Paddy Mac's on December 23.",
+    "mainText": "",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T03:04:58.610Z",
+    "updateDate": "2026-12-21T04:04:46.136Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 12, officers arrested a 22-year-old Sun Prairie man for an O W I first offence after conducting a traffic stop for expired registration.",
+    "mainText": "",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T03:04:58.610Z",
+    "updateDate": "2026-12-21T04:04:46.136Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor at Culver's is the tasty Caramel Cashew. The store is currently open but will be closing soon in less than an hour, so be sure to head over before they shut their doors for the night.",
+    "mainText": "",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
