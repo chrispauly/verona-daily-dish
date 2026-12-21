@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T17:03:10.350Z",
+    "updateDate": "2026-12-21T18:09:45.276Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 39 degrees with overcast skies near the Verona Public Library and an elevated air quality level of 56.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. Over at Military Ridge State Trail, it is currently 41 degrees with overcast skies. Note: Air quality is Moderate with an AQI of 56.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T17:03:10.350Z",
+    "updateDate": "2026-12-21T18:09:45.276Z",
     "titleText": "Verona City News",
-    "mainText": "The Plan Commission has a busy agenda for January 4th, focusing on proposed building reviews for 1080 Arrowhead Way, and remember that the Century School Park ice rink is currently accepting cash or checks only for admissions and rentals.",
+    "mainText": "In city affairs, the latest update is: Development in Verona.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T17:03:10.350Z",
+    "updateDate": "2026-12-21T18:09:45.276Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today features Yoga at Insight Wellness, while tomorrow is packed with options like trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music throughout the week at local favorites.",
+    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T17:03:10.350Z",
+    "updateDate": "2026-12-21T18:09:45.276Z",
     "titleText": "Verona Police Report",
-    "mainText": "On Tuesday, December 8th, officers responded to a retail theft incident at a convenience store on Wildcat Way where a juvenile was cited for taking approximately 30 dollars worth of items.",
+    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T17:03:10.350Z",
+    "updateDate": "2026-12-21T18:09:45.276Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Peanut Butter Fudge Brownie, and since the restaurant is open until 10:00 PM tonight, there is plenty of time to head over and enjoy a scoop.",
+    "mainText": "We sign off with today's Culver's Flavor of the Day: Peanut Butter Fudge Brownie. The restaurant is open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "Local Fallback Template"
   }
 ]
