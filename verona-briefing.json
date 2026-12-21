@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T06:07:56.811Z",
+    "updateDate": "2026-12-21T07:04:34.304Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 30 degrees under clear skies at Badger Prairie County Park with an air quality index of 56. We have a waxing gibbous moon, and the space station will be visible tomorrow at 5:06 AM, rising in the west-northwest over Cross Plains and traveling toward the northeast near the Home Depot.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: it is 30 degrees at the Verona Public Library with clear skies and a waxing gibbous moon, though be aware that our air quality is currently moderate with an index of 57. Also, note that the ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T06:07:56.811Z",
+    "updateDate": "2026-12-21T07:04:34.304Z",
     "titleText": "Verona City News",
-    "mainText": "The Century School Park Ice Rink is officially open for the season, but please note that due to technical issues, they are currently restricted to cash or check payments for admissions and concessions.",
+    "mainText": "The Century School Park Ice Rink is open for the season, but please note that due to technical issues, they are currently only accepting cash or check payments for admission, skate rentals, and concessions.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T06:07:56.811Z",
+    "updateDate": "2026-12-21T07:04:34.304Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy week ahead. Yoga at Insight Wellness is today, while tomorrow features trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, followed by Wednesday trivia at The Bogey Factory and Thursday night events at ART House 360.",
+    "mainText": "There are currently no events scheduled for the next 30 days in Verona, so please check back soon for updates on local activities.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T06:07:56.811Z",
+    "updateDate": "2026-12-21T07:04:34.304Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly report, on December 12 at 12:44 a.m., an officer conducted a traffic stop for expired registration which resulted in the arrest of a 22-year-old Sun Prairie man for a first offence O W I.",
+    "mainText": "Regarding the police department weekly report, on December 8, a 15-year-old juvenile was cited for retail theft after police were dispatched to a convenience store in the 200 block of Wildcat Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T06:07:56.811Z",
+    "updateDate": "2026-12-21T07:04:34.304Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Peanut Butter Fudge Brownie. The restaurant is currently closed but will open today at 10:00 AM.",
+    "mainText": "Today's Culver's flavor of the day is Peanut Butter Fudge Brownie, and the shop opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
