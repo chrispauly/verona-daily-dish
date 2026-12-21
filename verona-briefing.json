@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T18:09:45.276Z",
+    "updateDate": "2026-12-21T19:03:45.227Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. Over at Military Ridge State Trail, it is currently 41 degrees with overcast skies. Note: Air quality is Moderate with an AQI of 56.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have fair conditions and a comfortable temperature of 70 degrees at Badger Prairie County Park.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T18:09:45.276Z",
+    "updateDate": "2026-12-21T19:03:45.227Z",
     "titleText": "Verona City News",
-    "mainText": "In city affairs, the latest update is: Development in Verona.",
+    "mainText": "The City of Verona has several developments under review, including a proposal at 1080 Arrowhead Way, and residents are encouraged to sign up for notifications on the city website. Also, the Century School Park ice rink is open for the season, though please note they are currently only accepting cash or check for payments.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T18:09:45.276Z",
+    "updateDate": "2026-12-21T19:03:45.227Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "If you are planning your week, we have local events coming up, including Yoga at Insight Wellness Today at Insight Wellness Verona.",
+    "mainText": "While there are no specific community events scheduled for the next 30 days, residents are encouraged to stay active and enjoy local facilities like the ice rink at 309 West Verona Avenue.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T18:09:45.276Z",
+    "updateDate": "2026-12-21T19:03:45.227Z",
     "titleText": "Verona Police Report",
-    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
+    "mainText": "In a notable call from December 9th, a 30-year-old Verona man was arrested for his third O W I offence, as well as citations for operating after revocation and failing to install an ignition interlock device.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T18:09:45.276Z",
+    "updateDate": "2026-12-21T19:03:45.227Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "We sign off with today's Culver's Flavor of the Day: Peanut Butter Fudge Brownie. The restaurant is open until 10:00 PM.",
+    "mainText": "It is a great day to visit Culver's for today's flavor of the day, which is Peanut Butter Fudge Brownie. The restaurant is currently open and will remain open for you to enjoy until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
