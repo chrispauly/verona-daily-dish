@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-21",
-    "updateDate": "2026-12-21T23:03:11.270Z",
+    "uid": "verona-balanced-weather-2026-12-22",
+    "updateDate": "2026-12-22T00:09:01.522Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: we are seeing overcast skies at Fireman's Park with a temperature of 34 degrees and a Waxing Gibbous moon above. Please note the air quality is currently moderate, and we anticipate an overnight low of 33 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: the temperature is 33 degrees with overcast skies by the Verona Public Library and an air quality index of 56. We have a waxing gibbous moon, and although the ISS is passing overhead, it is obscured by clouds. Tonight's low will be 33 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-21",
-    "updateDate": "2026-12-21T23:03:11.270Z",
+    "uid": "verona-balanced-news-2026-12-22",
+    "updateDate": "2026-12-22T00:09:01.522Z",
     "titleText": "Verona City News",
-    "mainText": "The city has shared details on two upcoming developments. The Plan Commission will review a proposal for 1080 Arrowhead Way on January 4th, which includes building plans and road relocation. Additionally, the city is reminding everyone to sign up for their digital newsletter to stay informed on local programs and projects.",
+    "mainText": "The City of Verona is inviting residents to subscribe to their digital newsletter for updates on local programs. Additionally, the Plan Commission is reviewing a development proposal for 1080 Arrowhead Way on January 4th.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-21",
-    "updateDate": "2026-12-21T23:03:11.270Z",
+    "uid": "verona-balanced-events-2026-12-22",
+    "updateDate": "2026-12-22T00:09:01.522Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty happening in Verona. Yoga at Insight Wellness is taking place today. Looking toward tomorrow, you can catch trivia nights at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "Yoga at Insight Wellness is taking place today. Later this week, you can enjoy trivia at Hop Haus and Lake Lou-ee tomorrow, followed by events at The Bogey Factory and the ART House.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-21",
-    "updateDate": "2026-12-21T23:03:11.270Z",
+    "uid": "verona-balanced-police-2026-12-22",
+    "updateDate": "2026-12-22T00:09:01.522Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report regarding service calls, on December 11, a two-vehicle crash was reported in the 300 block of Northern Lights Road, where a driver was cited for unsafe lane deviation.",
+    "mainText": "In our weekly police report, on December 11, officers responded to a collision on Northern Lights Road where a driver was cited for unsafe lane deviation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-21",
-    "updateDate": "2026-12-21T23:03:11.270Z",
+    "uid": "verona-balanced-culvers-2026-12-22",
+    "updateDate": "2026-12-22T00:09:01.522Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Peanut Butter Fudge Brownie. Culver's is currently open and serving until 10 PM, so stop by soon to grab a scoop.",
+    "mainText": "Today's flavor was the delicious Double Strawberry. Since the store is closed for the evening, please note that they will reopen tomorrow at 10:00 AM featuring the Chocolate Volcano flavor.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
