@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T09:05:08.751Z",
+    "updateDate": "2026-12-22T10:03:39.682Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: it is 42 degrees with overcast skies at Reddan Soccer Park. We are under a full moon tonight and the air quality is moderate. The International Space Station passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish. We are seeing overcast skies near Reddan Soccer Park with a temperature of 43 degrees and an elevated air quality index of 61. It is a full moon tonight, and while the International Space Station passes overhead, you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T09:05:08.751Z",
+    "updateDate": "2026-12-22T10:03:39.682Z",
     "titleText": "Verona City News",
-    "mainText": "The city wants to keep you informed, so consider subscribing to our digital newsletter to track projects and programs. Also, the Plan Commission is meeting on January 4th to review several developments, including new construction at 1080 Arrowhead Way.",
+    "mainText": "The city is highlighting its digital newsletter service as the best way to stay informed about local projects. Additionally, the Plan Commission is set to review a development proposal for 1080 Arrowhead Way on January 4th, which includes plans for two new buildings.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T09:05:08.751Z",
+    "updateDate": "2026-12-22T10:03:39.682Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of fun happening in Verona. Today, you can catch trivia at Hop Haus Brewing Company, Wisconsin Brewing Company, or Paddy Mac's. Looking ahead to tomorrow, check out yoga at Insight Wellness, pizza at Lake Lou-ee, or live music at Paddy Mac's.",
+    "mainText": "There is a busy schedule of trivia tonight with events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead, you can enjoy live music tomorrow at Paddy Mac's, yoga sessions, or Wednesday pizza specials at Wisconsin Brewing Company.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T09:05:08.751Z",
+    "updateDate": "2026-12-22T10:03:39.682Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, officers handled a variety of calls. Notably, on December 9, a 30-year-old local man was arrested for operating while intoxicated, which was his third O W I offence.",
+    "mainText": "In a report regarding notable calls from December 6 through December 12, officers were dispatched on December 11 to a vehicle crash involving a parked car on Wynnwood Drive.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T09:05:08.751Z",
+    "updateDate": "2026-12-22T10:03:39.682Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Caramel Pecan. The store opens today at 10:00 AM, so be sure to stop by and enjoy a treat.",
+    "mainText": "Today's flavor of the day is Caramel Pecan. The restaurant is currently closed for the morning but will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
