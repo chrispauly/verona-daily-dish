@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T17:03:24.246Z",
+    "updateDate": "2026-12-22T18:04:37.001Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 56 degrees under overcast skies at the Military Ridge State Trail, with an air quality index of 60.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing overcast skies near Fireman Park with a temperature of 56 degrees and a moderate air quality alert in effect.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T17:03:24.246Z",
+    "updateDate": "2026-12-22T18:04:37.001Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is planning major reconstruction for North Shuman, Marietta, and surrounding streets in 2027 and 2028, focusing on aging utilities and road surfaces. Additionally, remember to keep your fall leaves loose and out of the street for city collection.",
+    "mainText": "The City of Verona is preparing for major utility and road reconstruction in 2027 and 2028, affecting streets like North Shuman and Marietta, to replace infrastructure from the 1950s.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T17:03:24.246Z",
+    "updateDate": "2026-12-22T18:04:37.001Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of activity this week, starting with trivia tonight at Hop Haus, Lake Lou-ee, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza night at Lake Lou-ee.",
+    "mainText": "Looking at our calendar, there are currently no local events scheduled for the next 30 days, so we will keep you posted if anything changes.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T17:03:24.246Z",
+    "updateDate": "2026-12-22T18:04:37.001Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering December 6 through 12, officers handled a variety of calls including an incident on December 11, where a 16-year-old was cited for inattentive driving following a collision with a parked car on Wynnwood Drive.",
+    "mainText": "Regarding the weekly report, on December 14, a driver was arrested for an O W I third offence following a crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T17:03:24.246Z",
+    "updateDate": "2026-12-22T18:04:37.001Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Caramel Pecan. The Verona location is currently open and will be serving up scoops until they close at 10 PM tonight.",
+    "mainText": "The Culver's flavor of the day is Caramel Pecan, and with the store currently open until 10 PM, it is the perfect time to stop by for a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
