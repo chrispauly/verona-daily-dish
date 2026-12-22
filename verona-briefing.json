@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T08:04:41.032Z",
+    "updateDate": "2026-12-22T09:05:08.751Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish. Over at Military Ridge State Trail, it is currently 40 degrees with overcast skies. Note: Air quality is Moderate with an AQI of 60. Tonight we have a Waxing Gibbous. The ISS will pass overhead tonight starting at 5:52 AM for 3 minutes, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: it is 42 degrees with overcast skies at Reddan Soccer Park. We are under a full moon tonight and the air quality is moderate. The International Space Station passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T08:04:41.032Z",
+    "updateDate": "2026-12-22T09:05:08.751Z",
     "titleText": "Verona City News",
-    "mainText": "In city affairs, the latest update is: City Newsletter.",
+    "mainText": "The city wants to keep you informed, so consider subscribing to our digital newsletter to track projects and programs. Also, the Plan Commission is meeting on January 4th to review several developments, including new construction at 1080 Arrowhead Way.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T08:04:41.032Z",
+    "updateDate": "2026-12-22T09:05:08.751Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "If you are planning your week, we have local events coming up, including Hop Haus Trivia Today at Hop Haus Brewing Co..",
+    "mainText": "We have plenty of fun happening in Verona. Today, you can catch trivia at Hop Haus Brewing Company, Wisconsin Brewing Company, or Paddy Mac's. Looking ahead to tomorrow, check out yoga at Insight Wellness, pizza at Lake Lou-ee, or live music at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T08:04:41.032Z",
+    "updateDate": "2026-12-22T09:05:08.751Z",
     "titleText": "Verona Police Report",
-    "mainText": "From the police department weekly log: recently, The information below represents a selection of notable calls for service handle.",
+    "mainText": "In our weekly report, officers handled a variety of calls. Notably, on December 9, a 30-year-old local man was arrested for operating while intoxicated, which was his third O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T08:04:41.032Z",
+    "updateDate": "2026-12-22T09:05:08.751Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's Culver's Flavor of the Day is Caramel Pecan. The restaurant opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day is Caramel Pecan. The store opens today at 10:00 AM, so be sure to stop by and enjoy a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "Local Fallback Template"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
