@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T04:04:22.827Z",
+    "updateDate": "2026-12-22T05:05:11.081Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: it is 34 degrees with overcast skies near Verona City Hall. The air quality is currently moderate at 58, and we are under a Waxing Gibbous moon. The ISS is passing over tonight, but unfortunately, it will be hidden by the clouds. Tonight's low will be 34 degrees, with no rain expected.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. Temperatures are currently sitting at 35 degrees near Fireman's Park, feeling like 24 under overcast skies with a Waxing Gibbous moon. Air quality is moderate with an index of 58, and our overnight low will hold at 35 degrees with no rain in the forecast. The International Space Station will pass overhead tonight, but overcast skies will keep it out of view.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T04:04:22.827Z",
+    "updateDate": "2026-12-22T05:05:11.081Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona wants you to stay connected via their digital newsletter to track ongoing projects. Also, the Plan Commission is reviewing development updates, including a project at 1080 Arrowhead Way, at their next meeting on January 4th.",
+    "mainText": "City news highlights the upcoming Plan Commission meeting on Monday, January 4th at 6:30 PM. Agenda items include an initial review for two new buildings and relocating Arrowhead Way, as well as site plans for Sub-Zero in Liberty Business Park. Residents are also encouraged to subscribe to the digital city newsletter.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T04:04:22.827Z",
+    "updateDate": "2026-12-22T05:05:11.081Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, you can check out Yoga at Insight Wellness. Tomorrow is a busy day with trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, along with live music at Paddy Mac's. Later this week, look forward to more trivia at The Bogey Factory on Thursday and live music at Bailey's Run on Friday.",
+    "mainText": "Trivia fans have great choices with Hop Haus Trivia and Quizmasters Trivia at Lake Lou-ee both taking place tomorrow. Looking ahead, ART House 360 will host open mic and entertainment on Thursday, December 24th.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T04:04:22.827Z",
+    "updateDate": "2026-12-22T05:05:11.081Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding the weekly report, on Wednesday, December 9, a 30-year-old Verona man was arrested for an O W I, third offence, and was cited for driving after revocation.",
+    "mainText": "In police news, on Saturday at 12:44 AM, officers stopped a vehicle for expired registration and arrested the 22-year-old Sun Prairie driver for O W I first offence.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T04:04:22.827Z",
+    "updateDate": "2026-12-22T05:05:11.081Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor was Peanut Butter Fudge Brownie. As we are now closed for the night, we look forward to serving you tomorrow starting at 10:00 AM with tomorrow's flavor, Caramel Pecan.",
+    "mainText": "Culver's is now closed for the day. Tomorrow's flavor of the day will be Caramel Pecan, and the restaurant will reopen tomorrow at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
