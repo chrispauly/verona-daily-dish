@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T19:03:19.471Z",
+    "updateDate": "2026-12-22T20:03:27.076Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have overcast skies near Badger Prairie County Park with temperatures at 55 degrees and a moderate air quality index of 59.",
+    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: it is 58 degrees and partly cloudy at Reddan Soccer Park with an air quality index of 59, which is in the moderate range.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T19:03:19.471Z",
+    "updateDate": "2026-12-22T20:03:27.076Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, Verona is planning infrastructure improvements including water main and sewer reconstruction on several streets like North Shuman and Marietta. Additionally, the Senior Center is offering convenient Grab and Go meal options to support our community members.",
+    "mainText": "The city is currently working on plans for the Shuman and Marietta reconstruction project set for 2027 and 2028, and please be aware that the ice rink at Century School Park is currently restricted to cash or check payments only.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T19:03:19.471Z",
+    "updateDate": "2026-12-22T20:03:27.076Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona. Today you can catch trivia at Hop Haus, Lake Lou-ee, or Paddy Mac's. Tomorrow, look forward to yoga at Insight Wellness, pizza and a pitcher at Lake Lou-ee, or live music at Paddy Mac's.",
+    "mainText": "There is plenty to do with trivia happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus look forward to live music, yoga, and pizza nights at various local spots tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T19:03:19.471Z",
+    "updateDate": "2026-12-22T20:03:27.076Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on Wednesday, December 17, officers responded to a report of a man in a vehicle rolling a marijuana cigarette in a school pickup line. He was cited for possession.",
+    "mainText": "In a noteworthy call from December 15, Verona police officers made arrests regarding a strong armed robbery that occurred at a convenience store on East Verona Avenue in late November.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T19:03:19.471Z",
+    "updateDate": "2026-12-22T20:03:27.076Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the wonderful Caramel Pecan. The store is currently open and will remain open until 10 PM tonight, so there is plenty of time to head out and enjoy a scoop.",
+    "mainText": "Today's flavor is Caramel Pecan, a perfect sweet treat to enjoy while the store is open until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
