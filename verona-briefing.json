@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-22",
-    "updateDate": "2026-12-22T11:03:19.254Z",
+    "updateDate": "2026-12-22T12:04:52.891Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish. It is 43 degrees and overcast at Verona Area High School under a full moon, with an air quality index of 62. The ISS will pass overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 6 AM, conditions are overcast with a temperature of 45 degrees, feeling like 37, near the Verona Public Library. We are under a moderate air quality alert, and the full moon is visible.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-22",
-    "updateDate": "2026-12-22T11:03:19.254Z",
+    "updateDate": "2026-12-22T12:04:52.891Z",
     "titleText": "Verona City News",
-    "mainText": "The city is inviting residents to subscribe to the digital newsletter to stay informed on local projects. Additionally, the Plan Commission will meet on January 4th to review development proposals, including a project at 1080 Arrowhead Way.",
+    "mainText": "The City of Verona is inviting residents to sign up for their digital newsletter to stay informed on community projects. Additionally, the Plan Commission is meeting on January 4th at 6:30 p.m. to review development plans for 1080 Arrowhead Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-22",
-    "updateDate": "2026-12-22T11:03:19.254Z",
+    "updateDate": "2026-12-22T12:04:52.891Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town today, including trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead, you can enjoy live music tomorrow at Paddy Mac's or join yoga at Insight Wellness.",
+    "mainText": "There is plenty to do in Verona today, including trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead, you can enjoy live music at Paddy Mac's tomorrow or try a yoga class at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-22",
-    "updateDate": "2026-12-22T11:03:19.254Z",
+    "updateDate": "2026-12-22T12:04:52.891Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a recent report, officers handled a two-vehicle crash on December 11 in the 300 block of Northern Lights Road, where one driver was cited for unsafe lane deviation.",
+    "mainText": "During the week of December 6th through December 12th, the Verona Police Department responded to various calls. On December 9th, a 30-year-old local man was arrested for his third O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-22",
-    "updateDate": "2026-12-22T11:03:19.254Z",
+    "updateDate": "2026-12-22T12:04:52.891Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is Chocolate Volcano. The store is currently closed but will open today at 10:00 AM for you to enjoy your treat.",
+    "mainText": "Today's delicious flavor of the day is Caramel Pecan. The store is currently closed but will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
