@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T06:06:29.199Z",
+    "updateDate": "2026-12-23T07:04:23.655Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 AM, we are seeing overcast skies at Reddan Soccer Park with a temperature of 54 degrees and a full moon phase tonight.",
+    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish: it is 54 degrees with overcast skies near the Military Ridge State Trail and a full moon tonight, and although the ISS passes overhead, you will not be able to see it due to the cloud cover.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T06:06:29.199Z",
+    "updateDate": "2026-12-23T07:04:23.655Z",
     "titleText": "Verona City News",
-    "mainText": "City residents should be aware that the Verona Recreation Department and Community Center will be closed until January 4th, though you can still register for upcoming programs online.",
+    "mainText": "The Verona Recreation Department is reminding residents that the Community Center is closed through January 4th, while the Century School Park Ice Rink is now open for the season for skating and concessions.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T06:06:29.199Z",
+    "updateDate": "2026-12-23T07:04:23.655Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full slate of activities including live music at Paddy Mac's today, yoga at Insight Wellness today, and Wednesday Pizza and a Pitcher at Lake Lou-ee today.",
+    "mainText": "There is plenty to do in Verona starting today with Live Music at Paddy Mac's and yoga at Insight Wellness, followed by Trivia Night at The Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T06:06:29.199Z",
+    "updateDate": "2026-12-23T07:04:23.655Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable service call from December 13th, officers responded to a domestic disturbance on Industrial Drive which resulted in an arrest.",
+    "mainText": "Regarding local safety, officers handled a case on December 14th involving a motor vehicle crash where one driver was arrested for an O W I third offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T06:06:29.199Z",
+    "updateDate": "2026-12-23T07:04:23.655Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Chocolate Caramel Twist, a local favorite. The store opens today at 10:00 AM, so head on over to satisfy your sweet tooth.",
+    "mainText": "Today's delicious flavor of the day is OREO REESE'S Cheesecake, and the store opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
