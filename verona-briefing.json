@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T20:03:33.600Z",
+    "updateDate": "2026-12-23T21:03:22.285Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: we are seeing overcast skies near the Verona Area High School. We are currently experiencing a full moon.",
+    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: it is 52 degrees with moderate rain at Harriet Park, and we are currently experiencing a full moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T20:03:33.600Z",
+    "updateDate": "2026-12-23T21:03:22.285Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are closed for the holiday season until Monday, January 4th. Also, remember that the Century School Park Ice Rink is officially open for the winter season with varying hours through March 1st.",
+    "mainText": "The Recreation Department at the Community Center is closed until January 4th, while the Century School Park Ice Rink is now open for the winter season with various skating hours available through March.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T20:03:33.600Z",
+    "updateDate": "2026-12-23T21:03:22.285Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town over the next few days. Today you can catch live music at Paddy Mac's, attend a yoga class at Insight Wellness, or grab pizza at Lake Lou-ee. Tomorrow, look out for trivia at the Bogey Factory.",
+    "mainText": "Today you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza and a pitcher at Lake Lou-ee. Tomorrow, catch Trivia Night at the Bogey Factory or check out ART House 360.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T20:03:33.600Z",
+    "updateDate": "2026-12-23T21:03:22.285Z",
     "titleText": "Verona Police Report",
-    "mainText": "In terms of local safety, we are looking at a report from December 13th where officers responded to a domestic disturbance on Industrial Drive, resulting in an arrest on charges of disorderly conduct and bail jumping.",
+    "mainText": "On December 19th, a driver was arrested for an O W I and cited for expired registration during a traffic stop.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T20:03:33.600Z",
+    "updateDate": "2026-12-23T21:03:22.285Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is OREO REESE'S Cheesecake. The store is currently open and will remain open until 10:00 PM tonight, so there is still plenty of time to stop by for a scoop.",
+    "mainText": "Today's flavor of the day is the delicious Oreo Reese's Cheesecake. The store is currently open and will be serving until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
