@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T16:04:10.361Z",
+    "updateDate": "2026-12-23T17:03:26.050Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: we are seeing foggy conditions near Harriet Park with a temperature of 50 degrees.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing overcast skies at Badger Prairie County Park with a temperature of 50 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T16:04:10.361Z",
+    "updateDate": "2026-12-23T17:03:26.050Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department is closed until January 4th for the holidays, but residents can still register for upcoming programs on their website at any time.",
+    "mainText": "The City of Verona Recreation Department reminds residents that their offices are closed until January 4th, while the Century School Park Ice Rink is open for winter skating with various holiday hours.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T16:04:10.361Z",
+    "updateDate": "2026-12-23T17:03:26.050Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a lot to do in Verona. Today, enjoy live music at Paddy Mac's, yoga at Insight Wellness, and pizza with a pitcher at Lake Lou-ee. Tomorrow, you can look forward to trivia at The Bogey Factory.",
+    "mainText": "There is a busy schedule today including live music at Paddy Mac's, yoga at Insight Wellness, and pizza and a pitcher at Lake Lou-ee, followed by trivia at the Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T16:04:10.361Z",
+    "updateDate": "2026-12-23T17:03:26.050Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from Sunday, December 13, officers issued verbal warnings to two juveniles for curfew violations after they were found operating an eMoto on East Verona Avenue.",
+    "mainText": "Regarding the weekly police report, on December 13th, a 20-year-old man was cited for an improper left turn after colliding with a light pole near East Verona Avenue.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T16:04:10.361Z",
+    "updateDate": "2026-12-23T17:03:26.050Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor at Culver's is Oreo Reese's Cheesecake. The store is currently open until 10:00 PM, so be sure to stop by and enjoy a scoop while you can.",
+    "mainText": "Today's delicious flavor of the day is Oreo Reese's Cheesecake and the store is currently open until 10:00 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
