@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T10:03:32.438Z",
+    "updateDate": "2026-12-23T11:03:27.114Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish. We are seeing 53 degrees with moderate drizzle near Badger Ridge Middle School under a lovely Full Moon. The ISS passes overhead today, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: expect 53 degrees with overcast skies at Reddan Soccer Park and a full moon overhead.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T10:03:32.438Z",
+    "updateDate": "2026-12-23T11:03:27.114Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department reminds residents that their offices and the Community Center are closed until January 4th. You can still register for upcoming programs online through their website.",
+    "mainText": "The City of Verona Recreation Department has announced that the Community Center will be closed until January 4th, and for our skaters, the Century School Park Ice Rink is open for the season with various holiday hours.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T10:03:32.438Z",
+    "updateDate": "2026-12-23T11:03:27.114Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There are currently no new local events added to the city calendar for the upcoming month, so keep an eye out for future announcements.",
+    "mainText": "There is plenty to do in our community including Live Music at Paddy Mac's today, Trivia Night at The Bogey Factory tomorrow, and Hop Haus Trivia also happening tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T10:03:32.438Z",
+    "updateDate": "2026-12-23T11:03:27.114Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 14th, a 60-year-old man was arrested for his third offence of O W I following a crash at CTH-PB and American Way.",
+    "mainText": "On December 13th, a 20-year-old man was cited for an improper left turn after his vehicle collided with a light pole.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T10:03:32.438Z",
+    "updateDate": "2026-12-23T11:03:27.114Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor is OREO REESE'S Cheesecake. Culver's of Verona will be opening its doors today at 10:00 AM to serve up this delicious treat.",
+    "mainText": "Today's delicious flavor of the day is OREO REESE'S Cheesecake and our Culver's location opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
