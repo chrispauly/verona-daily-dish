@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T13:05:52.387Z",
+    "updateDate": "2026-12-23T14:03:39.276Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: it is 51 degrees under overcast skies near the Verona Public Library, with a Full Moon overhead.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we are seeing a light drizzle near Badger Prairie County Park with temperatures sitting at 50 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T13:05:52.387Z",
+    "updateDate": "2026-12-23T14:03:39.276Z",
     "titleText": "Verona City News",
-    "mainText": "The Recreation Department reminds residents that their offices are closed until January 4th, while the Century School Park Ice Rink is welcoming skaters with various holiday hours available on the city website.",
+    "mainText": "The City of Verona Recreation Department wants to remind residents that the office and community center will remain closed until Monday, January 4th. In other news, the Century School Park Ice Rink is officially open for the season, offering skating sessions and concessions to keep you warm.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T13:05:52.387Z",
+    "updateDate": "2026-12-23T14:03:39.276Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We currently have no events on the calendar for the next thirty days, so check back with city hall for future updates.",
+    "mainText": "There is plenty to enjoy today, including Live Music at Paddy Mac's and yoga sessions at Insight Wellness. Looking ahead to tomorrow, check out Trivia Night at The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T13:05:52.387Z",
+    "updateDate": "2026-12-23T14:03:39.276Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local activity, on December 17th, a 23-year-old was cited for possession of marijuana after being spotted in a school pickup line.",
+    "mainText": "Regarding the latest police report, on Sunday, December 13th, officers addressed a domestic disturbance in the 200 block of Industrial Drive, resulting in an arrest on charges of disorderly conduct and bail jumping.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T13:05:52.387Z",
+    "updateDate": "2026-12-23T14:03:39.276Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can enjoy today's flavor, OREO REESE'S Cheesecake, when the store opens today at 10:00 AM.",
+    "mainText": "If you are craving something sweet, today's flavor of the day is Oreo Reese's Cheesecake. The store opens today at 10:00 AM, making it the perfect time to stop by.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
