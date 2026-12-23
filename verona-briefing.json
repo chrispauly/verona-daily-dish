@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T04:04:40.467Z",
+    "updateDate": "2026-12-23T05:04:22.766Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: we are seeing overcast skies at the Verona Public Library with an air quality index of 52. There is a full moon tonight and the ISS passes overhead, but you won't be able to see it due to the clouds. Expect an overnight low of 51 degrees with rain predicted.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: current temperatures are at 54 degrees with overcast skies at Fireman's Park. The air quality index is 51, and we have a full moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Looking ahead, the temperature will dip to 50 degrees with rain expected overnight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T04:04:40.467Z",
+    "updateDate": "2026-12-23T05:04:22.766Z",
     "titleText": "Verona City News",
-    "mainText": "For local updates, the City of Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. Also, remember that the Century School Park Ice Rink is open for the season, provided temperatures stay above 10 degrees, and you can find updated skate rental information on the city website.",
+    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. If you are looking to register for programs, their website remains available for online access.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T04:04:40.467Z",
+    "updateDate": "2026-12-23T05:04:22.766Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule today with trivia at Hop Haus Brewing, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead to tomorrow, enjoy Wednesday pizza and a pitcher at Lake Lou-ee, trivia at The Bogey Factory, or an art event at the ART House.",
+    "mainText": "There is plenty to look forward to around town. Tomorrow, you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or Wednesday Pizza and a Pitcher at Lake Lou-ee. Looking further ahead, join the fun at The Bogey Factory for Trivia Night on December 24.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T04:04:40.467Z",
+    "updateDate": "2026-12-23T05:04:22.766Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on December 14th, a 60-year-old man was arrested for his third offence of operating while intoxicated following a crash on CTH-PB at American Way.",
+    "mainText": "In a noteworthy call from the past week, on December 14, a 60-year-old man was arrested for an O W I, third offence, following a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T04:04:40.467Z",
+    "updateDate": "2026-12-23T05:04:22.766Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's featured flavor was Caramel Pecan. The store is now closed for the night, but we look forward to serving you tomorrow starting at 10:00 AM with our next flavor of the day, OREO REESE'S Cheesecake.",
+    "mainText": "Today's flavor was Caramel Pecan. As the store is now closed for the evening, we look forward to tomorrow's flavor, OREO REESE'S Cheesecake, when the store opens at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
