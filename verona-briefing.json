@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T03:04:48.770Z",
+    "updateDate": "2026-12-24T04:04:40.705Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, we are seeing overcast skies near the public library under a full moon. Temperatures will drop to an overnight low of 18 degrees, and there is no rain in the forecast.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. It is 28 degrees and overcast at Verona City Hall, with a beautiful full moon hidden behind the clouds. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. We are looking at an overnight low of 18 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T03:04:48.770Z",
+    "updateDate": "2026-12-24T04:04:40.705Z",
     "titleText": "Verona City News",
-    "mainText": "City updates include the closure of the Recreation Department and Community Center until January 4. Meanwhile, the Century School Park ice rink is open for the season, offering skate rentals and concessions, though note that they may close early if attendance is slow during the holidays.",
+    "mainText": "The Verona Recreation Department is reminding residents that the Community Center is closed until January 4th. Also, the Century School Park Ice Rink is now open for the winter season with various hours, offering skate rentals and a warming shelter for your convenience.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T03:04:48.770Z",
+    "updateDate": "2026-12-24T04:04:40.705Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, enjoy live music at Paddy Mac's. Looking ahead, tomorrow features trivia at The Bogey Factory and Thursday night events at the ART House.",
+    "mainText": "There is plenty going on this week, starting with Live Music at Paddy Mac's today. Tomorrow, you can check out Trivia Night at The Bogey Factory or swing by ART House 360 for their Thursday night event series.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T03:04:48.770Z",
+    "updateDate": "2026-12-24T04:04:40.705Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 14, a 60-year-old man was arrested for an O W I offence following a motor vehicle crash at CTH-PB and American Way.",
+    "mainText": "In a report covering December 13th through December 19th, one noteworthy call occurred on December 15th, when officers responded to a collision between a motor vehicle and a bicyclist on Liberty Drive, resulting in non-life-threatening injuries.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T03:04:48.770Z",
+    "updateDate": "2026-12-24T04:04:40.705Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is OREO REESE'S Cheesecake. The store is currently open but will be closing soon at 10 PM, so there is still time to grab a scoop before the night is through.",
+    "mainText": "Today's flavor of the day at Culver's is the delicious Devil's Food Cake. The store is currently open but will be closing soon in 55 minutes, so there is still time to stop in for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
