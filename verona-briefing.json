@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T05:04:17.851Z",
+    "updateDate": "2026-12-24T06:06:19.082Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 27 degrees with overcast skies at Reddan Soccer Park. We have a full moon tonight, and the ISS will pass overhead, though you will not be able to see it due to the clouds. Tonight will reach an overnight low of 18 degrees with no rain expected.",
+    "mainText": "Hello, Verona! At 12 AM, we are looking at 26 degrees under overcast skies at Fireman Park with a beautiful full moon, and while the ISS passes overhead tonight, you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T05:04:17.851Z",
+    "updateDate": "2026-12-24T06:06:19.082Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. Please note that registration for future programs is still available online at the city website.",
+    "mainText": "The City of Verona Recreation Department is reminding residents that online registration is the best way to sign up for leisure services, though the community center remains closed until January 4.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T05:04:17.851Z",
+    "updateDate": "2026-12-24T06:06:19.082Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona, starting with Yoga at Insight Wellness tomorrow. You can also catch Thursday night fun at ART House 360 or trivia at Hop Haus Brewing Co. tomorrow.",
+    "mainText": "We have a busy couple of days ahead with Yoga at Insight Wellness happening today and the popular Art House 360 series continuing tonight.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T05:04:17.851Z",
+    "updateDate": "2026-12-24T06:06:19.082Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 13th, an officer handled a situation where a driver collided with a light pole after failing to properly navigate a turn.",
+    "mainText": "In a notable call from December 13, officers stopped an e-moto on East Verona Avenue and issued verbal warnings for curfew and licensing violations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T05:04:17.851Z",
+    "updateDate": "2026-12-24T06:06:19.082Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day was OREO REESE'S Cheesecake. The store is now closed for the night, but please join us tomorrow for Dark Chocolate Decadence when we open at 10:00 AM.",
+    "mainText": "Today's flavor of the day is Dark Chocolate Decadence, and the restaurant will be ready to serve you when they open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
