@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-23",
-    "updateDate": "2026-12-23T23:03:21.117Z",
+    "uid": "verona-balanced-weather-2026-12-24",
+    "updateDate": "2026-12-24T00:08:43.513Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, we are looking at 39 degrees under overcast skies at Reddan Soccer Park, with the full moon out tonight. Prepare for a cold night with a low of 18 degrees and rain expected overnight.",
+    "mainText": "Hello, Verona! At 6 PM, we are looking at 35 degrees under overcast skies at Reddan Soccer Park. We have a full moon tonight, and while the ISS passes overhead, you won't be able to see it due to the clouds. Tonight will be quite cold with a low of 17 degrees, and rain is predicted overnight.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-23",
-    "updateDate": "2026-12-23T23:03:21.117Z",
+    "uid": "verona-balanced-news-2026-12-24",
+    "updateDate": "2026-12-24T00:08:43.513Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. Additionally, the Century School Park Ice Rink is open for the season, offering skating sessions with fire pits and concessions.",
+    "mainText": "In city news, the Recreation Department and Community Center are closed until Monday, January 4th. Also, remember that the Century School Park Ice Rink is open for the season with various hours, offering skating and fire pits for all to enjoy.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-23",
-    "updateDate": "2026-12-23T23:03:21.117Z",
+    "uid": "verona-balanced-events-2026-12-24",
+    "updateDate": "2026-12-24T00:08:43.513Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona, including live music at Paddy Mac's today. Tomorrow, you can enjoy trivia at The Bogey Factory or check out ART House 360, followed by Hop Haus Trivia and live music at Bailey's Run on Christmas Day.",
+    "mainText": "There is plenty to do this week. Today features Live Music at Paddy Mac's and Pizza and a Pitcher at Lake Lou-ee. Tomorrow, join the fun at Trivia Night at The Bogey Factory or check out ART House 360.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-23",
-    "updateDate": "2026-12-23T23:03:21.117Z",
+    "uid": "verona-balanced-police-2026-12-24",
+    "updateDate": "2026-12-24T00:08:43.513Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 14th, a 60-year-old man was arrested for his third O W I offence following a motor vehicle crash at CTH-PB and American Way.",
+    "mainText": "In police news, on December 14th, a 60-year-old man was arrested for operating while intoxicated, known as an O W I, third offence, following a vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-23",
-    "updateDate": "2026-12-23T23:03:21.117Z",
+    "uid": "verona-balanced-culvers-2026-12-24",
+    "updateDate": "2026-12-24T00:08:43.513Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for a scoop of today's flavor, OREO REESE'S Cheesecake! We are open until 10 PM tonight, so there is plenty of time to grab a treat.",
+    "mainText": "Today's flavor is the delicious Oreo Reese's Cheesecake. The store is currently open and will remain open until 10 PM tonight, so make sure to stop by soon for your fix.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
