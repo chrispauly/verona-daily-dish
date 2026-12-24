@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T21:03:26.169Z",
+    "updateDate": "2026-12-24T22:03:17.170Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 PM, we have overcast skies and a temperature of 20 degrees, though it feels like 5 degrees at Reddan Soccer Park under the Full Moon.",
+    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: it is 19 degrees with overcast skies over Harriet Park and we are currently under a full moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T21:03:26.169Z",
+    "updateDate": "2026-12-24T22:03:17.170Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department reminds everyone that the Community Center will remain closed until January 4th. Additionally, the Century School Park Ice Rink is open for the season, with admission fees of 2 dollars for residents and 5 dollars for non-residents.",
+    "mainText": "The city is encouraging residents to stay active with various recreational programs and you can now register for these online. Additionally, the Century School Park Ice Rink is open for the winter season with varied holiday hours, so check the city website for details.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T21:03:26.169Z",
+    "updateDate": "2026-12-24T22:03:17.170Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, you can participate in Yoga at Insight Wellness or catch Thursday night events at Art House 360. Tomorrow, enjoy trivia at Hop Haus Brewing Co. and live music at Bailey's Run Vineyard.",
+    "mainText": "There is plenty to do in Verona today, including Yoga at Insight Wellness and the weekly ART House 360 events. Looking ahead to tomorrow, enjoy live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T21:03:26.169Z",
+    "updateDate": "2026-12-24T22:03:17.170Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local incidents, on December 13th, officers were dispatched to a domestic disturbance on Industrial Drive, resulting in the arrest of a 24-year-old man for disorderly conduct and bail jumping.",
+    "mainText": "Regarding local safety, on December 14th, a driver was arrested for O W I third offence following a motor vehicle crash at the intersection of CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T21:03:26.169Z",
+    "updateDate": "2026-12-24T22:03:17.170Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Enjoy the delicious Really Reese's flavor of the day while the store is open until 10:00 PM tonight.",
+    "mainText": "Today's flavor of the day is the delightful Really Reese's. The restaurant is currently open for you to stop by and enjoy a treat before they close their doors at 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
