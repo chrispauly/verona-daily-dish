@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T13:03:28.384Z",
+    "updateDate": "2026-12-24T14:03:30.826Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. We are looking at 19 degrees with a real feel of 5 and overcast skies near the Verona Public Library, while a full moon shines down on us.",
+    "mainText": "Hello, Verona! At 8 AM, we are looking at 18 degrees with overcast conditions near the Military Ridge State Trail.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T13:03:28.384Z",
+    "updateDate": "2026-12-24T14:03:30.826Z",
     "titleText": "Verona City News",
-    "mainText": "For city news, the Recreation Department and Community Center are currently closed for the holiday and will reopen on January 4th. You can still register for upcoming recreation programs online at the city website.",
+    "mainText": "The Verona Recreation Department is reminding residents that their offices and the community center will remain closed for the holiday season until January 4th, though you can still register for upcoming programs online. Meanwhile, the Century School Park Ice Rink is open for the season, provided temperatures stay above 10 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T13:03:28.384Z",
+    "updateDate": "2026-12-24T14:03:30.826Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town, starting with Yoga at Insight Wellness today. Also happening today is the ART House 360 Thursday night event, and tomorrow you can catch live music at Bailey's Run Vineyard.",
+    "mainText": "Today, you can join Yoga at Insight Wellness or check out ART House 360 tonight. Tomorrow, come by Hop Haus for trivia, and keep an eye out for live music at Bailey's Run.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T13:03:28.384Z",
+    "updateDate": "2026-12-24T14:03:30.826Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly police report, on December 13th, a 20-year-old man from Mineral Point was cited for an improper left turn after colliding with a light pole on East Verona Avenue.",
+    "mainText": "In a notable incident from Sunday December 13th, officers were dispatched to a residence on Industrial Drive, where they arrested a 24-year-old man on charges of disorderly conduct, bail jumping, and an outstanding warrant.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T13:03:28.384Z",
+    "updateDate": "2026-12-24T14:03:30.826Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a perfect time to plan your dessert. Culver's opens today at 10:00 AM, and today's flavor of the day is the rich Dark Chocolate Decadence.",
+    "mainText": "Today's flavor of the day is the incredible Dark Chocolate Decadence. The restaurant opens today at 10:00 AM and will remain open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
