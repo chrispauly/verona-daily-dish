@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T07:04:36.870Z",
+    "updateDate": "2026-12-24T08:05:58.605Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, we are looking at 24 degrees with overcast skies at Badger Ridge Middle School under a full moon. The space station passes overhead tonight, but you will not be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is 23 degrees with overcast skies at Badger Prairie County Park under a Full Moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T07:04:36.870Z",
+    "updateDate": "2026-12-24T08:05:58.605Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department reminds residents that their offices are closed until January 4th, though you can still register for programs online. Additionally, the Century School Park Ice Rink is now open for the season, offering skating for residents and non-residents, along with skate rentals and concessions.",
+    "mainText": "The Verona Recreation Department is currently closed for the holiday season until January 4th, but you can still access online registration for programs on their website. Additionally, the Century School Park Ice Rink is open for the season, with admission for residents at two dollars and non-residents at five dollars, though it will not open if temperatures drop below ten degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T07:04:36.870Z",
+    "updateDate": "2026-12-24T08:05:58.605Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty happening locally, including yoga at Insight Wellness today, ART House 360 events tonight, and trivia at Hop Haus Brewing tomorrow.",
+    "mainText": "We have plenty of activity in town, with Yoga at Insight Wellness and ART House 360 events both happening today. Tomorrow, you can enjoy trivia at Hop Haus Brewing Company or live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T07:04:36.870Z",
+    "updateDate": "2026-12-24T08:05:58.605Z",
     "titleText": "Verona Police Report",
-    "mainText": "During a weekly review of services, officers reported that on December 14, a driver was arrested for an O W I third offence following a crash at CTH-PB and American Way.",
+    "mainText": "In a report regarding a noteworthy call for service, on December 14th, a driver was arrested for an O W I third offence following a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T07:04:36.870Z",
+    "updateDate": "2026-12-24T08:05:58.605Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delicious Dark Chocolate Decadence. The store opens today at 10:00 AM and will be serving until 10:00 PM.",
+    "mainText": "If you are looking for a sweet treat, today's Flavor of the Day is Dark Chocolate Decadence. The store opens today at 10:00 AM and will be serving until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
