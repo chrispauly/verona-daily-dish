@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T17:03:15.472Z",
+    "updateDate": "2026-12-24T18:04:44.381Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish. It is 20 degrees with overcast skies at Badger Prairie County Park, and we are currently experiencing a full moon.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. We are looking at overcast skies at Reddan Soccer Park with temperatures at 21 degrees, feeling like 6 degrees under a Full Moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T17:03:15.472Z",
+    "updateDate": "2026-12-24T18:04:44.381Z",
     "titleText": "Verona City News",
-    "mainText": "In city updates, the Verona Recreation Department and Community Center will remain closed until Monday, January 4th, though you can still register for programs online. Additionally, the Century School Park Ice Rink is open for the season with various holiday hours, so check the city website for skating times.",
+    "mainText": "City updates include the Recreation Department and Community Center being closed until January 4th, while the Century School Park Ice Rink is open for the season with various activities and amenities available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T17:03:15.472Z",
+    "updateDate": "2026-12-24T18:04:44.381Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead. Today, check out Yoga at Insight Wellness or catch the fun at ART House 360 tonight. Tomorrow, enjoy live music at Bailey's Run Vineyard.",
+    "mainText": "We have a busy schedule ahead with Yoga at Insight Wellness happening today, along with ART House 360 events tonight and Hop Haus Trivia tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T17:03:15.472Z",
+    "updateDate": "2026-12-24T18:04:44.381Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report of noteworthy calls, on December 14th, a motor vehicle crash on CTH-PB at American Way led to an arrest for an O W I third offence.",
+    "mainText": "In a report regarding the week of December 13th through the 19th, on December 14th, a driver was arrested for their third O W I offence following a crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T17:03:15.472Z",
+    "updateDate": "2026-12-24T18:04:44.381Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Chocolate Covered Strawberry. The store is currently open until 11 PM tonight, so there is plenty of time to stop by for a treat.",
+    "mainText": "You can enjoy the Really Reese's flavor of the day today, and since the restaurant is open until 10:00 PM, you have plenty of time to head out and grab a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
