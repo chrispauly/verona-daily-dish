@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T14:03:30.826Z",
+    "updateDate": "2026-12-24T15:03:09.705Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, we are looking at 18 degrees with overcast conditions near the Military Ridge State Trail.",
+    "mainText": "Hello, Verona! At 9 AM, it is a chilly 19 degrees under overcast skies near Verona Area High School, and we are currently experiencing a full moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T14:03:30.826Z",
+    "updateDate": "2026-12-24T15:03:09.705Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department is reminding residents that their offices and the community center will remain closed for the holiday season until January 4th, though you can still register for upcoming programs online. Meanwhile, the Century School Park Ice Rink is open for the season, provided temperatures stay above 10 degrees.",
+    "mainText": "The City of Verona Recreation Department is closed through January 4th, but you can still register for activities online. Meanwhile, the Century School Park Ice Rink is open for the season with fun amenities like fire pits and concessions available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T14:03:30.826Z",
+    "updateDate": "2026-12-24T15:03:09.705Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, you can join Yoga at Insight Wellness or check out ART House 360 tonight. Tomorrow, come by Hop Haus for trivia, and keep an eye out for live music at Bailey's Run.",
+    "mainText": "There is plenty happening around town, starting with Yoga at Insight Wellness today and ART House 360 tonight. Looking ahead, you can catch Hop Haus Trivia tomorrow in Verona.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T14:03:30.826Z",
+    "updateDate": "2026-12-24T15:03:09.705Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident from Sunday December 13th, officers were dispatched to a residence on Industrial Drive, where they arrested a 24-year-old man on charges of disorderly conduct, bail jumping, and an outstanding warrant.",
+    "mainText": "In a noteworthy update from the week, on December 14th, a driver was arrested for an O W I third offence following a motor vehicle crash on CTH-PB at American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T14:03:30.826Z",
+    "updateDate": "2026-12-24T15:03:09.705Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the incredible Dark Chocolate Decadence. The restaurant opens today at 10:00 AM and will remain open until 10:00 PM.",
+    "mainText": "Today's delicious flavor of the day is Really Reese's, and the local Culver's opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
