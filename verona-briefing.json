@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-24",
-    "updateDate": "2026-12-24T23:03:48.492Z",
+    "uid": "verona-balanced-weather-2026-12-25",
+    "updateDate": "2026-12-25T00:08:52.708Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 17 degrees and overcast at Fireman's Park under a full moon, with an overnight low of 12 degrees and no rain in the forecast.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are holding at 17 degrees under overcast skies near the high school. It is a full moon tonight, and while the ISS passes overhead, you will not be able to see it due to the clouds. We are looking at an overnight low of 12 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-24",
-    "updateDate": "2026-12-24T23:03:48.492Z",
+    "uid": "verona-balanced-news-2026-12-25",
+    "updateDate": "2026-12-25T00:08:52.708Z",
     "titleText": "Verona City News",
-    "mainText": "City news today highlights that the Verona Recreation Department and Community Center are closed for the holiday until January 4th, and don't forget that the Century School Park Ice Rink is open for skating with specific holiday hours available online.",
+    "mainText": "The Verona Recreation Department has announced that their office and the Community Center will be closed until Monday, January 4th, so please plan your registration needs accordingly. Also, the Century School Park Ice Rink is open for the season, though it will close if temperatures drop below 10 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-24",
-    "updateDate": "2026-12-24T23:03:48.492Z",
+    "uid": "verona-balanced-events-2026-12-25",
+    "updateDate": "2026-12-25T00:08:52.708Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking for things to do? You can enjoy yoga at Insight Wellness today, and head over to the ART House for various arts and entertainment events tonight.",
+    "mainText": "We have plenty of local activities this week. Today features Yoga at Insight Wellness and the ART House 360 Thursday night events. Looking ahead, you can enjoy Trivia at Hop Haus Brewing Co. tomorrow, and live music continues at Bailey's Run Vineyard throughout tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-24",
-    "updateDate": "2026-12-24T23:03:48.492Z",
+    "uid": "verona-balanced-police-2026-12-25",
+    "updateDate": "2026-12-25T00:08:52.708Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy police report from December 15th, two juveniles were arrested for their involvement in a robbery at a local convenience store.",
+    "mainText": "In our weekly report, on December 19th, an officer stopped a vehicle for expired registration and subsequently arrested the driver for an O W I first offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-24",
-    "updateDate": "2026-12-24T23:03:48.492Z",
+    "uid": "verona-balanced-culvers-2026-12-25",
+    "updateDate": "2026-12-25T00:08:52.708Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by Culver's today to enjoy the Really Reese's flavor of the day before the doors close at 10:00 PM.",
+    "mainText": "The flavor of the day at Culver's is the crowd-favorite, Really Reese's. The store is currently open and will be serving up scoops until 10:00 PM tonight, so there is still plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
