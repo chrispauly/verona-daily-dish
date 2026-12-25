@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-25",
-    "updateDate": "2026-12-25T13:03:23.095Z",
+    "updateDate": "2026-12-25T14:03:22.563Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. We are seeing clear skies at the Verona Public Library with a temperature of 14 degrees and a wind chill making it feel like 3 degrees under the full moon.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish. We are seeing clear skies and a temperature of 14 degrees, which feels like 3 degrees near Firemans Park under a bright Full Moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-25",
-    "updateDate": "2026-12-25T13:03:23.095Z",
+    "updateDate": "2026-12-25T14:03:22.563Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. Additionally, the Century School Park Ice Rink is open for the season, weather permitting, with specific hours for skating and concessions.",
+    "mainText": "In city news, the Verona Recreation Department and Community Center are currently closed for the holiday season, with plans to reopen on Monday, January 4th. Also, remember that the Century School Park Ice Rink is open for skating, though it will close if temperatures drop below 10 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-25",
-    "updateDate": "2026-12-25T13:03:23.095Z",
+    "updateDate": "2026-12-25T14:03:22.563Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do with live music at Bailey's Run today and Wisconsin Brewing Company hosting live music tomorrow.",
+    "mainText": "We have a full slate of entertainment starting with live music at Bailey's Run today. Looking ahead, you can catch more live music at Lake Lou-ee tomorrow and at Paddy Mac's as well.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-25",
-    "updateDate": "2026-12-25T13:03:23.095Z",
+    "updateDate": "2026-12-25T14:03:22.563Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, we noted an incident from December 13th where a 24-year-old man was arrested following a domestic disturbance on Industrial Drive.",
+    "mainText": "In a noteworthy call from our police department, on December 13, officers conducted a stop on East Verona Avenue involving two juveniles on an eMoto who were cited for curfew and licensing violations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-25",
-    "updateDate": "2026-12-25T13:03:23.095Z",
+    "updateDate": "2026-12-25T14:03:22.563Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Enjoy today's flavor of the day, which is z. The restaurant is currently closed but will open today at 10:00 AM.",
+    "mainText": "If you are craving a sweet treat, today's flavor is z. The restaurant is currently closed but will open today at 10:00 AM, so plan your visit accordingly.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
