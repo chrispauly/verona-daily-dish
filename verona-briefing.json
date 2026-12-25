@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-25",
-    "updateDate": "2026-12-25T00:08:52.708Z",
+    "updateDate": "2026-12-25T01:03:42.453Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are holding at 17 degrees under overcast skies near the high school. It is a full moon tonight, and while the ISS passes overhead, you will not be able to see it due to the clouds. We are looking at an overnight low of 12 degrees with no rain expected.",
+    "mainText": "Hello, Verona! At 7 PM, here is today's balanced dish. It is 17 degrees and overcast near the Military Ridge State Trail with a Full Moon out. Expect an overnight low of 13 degrees with no rain in the forecast. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-25",
-    "updateDate": "2026-12-25T00:08:52.708Z",
+    "updateDate": "2026-12-25T01:03:42.453Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department has announced that their office and the Community Center will be closed until Monday, January 4th, so please plan your registration needs accordingly. Also, the Century School Park Ice Rink is open for the season, though it will close if temperatures drop below 10 degrees.",
+    "mainText": "The Verona Recreation Department and Community Center have announced they are closed until Monday, January 4th. Additionally, the Century School Park Ice Rink is open for the season, featuring fire pits and concessions, though note that the rink will not open if temperatures drop below 10 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-25",
-    "updateDate": "2026-12-25T00:08:52.708Z",
+    "updateDate": "2026-12-25T01:03:42.453Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of local activities this week. Today features Yoga at Insight Wellness and the ART House 360 Thursday night events. Looking ahead, you can enjoy Trivia at Hop Haus Brewing Co. tomorrow, and live music continues at Bailey's Run Vineyard throughout tomorrow.",
+    "mainText": "We have plenty going on in Verona! Today you can visit Yoga at Insight Wellness or join the ART House 360 Thursday night event. Looking ahead, tomorrow brings Hop Haus Trivia and live music at Bailey's Run.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-25",
-    "updateDate": "2026-12-25T00:08:52.708Z",
+    "updateDate": "2026-12-25T01:03:42.453Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, on December 19th, an officer stopped a vehicle for expired registration and subsequently arrested the driver for an O W I first offence.",
+    "mainText": "In a weekly update, on December 14th, a driver was arrested for an O W I third offence following a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-25",
-    "updateDate": "2026-12-25T00:08:52.708Z",
+    "updateDate": "2026-12-25T01:03:42.453Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The flavor of the day at Culver's is the crowd-favorite, Really Reese's. The store is currently open and will be serving up scoops until 10:00 PM tonight, so there is still plenty of time to stop by for a treat.",
+    "mainText": "Stop by for the Really Reese's flavor of the day. The restaurant is currently open and will remain open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
