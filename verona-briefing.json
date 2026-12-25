@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-25",
-    "updateDate": "2026-12-25T16:04:01.710Z",
+    "updateDate": "2026-12-25T17:03:14.002Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: expect 21 degrees with clear skies at Badger Prairie County Park and a beautiful full moon.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: expect a crisp 24 degrees under clear skies at Reddan Soccer Park, accompanied by a beautiful Full Moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-25",
-    "updateDate": "2026-12-25T16:04:01.710Z",
+    "updateDate": "2026-12-25T17:03:14.002Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department is closed through January 4th, while the Century School Park Ice Rink is open for skating with new seasonal hours.",
+    "mainText": "The City of Verona reminds residents that the Recreation Department and Community Center are closed until Monday, January 4th. Also, remember that the Century School Park Ice Rink is open for skating, though holiday hours apply.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-25",
-    "updateDate": "2026-12-25T16:04:01.710Z",
+    "updateDate": "2026-12-25T17:03:14.002Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Enjoy live music at Bailey's Run today, followed by performances at Lake Lou-ee tomorrow and at Paddy Mac's the following day.",
+    "mainText": "There is plenty to do in town, starting with live music at Bailey's Run Vineyard today and more performances at Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-25",
-    "updateDate": "2026-12-25T16:04:01.710Z",
+    "updateDate": "2026-12-25T17:03:14.002Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, on December 13th, a 20-year-old man was cited for an improper left turn after his vehicle collided with a light pole.",
+    "mainText": "Looking at recent reports, on December 13th, officers performed a traffic stop on an eMoto near East Verona Avenue, resulting in curfew warnings for two juveniles.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-25",
-    "updateDate": "2026-12-25T16:04:01.710Z",
+    "updateDate": "2026-12-25T17:03:14.002Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's is open today until 10:30 PM, although there is no flavor of the day available, so be sure to stop in for your other favorites.",
+    "mainText": "Today, the Culver's of Verona location is closed, but you can look forward to the Andes Mint Avalanche as the flavor of the day tomorrow, when the store reopens at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
