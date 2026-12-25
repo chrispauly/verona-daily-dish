@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-25",
-    "updateDate": "2026-12-25T05:04:16.794Z",
+    "updateDate": "2026-12-25T06:06:19.485Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: current temperatures are 17 degrees at Verona Community Park with overcast skies. We are currently under a full moon, and although the ISS will pass overhead, it will be obscured by clouds. Tonight, our low will drop to 12 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 17 degrees with clear skies at Verona City Hall and a full moon overhead. If you are an early bird, the International Space Station will be visible at 5:06 AM, rising in the northwest near Verona High School before heading toward Madison.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-25",
-    "updateDate": "2026-12-25T05:04:16.794Z",
+    "updateDate": "2026-12-25T06:06:19.485Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department is closed until January 4th, though you can still register for programs online. Additionally, the Century School Park Ice Rink is open for skating, with specific holiday hours available on the city website.",
+    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. You can still access their online portal for registration as they frequently update their program list.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-25",
-    "updateDate": "2026-12-25T05:04:16.794Z",
+    "updateDate": "2026-12-25T06:06:19.485Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of music in store for the community, starting with live music at Bailey's Run tomorrow and additional performances at Lake Lou-ee and Paddy Mac's on December 26th.",
+    "mainText": "There is plenty to enjoy this week with live music at Bailey's Run today and at Paddy Mac's tomorrow. Additionally, look forward to yoga on December 28 and trivia nights at local spots like Hop Haus and Wisconsin Brewing Company on December 30.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-25",
-    "updateDate": "2026-12-25T05:04:16.794Z",
+    "updateDate": "2026-12-25T06:06:19.485Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering December 13th through the 19th, on December 14th, a driver was arrested for their third O W I offence following a crash at C T H P B and American Way.",
+    "mainText": "In our weekly report, on December 14, a 60-year-old man was arrested for his third O W I after a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-25",
-    "updateDate": "2026-12-25T05:04:16.794Z",
+    "updateDate": "2026-12-25T06:06:19.485Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Culver's of Verona has wrapped up for the night after serving Really Reese's. We look forward to seeing you when they open again tomorrow at 10:00 AM.",
+    "mainText": "Today's flavor of the day is z. The restaurant is currently closed but will be ready to serve you when they open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
