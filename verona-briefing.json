@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-26",
-    "updateDate": "2026-12-26T14:03:06.723Z",
+    "updateDate": "2026-12-26T15:03:22.844Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, we are seeing 31 degrees at Badger Prairie County Park under mainly clear skies, though please note our air quality index is currently at a moderate 55.",
+    "mainText": "Hello, Verona! At 9 AM, we have clear skies over the Military Ridge State Trail and a temperature of 34 degrees, though the air quality index is at 56, which is in the moderate range.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-26",
-    "updateDate": "2026-12-26T14:03:06.723Z",
+    "updateDate": "2026-12-26T15:03:22.844Z",
     "titleText": "Verona City News",
-    "mainText": "The city wants to remind everyone that the Recreation Department and Community Center are closed until January 4th, and you can still register for programs online via the city website.",
+    "mainText": "The Verona Recreation Department is currently closed until January 4th, but you can still register for upcoming programs online. Additionally, if you are looking to skate, the Century School Park Ice Rink is open with specific holiday hours available on the city website.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-26",
-    "updateDate": "2026-12-26T14:03:06.723Z",
+    "updateDate": "2026-12-26T15:03:22.844Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a great lineup for the next few days including live music at Bailey's Run Vineyard today and Paddy Mac's today, plus trivia events starting at various venues like Hop Haus on December 30th.",
+    "mainText": "We have a busy couple of days ahead with live music at Bailey's Run and Paddy Mac's happening today, followed by more tunes at the Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-26",
-    "updateDate": "2026-12-26T14:03:06.723Z",
+    "updateDate": "2026-12-26T15:03:22.844Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 14th, a driver was arrested for an O W I third offence following a motor vehicle crash on CTH-PB at American Way.",
+    "mainText": "In a noteworthy call from December 14th, a driver was arrested for O W I third offence following a crash on CTH-PB at American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-26",
-    "updateDate": "2026-12-26T14:03:06.723Z",
+    "updateDate": "2026-12-26T15:03:22.844Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for the Andes Mint Avalanche, our flavor of the day, as our store opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day is the Andes Mint Avalanche, and you can head over to Culver's when they open their doors today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
