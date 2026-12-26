@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-26",
-    "updateDate": "2026-12-26T00:08:42.921Z",
+    "updateDate": "2026-12-26T01:04:15.980Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 PM, it is 30 degrees with clear skies at Badger Ridge Middle School under a Full Moon. The temperature will dip to an overnight low of 28 degrees, and there is no rain in the forecast.",
+    "mainText": "Hello, Verona! At 7 PM, here is today's balanced dish: it is 30 degrees and clear at Verona City Hall under a full moon, though please note the moderate air quality alert. The ISS will pass overhead tonight, but you won't be able to see it due to the clouds. The overnight low will be 30 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-26",
-    "updateDate": "2026-12-26T00:08:42.921Z",
+    "updateDate": "2026-12-26T01:04:15.980Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona is highlighting its commitment to recreation and sustainability, including new anti-idling technology for ambulances and various park facilities like the Century School Park Ice Rink which is now open for the season.",
+    "mainText": "There are no new city news articles or important emails to update you on at this time.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-26",
-    "updateDate": "2026-12-26T00:08:42.921Z",
+    "updateDate": "2026-12-26T01:04:15.980Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Enjoy live music today at Bailey's Run Vineyard, followed by more performances tomorrow at both Wisconsin Brewing Company and Paddy Mac's.",
+    "mainText": "There is plenty to do, starting with live music today at Bailey's Run Vineyard. Tomorrow, keep the music going at Paddy Mac's, and mark your calendars for yoga on December 28th and various trivia nights starting December 30th.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-26",
-    "updateDate": "2026-12-26T00:08:42.921Z",
+    "updateDate": "2026-12-26T01:04:15.980Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 14, a motor vehicle crash occurred on CTH-PB, resulting in the arrest of a 60-year-old man for O W I third offence.",
+    "mainText": "The Verona Police Department has not released any incident reports for this week.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-26",
-    "updateDate": "2026-12-26T00:08:42.921Z",
+    "updateDate": "2026-12-26T01:04:15.980Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's of Verona is closed for the evening, but you can look forward to the Andes Mint Avalanche when the store reopens tomorrow at 10:00 AM.",
+    "mainText": "The restaurant is closed for the day. Be sure to check back tomorrow at 10 AM, when they will be serving up the Andes Mint Avalanche flavor of the day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
