@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-26",
-    "updateDate": "2026-12-26T19:02:47.150Z",
+    "updateDate": "2026-12-26T20:03:07.991Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have clear skies near Verona Area High School with a temperature of 44 degrees and a moderate air quality index of 58.",
+    "mainText": "Hello, Verona! At 2 PM, we have overcast skies near Badger Prairie County Park and an air quality index of 59, which is in the moderate range.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-26",
-    "updateDate": "2026-12-26T19:02:47.150Z",
+    "updateDate": "2026-12-26T20:03:07.991Z",
     "titleText": "Verona City News",
-    "mainText": "The Recreation Department is closed until January 4th, but you can still register for upcoming programs online. Also, don't forget the Century School Park ice rink is open for the season with various holiday hours.",
+    "mainText": "The Verona Recreation Department is currently closed for the holiday season until January 4th, though you can still use their online portal for future registration. Meanwhile, the Century School Park Ice Rink is open for the winter season with varying hours through the holidays and skate rentals available for residents and non-residents.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-26",
-    "updateDate": "2026-12-26T19:02:47.150Z",
+    "updateDate": "2026-12-26T20:03:07.991Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is live music today at Bailey's Run Vineyard and Paddy Mac's, with more music tomorrow at Wisconsin Brewing Company.",
+    "mainText": "There is a busy schedule of local entertainment including live music at Bailey's Run Vineyard today, live music at Paddy Mac's today, and music at Wisconsin Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-26",
-    "updateDate": "2026-12-26T19:02:47.150Z",
+    "updateDate": "2026-12-26T20:03:07.991Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 15, Verona police arrested three individuals in connection with a strong armed robbery that occurred at a local convenience store.",
+    "mainText": "Looking at the weekly police report, on December 14th, a driver was arrested for their third O W I offence following a motor vehicle crash on CTH-PB at American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-26",
-    "updateDate": "2026-12-26T19:02:47.150Z",
+    "updateDate": "2026-12-26T20:03:07.991Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the Andes Mint Avalanche. The store is currently open until 10:30 PM, so stop by and enjoy a treat.",
+    "mainText": "Today's flavor at Culver's is the Andes Mint Avalanche, and since the restaurant is open until 10:30 PM, you have plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
