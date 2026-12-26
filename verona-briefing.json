@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-26",
-    "updateDate": "2026-12-26T11:03:01.752Z",
+    "updateDate": "2026-12-26T12:05:25.423Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: we are seeing 32 degrees with overcast skies at Verona Community Park and an elevated air quality index of 54. The moon is in a Waning Gibbous phase, and although the ISS will pass overhead later, please note that you will not be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: we are looking at 32 degrees under overcast skies at Harriet Park with an air quality index of 54. The moon is in a waning gibbous phase to start your day.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-26",
-    "updateDate": "2026-12-26T11:03:01.752Z",
+    "updateDate": "2026-12-26T12:05:25.423Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Recreation Department and Community Center are closed until January 4th, but you can still register for upcoming activities through their website. Also, the Century School Park Ice Rink is open for the season, offering a great winter destination for skating, though please remember that the rink closes if temperatures drop below 10 degrees.",
+    "mainText": "The Recreation Department at 130 North Franklin Street is closed until January 4th, though you can still visit their website to register for future programs. Additionally, the Century School Park Ice Rink is open for the season, offering skating sessions under the stars and fire pits for warming up.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-26",
-    "updateDate": "2026-12-26T11:03:01.752Z",
+    "updateDate": "2026-12-26T12:05:25.423Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this weekend, starting with live music today at Bailey's Run Vineyard and Paddy Mac's. Looking ahead, you can catch more music tomorrow at Wisconsin Brewing Company or check out a yoga session on December 28.",
+    "mainText": "There is a busy schedule ahead for our community, starting with live music happening today at Bailey's Run Vineyard and Paddy Mac's. Looking further out, you can join Yoga at Insight Wellness on December 28th or check out trivia nights around town starting December 30th.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-26",
-    "updateDate": "2026-12-26T11:03:01.752Z",
+    "updateDate": "2026-12-26T12:05:25.423Z",
     "titleText": "Verona Police Report",
-    "mainText": "Turning to local safety, on December 14, a 60-year-old man was arrested for an O W I third offence following a motor vehicle crash at CTH-PB and American Way.",
+    "mainText": "In a report covering December 13th through the 19th, on December 13th, a 24-year-old Madison man was arrested and jailed on charges of disorderly conduct and bail jumping following a domestic disturbance on Industrial Drive.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-26",
-    "updateDate": "2026-12-26T11:03:01.752Z",
+    "updateDate": "2026-12-26T12:05:25.423Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "For your dessert fix, today's flavor of the day is Andes Mint Avalanche. The shop opens today at 10:00 AM, so stop by and grab a scoop once they are open for business.",
+    "mainText": "Today's flavor at the Verona Culver's is OREO Cookie Overload. The restaurant is currently closed but will open today at 10:30 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
