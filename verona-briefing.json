@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-27",
-    "updateDate": "2026-12-27T20:03:43.028Z",
+    "updateDate": "2026-12-27T21:02:58.268Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish. We are seeing clear skies and a temperature of 43 degrees at Verona Area High School, though the air quality index is at a moderate 70, so keep that in mind if you are heading outdoors.",
+    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: it is 44 degrees with clear skies near Badger Prairie County Park, and please note the elevated air quality alert with an index of 70.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-27",
-    "updateDate": "2026-12-27T20:03:43.028Z",
+    "updateDate": "2026-12-27T21:02:58.268Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department is reminding residents that the community center will be closed until January 4th. Additionally, the city is continuing its commitment to sustainability by investing in hybrid police vehicles and anti-idling technology for new ambulances.",
+    "mainText": "The Verona Recreation Department is reminding residents that their offices are closed until January 4th. Also, the city is continuing its commitment to sustainability with fleet upgrades and recognition as a bronze level bicycle friendly community.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-27",
-    "updateDate": "2026-12-27T20:03:43.028Z",
+    "updateDate": "2026-12-27T21:02:58.268Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a great lineup coming your way. You can catch live music at Bailey's Run Vineyard today, and then tomorrow you can stretch it out with yoga at Insight Wellness.",
+    "mainText": "There is plenty to do with live music today at Bailey's Run Vineyard, followed by yoga at Insight Wellness tomorrow and a variety of trivia nights and music performances scheduled throughout the end of December.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-27",
-    "updateDate": "2026-12-27T20:03:43.028Z",
+    "updateDate": "2026-12-27T21:02:58.268Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly report, on December 14th, a motor vehicle crash occurred on CTH-PB at American Way, resulting in one driver being arrested for O W I.",
+    "mainText": "In a report regarding activity from December 13th through December 19th, on December 14th, a 60-year-old man was arrested for an O W I crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-27",
-    "updateDate": "2026-12-27T20:03:43.028Z",
+    "updateDate": "2026-12-27T21:02:58.268Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a perfect day for a scoop of the Really Reese's flavor of the day. The store is currently open and serving until 10 PM tonight, so there is plenty of time to stop by for a treat.",
+    "mainText": "The flavor of the day is the delicious Really Reese's. The store is currently open and will remain open until 10:00 PM tonight, so there is plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
