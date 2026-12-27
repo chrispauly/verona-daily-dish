@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-27",
-    "updateDate": "2026-12-27T12:05:29.355Z",
+    "updateDate": "2026-12-27T13:03:51.554Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish: it is 24 degrees under overcast skies at Fireman's Park with a moderate air quality index of 72, and the moon is in a waning gibbous phase.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: expect 25 degrees under clear skies by the Military Ridge State Trail with a waning gibbous moon, while our local air quality is currently moderate at 72.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-27",
-    "updateDate": "2026-12-27T12:05:29.355Z",
+    "updateDate": "2026-12-27T13:03:51.554Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has announced that the Recreation Department and Community Center will remain closed until January 4th. In other news, the Century School Park Ice Rink is open for the season with various hours and daily skating opportunities, though closures may occur if temperatures drop below 10 degrees.",
+    "mainText": "City Hall reminds residents that the Recreation Department is closed until January 4th, though you can still visit the Century School Park Ice Rink, which is open daily with skating available for two dollars for residents.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-27",
-    "updateDate": "2026-12-27T12:05:29.355Z",
+    "updateDate": "2026-12-27T13:03:51.554Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do around town, starting with live music at Bailey's Run Vineyard today, live music at Wisconsin Brewing Company tomorrow, and yoga classes also available tomorrow at Insight Wellness.",
+    "mainText": "We have a full slate of local fun, starting with live music at Bailey's Run today, followed by yoga tomorrow and several trivia nights and live performances happening throughout next week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-27",
-    "updateDate": "2026-12-27T12:05:29.355Z",
+    "updateDate": "2026-12-27T13:03:51.554Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on December 13th, police officers performed a traffic stop on an eMoto near East Verona Avenue, resulting in curfew warnings for two juveniles.",
+    "mainText": "In our police report for the week, on December 14th, a 60-year-old man was arrested for O W I third offence following a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-27",
-    "updateDate": "2026-12-27T12:05:29.355Z",
+    "updateDate": "2026-12-27T13:03:51.554Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver's flavor of the day is the delicious Really Reese's. The restaurant opens today at 10:00 AM, so be sure to stop by and grab a scoop.",
+    "mainText": "Today's delicious flavor of the day is Really Reese's, and the Verona location opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
