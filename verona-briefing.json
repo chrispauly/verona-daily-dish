@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-26",
-    "updateDate": "2026-12-26T23:03:26.335Z",
+    "uid": "verona-balanced-weather-2026-12-27",
+    "updateDate": "2026-12-27T00:09:41.704Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 37 degrees with overcast skies at Verona Community Park. We are under an air quality alert with an index of 60, and the moon is in a Waning Gibbous phase. Tonight, the temperature will dip to a low of 30 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: it is 34 degrees at Harriet Park with overcast skies and an air quality index of 61. We have a Waning Gibbous moon tonight, and while the ISS passes overhead, you won't be able to see it due to the clouds. The overnight low will reach 30 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-26",
-    "updateDate": "2026-12-26T23:03:26.335Z",
+    "uid": "verona-balanced-news-2026-12-27",
+    "updateDate": "2026-12-27T00:09:41.704Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the holiday season until January 4th. In other news, the Century School Park Ice Rink is open for the season, offering residents a great spot for skating under the stars with fire pits available to keep you warm.",
+    "mainText": "The City of Verona Recreation Department is reminding residents that their offices and the community center are closed until January 4th. Additionally, the Century School Park Ice Rink is now open for the winter season with varying hours through March 1st.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-26",
-    "updateDate": "2026-12-26T23:03:26.335Z",
+    "uid": "verona-balanced-events-2026-12-27",
+    "updateDate": "2026-12-27T00:09:41.704Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this weekend, starting with live music today at Bailey's Run Vineyard and Paddy Mac's. Tomorrow, you can catch live music at the Wisconsin Brewing Company, and look forward to yoga at Insight Wellness on December 28th.",
+    "mainText": "We have a packed schedule starting today with live music at Bailey's Run and Paddy Mac's. Tomorrow, you can catch more live music at the Wisconsin Brewing Company, and on December 28th, enjoy yoga at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-26",
-    "updateDate": "2026-12-26T23:03:26.335Z",
+    "uid": "verona-balanced-police-2026-12-27",
+    "updateDate": "2026-12-27T00:09:41.704Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable service call, officers arrested a 24-year-old Madison man for disorderly conduct and bail jumping following a domestic disturbance reported on December 13th.",
+    "mainText": "In a noteworthy call from December 14th, a man was arrested for his third O W I offence following a motor vehicle crash at C T H P B and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-26",
-    "updateDate": "2026-12-26T23:03:26.335Z",
+    "uid": "verona-balanced-culvers-2026-12-27",
+    "updateDate": "2026-12-27T00:09:41.704Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the delicious Andes Mint Avalanche. The store is currently open and will remain so until 10:30 PM, so there is still time to stop by for a treat.",
+    "mainText": "Treat yourself to today's flavor, Andes Mint Avalanche. The Culver's of Verona is currently open and serving until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
