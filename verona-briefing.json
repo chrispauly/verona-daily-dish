@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-27",
-    "updateDate": "2026-12-27T16:03:58.241Z",
+    "updateDate": "2026-12-27T17:03:17.225Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: it is 31 degrees with clear skies at Verona Community Park, though the air quality index is currently at a moderate 71.",
+    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: it is 35 degrees with clear skies at Verona Community Park and a moderate air quality index of 71.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-27",
-    "updateDate": "2026-12-27T16:03:58.241Z",
+    "updateDate": "2026-12-27T17:03:17.225Z",
     "titleText": "Verona City News",
-    "mainText": "We have no new important emails or city news articles to share with you at this time.",
+    "mainText": "The Recreation Department reminds everyone the community center is closed until January 4th, and don't forget the Century School Park Ice Rink is now open for public skating with fees for residents and non-residents.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-27",
-    "updateDate": "2026-12-27T16:03:58.241Z",
+    "updateDate": "2026-12-27T17:03:17.225Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Enjoy your weekend in Verona with live music at Bailey's Run happening today, followed by yoga at Insight Wellness tomorrow. Looking ahead, you can also join trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's on December 30th.",
+    "mainText": "We have plenty to look forward to including live music today at Bailey's Run Vineyard, yoga sessions at Insight Wellness tomorrow, and trivia nights starting on December 30th.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-27",
-    "updateDate": "2026-12-27T16:03:58.241Z",
+    "updateDate": "2026-12-27T17:03:17.225Z",
     "titleText": "Verona Police Report",
-    "mainText": "There were no noteworthy incidents reported in this week's police summary.",
+    "mainText": "On December 14th, a driver was arrested for an O W I third offence following a motor vehicle crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-27",
-    "updateDate": "2026-12-27T16:03:58.241Z",
+    "updateDate": "2026-12-27T17:03:17.225Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Treat yourself to today's flavor of the day, which is Really Reese's. The store is currently open for your enjoyment until 10:00 PM tonight.",
+    "mainText": "Today's flavor of the day is the delightful Really Reese's. The restaurant is open and serving guests until 10 PM tonight, so stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
