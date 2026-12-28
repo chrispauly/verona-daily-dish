@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T01:04:39.983Z",
+    "updateDate": "2026-12-28T02:05:13.114Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 PM, here is today's balanced dish. It is 34 degrees and clear at Verona Community Park with a Waning Gibbous moon phase. The air quality index is at a moderate 69. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Tonight will cool down to an overnight low of 28 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish: current temperatures are 32 degrees under clear skies at the Verona Public Library. Please note the air quality is currently moderate at 68, and while the ISS is passing over, you won't be able to see it due to the clouds. The overnight low will reach 27 degrees with no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T01:04:39.983Z",
+    "updateDate": "2026-12-28T02:05:13.114Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department and Community Center will remain closed until January 4th, but you can still register for upcoming programs online. Also, don't forget that the Century School Park Ice Rink is open for skating, though it may close if temperatures drop below 10 degrees or get too warm.",
+    "mainText": "In city news, the Verona Recreation Department is reminding residents that online registration for programs is available, and the Century School Park Ice Rink is officially open for the season with fun activities like skating and fire pits.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T01:04:39.983Z",
+    "updateDate": "2026-12-28T02:05:13.114Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full slate of activities including live music at Bailey's Run today, live music at Wisconsin Brewing Company tomorrow, and various trivia nights and music events happening throughout the city on December 30th and 31st.",
+    "mainText": "We have a full slate of activities this week, starting with live music at Bailey's Run today and at Wisconsin Brewing Company tomorrow, followed by trivia nights at multiple local venues throughout the coming week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T01:04:39.983Z",
+    "updateDate": "2026-12-28T02:05:13.114Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 14th, a motor vehicle crash occurred on CTH-PB at American Way where a 60-year-old man was arrested for O W I third offence.",
+    "mainText": "In our weekly police report, on December 14, a 60-year-old man was arrested for his third offence of O W I following a crash on CTH-PB at American Way.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T01:04:39.983Z",
+    "updateDate": "2026-12-28T02:05:13.114Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Really Reese's. The store is currently open and will remain open until 10:00 PM tonight.",
+    "mainText": "Today's flavor of the day is the decadent Really Reese's. The store is currently open and will remain so until 10:00 PM tonight, so there is still plenty of time to stop by for a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
