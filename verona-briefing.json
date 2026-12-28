@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T12:05:13.794Z",
+    "updateDate": "2026-12-28T13:06:38.202Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, we are looking at 22 degrees with overcast skies at Badger Prairie County Park and a waning gibbous moon, plus an air quality index of 68.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. We are seeing overcast skies at Fireman's Park with a temperature of 22 degrees and a moderate air quality index of 68. The moon is currently in a waning gibbous phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T12:05:13.794Z",
+    "updateDate": "2026-12-28T13:06:38.202Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and the Community Center are closed until January 4th, but you can still register for upcoming programs online through the city website.",
+    "mainText": "In city news, the Verona Recreation Department and the Community Center are currently closed for the holiday season until January 4th. Additionally, residents are reminded that the Century School Park Ice Rink is open for the season, with admission for residents at 2 dollars and non-residents at 5 dollars.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T12:05:13.794Z",
+    "updateDate": "2026-12-28T13:06:38.202Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can join a yoga session at Insight Wellness, and tomorrow is packed with options including trivia nights at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus pizza specials at Lake Lou-ee.",
+    "mainText": "For your calendar, Yoga at Insight Wellness is happening today. Looking ahead to tomorrow, there are plenty of options including Hop Haus Trivia, Quizmasters Trivia at Wisconsin Brewing Company, and trivia at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T12:05:13.794Z",
+    "updateDate": "2026-12-28T13:06:38.202Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 13, officers stopped two teenagers on an eMoto for curfew violations and operating without a license on East Verona Avenue.",
+    "mainText": "In a weekly recap of notable police activity, on December 13th, officers responded to a domestic disturbance on Industrial Drive, which resulted in the arrest of a 24-year-old man on charges of disorderly conduct and bail jumping.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T12:05:13.794Z",
+    "updateDate": "2026-12-28T13:06:38.202Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Chocolate Caramel Twist, and the restaurant will be ready to serve you when it opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day is Chocolate Caramel Twist. Please note that the store is currently closed but will open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
