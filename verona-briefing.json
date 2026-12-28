@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T07:05:36.284Z",
+    "updateDate": "2026-12-28T08:05:18.240Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. It is 25 degrees with overcast skies by the Verona Public Library. The air quality is currently at a moderate level of 67. We are currently under a Waning Gibbous moon phase, and although the ISS passes overhead tonight, you will not be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is a chilly 23 degrees out at Badger Prairie County Park under clear skies with a Waning Gibbous moon. We are seeing an air quality index of 67, which is considered moderate. The ISS will be passing overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T07:05:36.284Z",
+    "updateDate": "2026-12-28T08:05:18.240Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Recreation Department and Community Center are currently closed for the holiday season and will reopen on Monday, January 4th. Also, remember that the Century School Park Ice Rink is open for the season, though please check the city website for temperature-dependent closures before you head out to skate.",
+    "mainText": "The City of Verona Recreation Department and Community Center are currently closed, with a planned reopening on Monday, January 4th. Residents can still visit the website to register for programs or find details on the Century School Park Ice Rink, which is open for the season with rentals and fire pits available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T07:05:36.284Z",
+    "updateDate": "2026-12-28T08:05:18.240Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today, you can participate in Yoga at Insight Wellness. Tomorrow, the city is buzzing with trivia options at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus Wednesday Pizza and a Pitcher at Lake Lou-ee.",
+    "mainText": "Today, you can head over to Insight Wellness for yoga. Tomorrow, the local entertainment scene picks up with trivia at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus pizza and a pitcher specials at Lake Lou-ee.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T07:05:36.284Z",
+    "updateDate": "2026-12-28T08:05:18.240Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from December 14, a 60-year-old man was arrested for his third offence of O W I following a motor vehicle crash at CTH-PB and American Way.",
+    "mainText": "In our weekly police report, we look back to December 14th, when a vehicle crash on CTH-PB resulted in an arrest for an O W I, third offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T07:05:36.284Z",
+    "updateDate": "2026-12-28T08:05:18.240Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Chocolate Caramel Twist. The store opens today at 10:00 AM, so be sure to stop by and enjoy a treat.",
+    "mainText": "The flavor of the day is the Chocolate Caramel Twist. Culver's opens today at 10:00 AM, so be sure to stop by and satisfy your sweet tooth.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
