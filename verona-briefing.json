@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-27",
-    "updateDate": "2026-12-27T23:02:59.118Z",
+    "uid": "verona-balanced-weather-2026-12-28",
+    "updateDate": "2026-12-28T00:10:07.300Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 37 degrees with clear skies by Badger Ridge Middle School and a moderate air quality index of 70, plus a beautiful waning gibbous moon, and we expect an overnight low of 26 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: current temperatures are 36 degrees at Verona Community Park under clear skies with a waning gibbous moon overhead. The air quality is moderate with an index of 70, and we are looking at an overnight low of 27 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-27",
-    "updateDate": "2026-12-27T23:02:59.118Z",
+    "uid": "verona-balanced-news-2026-12-28",
+    "updateDate": "2026-12-28T00:10:07.300Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are closed until January 4th, though you can still register for upcoming programs online. Additionally, the Century School Park Ice Rink is now open for the season, offering public skating under the stars and warming fire pits.",
+    "mainText": "The City of Verona Recreation Department is reminding residents that their office is currently closed until January 4th. Additionally, the Century School Park Ice Rink is open for the winter season, though you should check the city website for specific holiday hours and skating rules.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-27",
-    "updateDate": "2026-12-27T23:02:59.118Z",
+    "uid": "verona-balanced-events-2026-12-28",
+    "updateDate": "2026-12-28T00:10:07.300Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full lineup starting with live music today at Bailey's Run Vineyard and tomorrow at Wisconsin Brewing Company, followed by a variety of trivia nights and art events happening throughout the final days of the week.",
+    "mainText": "We have a busy couple of days ahead with Live Music at Bailey's Run happening today, followed by Yoga at Insight Wellness happening tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-27",
-    "updateDate": "2026-12-27T23:02:59.118Z",
+    "uid": "verona-balanced-police-2026-12-28",
+    "updateDate": "2026-12-28T00:10:07.300Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 13th, officers addressed a domestic disturbance in the 200 block of Industrial Drive where a 24-year-old male was arrested and jailed on charges of disorderly conduct and bail jumping.",
+    "mainText": "In a noteworthy call from December 13, an officer stopped an eMoto on East Verona Avenue and provided verbal warnings to the juveniles involved regarding curfew and licensing.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-27",
-    "updateDate": "2026-12-27T23:02:59.118Z",
+    "uid": "verona-balanced-culvers-2026-12-28",
+    "updateDate": "2026-12-28T00:10:07.300Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is Really Reese's, and since the store is open until 10:00 PM, there is still time to stop by for a scoop.",
+    "mainText": "You can enjoy the Really Reese's flavor of the day at Culver's, which is currently open and will remain open until 10:00 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
