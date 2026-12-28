@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T05:04:30.231Z",
+    "updateDate": "2026-12-28T06:08:16.432Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: current temperatures are at 24 degrees with foggy conditions near Harriet Park and an air quality index of 67. The moon is a Waning Gibbous, and the ISS passes overhead tonight, though you will not be able to see it due to the clouds. Tonight will see an overnight low of 22 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: we are looking at 24 degrees at Reddan Soccer Park with overcast skies and an elevated air quality index of 67. The moon is in a Waning Gibbous phase, and although the ISS will pass overhead tonight, we will not be able to see it due to the cloud cover.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T05:04:30.231Z",
+    "updateDate": "2026-12-28T06:08:16.432Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Recreation Department is currently closed until Monday, January 4th. You can still register for upcoming programs online by clicking the blue icon on their city website page.",
+    "mainText": "In city news, the Verona Recreation Department and Community Center are closed until January 4th, though you can still register for future programs online. Additionally, the City of Verona continues its commitment to sustainability and active living through various transportation and bike-friendly initiatives.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T05:04:30.231Z",
+    "updateDate": "2026-12-28T06:08:16.432Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in the coming days, starting with Yoga at Insight Wellness tomorrow. Later this week, on December 30th and 31st, you can join trivia nights at Hop Haus, Paddy Mac's, and The Bogey Factory, or catch live music at various local venues.",
+    "mainText": "There is plenty to do in town, starting with Yoga at Insight Wellness today. Tomorrow, you can test your knowledge at trivia nights at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, or enjoy live music at Paddy Mac's and pizza and a pitcher at Wisconsin Brewing Company.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T05:04:30.231Z",
+    "updateDate": "2026-12-28T06:08:16.432Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 15th, two juvenile individuals were arrested for a strong armed robbery that occurred at a convenience store on East Verona Avenue back in November.",
+    "mainText": "Regarding local safety, on December 13th, officers were dispatched to a domestic disturbance on Industrial Drive, which resulted in the arrest of a 24-year-old man on charges of disorderly conduct and bail jumping.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T05:04:30.231Z",
+    "updateDate": "2026-12-28T06:08:16.432Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day was Really Reese's. The store is now closed for the night, but they will be back open tomorrow at 10:00 AM, featuring the Chocolate Caramel Twist.",
+    "mainText": "If you are craving something sweet, Culver's is serving up Caramel Turtle today, and the restaurant opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
