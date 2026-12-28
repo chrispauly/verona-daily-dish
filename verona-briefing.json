@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T03:04:58.918Z",
+    "updateDate": "2026-12-28T04:05:23.833Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish. It is 28 degrees and clear at Reddan Soccer Park with an air quality index of 68. The moon is in a waning gibbous phase, and while the ISS passes overhead tonight, you won't be able to see it due to the clouds. Tonight will be cold with a low of 25 degrees and no rain in the forecast.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: it is 27 degrees under overcast skies near Badger Ridge Middle School. We have a waning gibbous moon, a moderate air quality index of 67, and although the ISS passes overhead tonight, you will not be able to see it due to the clouds. The overnight low will drop to 24 degrees with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T03:04:58.918Z",
+    "updateDate": "2026-12-28T04:05:23.833Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Recreation Department and Community Center are currently closed for the season, with operations resuming on January 4th. Meanwhile, the Century School Park Ice Rink is open for the winter season with rentals available for residents and non-residents, provided temperatures stay above 10 degrees.",
+    "mainText": "The City of Verona Recreation Department and Community Center are closed through the holiday until January 4th, though online registration for future programs remains available. Additionally, the Century School Park Ice Rink is open for the winter season with various holiday hours, but please note that the rink will not open if temperatures drop below 10 degrees.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T03:04:58.918Z",
+    "updateDate": "2026-12-28T04:05:23.833Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do this week in Verona. Catch live music at Bailey's Run today and at the Wisconsin Brewing Company tomorrow. Tomorrow also features yoga at Insight Wellness, followed by a full slate of trivia nights and live music throughout the middle of next week.",
+    "mainText": "We have a full calendar starting with live music today at Bailey's Run Vineyard, followed by more live music at Wisconsin Brewing Company tomorrow, and plenty of trivia nights kicking off at various venues on December 30 and December 31.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T03:04:58.918Z",
+    "updateDate": "2026-12-28T04:05:23.833Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from the past week, on December 14th, a 60-year-old man was arrested for his third offence of O W I following a motor vehicle crash at CTH-PB and American Way.",
+    "mainText": "In a noteworthy call from December 15, Verona Police located and arrested three juveniles in connection with a strong armed robbery that occurred at a local convenience store in November.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T03:04:58.918Z",
+    "updateDate": "2026-12-28T04:05:23.833Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Really Reese's. The store is currently open but will be closing soon in 55 minutes, so please plan your visit accordingly before they shut their doors for the night.",
+    "mainText": "Today's flavor was the popular Really Reese's, but as the store is now closed for the night, please keep in mind that tomorrow's flavor will be Chocolate Caramel Twist. The store will open again at 10 AM tomorrow.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
