@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T19:03:31.884Z",
+    "updateDate": "2026-12-28T20:08:37.789Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: it is 38 degrees with overcast skies at Reddan Soccer Park. The air quality index is at 73, which is considered moderate, and we are currently seeing a waning gibbous moon.",
+    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish. We currently have overcast skies near Reddan Soccer Park with a temperature of 40 degrees that feels like 34. Take note that air quality is elevated today with a moderate index of 73.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T19:03:31.884Z",
+    "updateDate": "2026-12-28T20:08:37.789Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, please be advised that all City of Verona facilities will be closed on January 1 in observance of the new year. This includes the Verona Recycling Center at 410 Investment Court. However, please note that there will be no delays in refuse and recycling collection, so continue to set your carts out on your regularly scheduled day.",
+    "mainText": "In city updates, all municipal facilities including the Verona Recycling Center will be closed on January 1st for the New Year's holiday. However, there will be no delays in regular refuse and recycling collection, so be sure to set your carts out on your standard pickup day.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T19:03:31.884Z",
+    "updateDate": "2026-12-28T20:08:37.789Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For upcoming activities, we have yoga at Insight Wellness happening today. Looking ahead to tomorrow, there is a variety of trivia events at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music throughout the week at local venues.",
+    "mainText": "Looking at local events, you can drop in for Yoga at Insight Wellness today. Coming up tomorrow, you can enjoy trivia at Hop Haus Brewing Company, Quizmasters Trivia at Lake Lou-ee, or Dream Day Trivia at Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T19:03:31.884Z",
+    "updateDate": "2026-12-28T20:08:37.789Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 14, a motor vehicle crash occurred on CTH-PB at American Way, resulting in the arrest of a 60-year-old man for an O W I, third offence.",
+    "mainText": "In weekly police news, officers responded on Wednesday, December 17th to a report of a driver rolling a joint in a school pickup line on North Main Street. A 23-year-old man was located, cited for possession of marijuana, and another adult was called to pick up the children.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T19:03:31.884Z",
+    "updateDate": "2026-12-28T20:08:37.789Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great day to visit Culver's for the flavor of the day, which is Chocolate Caramel Twist. The store is currently open and will remain open until 10 PM this evening.",
+    "mainText": "Over at Culver's, today's delicious flavor of the day is Chocolate Caramel Twist. The restaurant is open until 10 PM tonight, so stop by to treat yourself.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
