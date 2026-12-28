@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T10:09:44.991Z",
+    "updateDate": "2026-12-28T11:03:24.747Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: current weather near Fireman's Park shows foggy conditions at 21 degrees, feeling like 15 degrees under a waning gibbous moon. Air quality is currently elevated at moderate AQI 66. Also, the ISS will pass overhead tonight, though clouds will block the view.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: it is 20 degrees with partly cloudy skies at Fireman's Park and an air quality alert in effect. We are under a waning gibbous moon, and while the space station is scheduled to pass overhead tonight, you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T10:09:44.991Z",
+    "updateDate": "2026-12-28T11:03:24.747Z",
     "titleText": "Verona City News",
-    "mainText": "In local news, the Verona Recreation Department Community Center is closed for the holidays through January 3rd, but online activity registration is always available. Meanwhile, families can check out winter fun at the Century School Park Ice Rink, featuring skate rentals, concessions, and cozy fire pits.",
+    "mainText": "The City of Verona Recreation Department is closed until Monday, January 4th, while the Century School Park Ice Rink is open for winter fun with daily sessions available for residents and non-residents.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T10:09:44.991Z",
+    "updateDate": "2026-12-28T11:03:24.747Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For local events, you can drop in for Yoga at Insight Wellness today. Tomorrow brings plenty of options with Hop Haus Trivia, Quizmasters Trivia at Lake Lou-ee, and Dream Day Trivia at Paddy Mac's.",
+    "mainText": "Yoga at Insight Wellness is happening today. Looking ahead, you can join Hop Haus, Lake Lou-ee, or Paddy Mac's for trivia tomorrow, with additional live music and trivia options continuing throughout the week.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T10:09:44.991Z",
+    "updateDate": "2026-12-28T11:03:24.747Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the weekly police recap, on Friday, December 19th, officers stopped a vehicle for expired registration on East Verona Avenue and arrested the driver for O W I first offence.",
+    "mainText": "In noteworthy service calls, on December 14th, a 60-year-old man was arrested for O W I third offence following a crash at CTH-PB and American Way.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T10:09:44.991Z",
+    "updateDate": "2026-12-28T11:03:24.747Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Finally, head over to Culver's when the store opens today at 10:00 AM to enjoy today's flavor of the day, Chocolate Caramel Twist.",
+    "mainText": "Culver's of Verona features the Chocolate Caramel Twist today. The restaurant opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
