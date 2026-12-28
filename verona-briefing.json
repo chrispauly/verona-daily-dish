@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-28",
-    "updateDate": "2026-12-28T18:04:31.975Z",
+    "updateDate": "2026-12-28T19:03:31.884Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing overcast skies at Verona Community Park with a temperature of 36 degrees and a moderate air quality level of 72.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: it is 38 degrees with overcast skies at Reddan Soccer Park. The air quality index is at 73, which is considered moderate, and we are currently seeing a waning gibbous moon.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-28",
-    "updateDate": "2026-12-28T18:04:31.975Z",
+    "updateDate": "2026-12-28T19:03:31.884Z",
     "titleText": "Verona City News",
-    "mainText": "City facilities will be closed on January 1st in observance of the New Year. Please note that there will be no delays in regular refuse and recycling collection, so continue to set your carts out on your usual day.",
+    "mainText": "In city news, please be advised that all City of Verona facilities will be closed on January 1 in observance of the new year. This includes the Verona Recycling Center at 410 Investment Court. However, please note that there will be no delays in refuse and recycling collection, so continue to set your carts out on your regularly scheduled day.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-28",
-    "updateDate": "2026-12-28T18:04:31.975Z",
+    "updateDate": "2026-12-28T19:03:31.884Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today you can join Yoga at Insight Wellness. Tomorrow is packed with trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, along with live music at Paddy Mac's. Looking further ahead, check out trivia at The Bogey Factory and Art House events on December 31st.",
+    "mainText": "For upcoming activities, we have yoga at Insight Wellness happening today. Looking ahead to tomorrow, there is a variety of trivia events at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music throughout the week at local venues.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-28",
-    "updateDate": "2026-12-28T18:04:31.975Z",
+    "updateDate": "2026-12-28T19:03:31.884Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 14th, a 60-year-old man was arrested for his third O W I offence following a motor vehicle crash at the intersection of CTH-PB and American Way.",
+    "mainText": "In our weekly police report, on December 14, a motor vehicle crash occurred on CTH-PB at American Way, resulting in the arrest of a 60-year-old man for an O W I, third offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-28",
-    "updateDate": "2026-12-28T18:04:31.975Z",
+    "updateDate": "2026-12-28T19:03:31.884Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the delicious Chocolate Caramel Twist. Culver's is open now and will remain open until 10:00 PM tonight, so stop by soon to grab a scoop.",
+    "mainText": "It is a great day to visit Culver's for the flavor of the day, which is Chocolate Caramel Twist. The store is currently open and will remain open until 10 PM this evening.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
