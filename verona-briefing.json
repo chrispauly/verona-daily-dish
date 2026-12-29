@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T04:11:11.770Z",
+    "updateDate": "2026-12-29T05:07:04.441Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: it is 31 degrees at Fireman's Park with overcast skies. We are seeing a moderate air quality index of 72. We have an ISS pass tonight, but unfortunately, the clouds will hide the view. The overnight low will reach 28 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish. We are seeing foggy conditions and 30 degree temperatures near Reddan Soccer Park with a moderate air quality index of 71. Under the waning gibbous moon, the ISS is passing overhead tonight, but it will be obscured by clouds. The temperature will drop to an overnight low of 30 degrees, and we are not expecting any rain.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T04:11:11.770Z",
+    "updateDate": "2026-12-29T05:07:04.441Z",
     "titleText": "Verona City News",
-    "mainText": "City facilities, including the recycling center, will be closed on January 1 for the New Year, but the city reminds residents that there will be no delays in refuse and recycling collection.",
+    "mainText": "In city news, the Parks Department has confirmed that the Century School Park ice rink is open for the season with concessions and fire pits available, though the Harriet Park location remains closed due to ground conditions. Additionally, please remember that city facilities, including the recycling center, will be closed on January 1, though refuse collection will continue as scheduled.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T04:11:11.770Z",
+    "updateDate": "2026-12-29T05:07:04.441Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty happening locally, starting with Yoga at Insight Wellness today. Tomorrow, you can check out trivia at Hop Haus, Lake Lou-ee, or Paddy Mac's, plus live music at Paddy Mac's.",
+    "mainText": "There is plenty to do in Verona over the coming days, starting tomorrow with trivia at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music at Paddy Mac's. Looking ahead, you can enjoy trivia at The Bogey Factory on December 31 or live music at Bailey's Run Vineyard on January 1.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T04:11:11.770Z",
+    "updateDate": "2026-12-29T05:07:04.441Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police recap, on December 21, an officer conducted a traffic stop and arrested a 48-year-old Verona man for his fifth offence of O W I.",
+    "mainText": "In a notable call from the past week, on December 21, officers stopped a vehicle and arrested a 48-year-old local man for his fifth O W I offence, along with citations for driving without lights and license revocation.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T04:11:11.770Z",
+    "updateDate": "2026-12-29T05:07:04.441Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor was the delicious Chocolate Caramel Twist. As we are currently closed for the night, we look forward to serving you tomorrow's flavor, Chocolate Volcano, when we open tomorrow at 10:00 AM.",
+    "mainText": "Today's flavor of the day was Chocolate Caramel Twist. Since the store is currently closed for the night, we look forward to tomorrow, when the doors open at 10:00 AM and the flavor of the day will be Chocolate Volcano.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
