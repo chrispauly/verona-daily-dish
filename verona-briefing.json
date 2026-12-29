@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T18:05:02.900Z",
+    "updateDate": "2026-12-29T19:03:10.242Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: it is 31 degrees at Verona Area High School with foggy conditions and a moderate air quality index of 59.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish on the weather. We have overcast skies at Firemans Park with a temperature of 33 degrees. Please note the air quality index is currently 58, which is in the moderate range.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T18:05:02.900Z",
+    "updateDate": "2026-12-29T19:03:10.242Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Spring Election, which will feature all four Aldermanic Districts on the ballot. Candidates must file paperwork by January 5, 2027, at City Hall. Additionally, remember that all city facilities will be closed on January 1 for the New Year, though trash collection remains on schedule.",
+    "mainText": "In city news, candidate information packets for the 2027 Spring election are available at the City Clerk's office at 111 Lincoln Street. Candidates must submit their paperwork by 5 PM on January 5. Also, the Century School Park ice rink is open, though residents should note the Harriet Park rink remains closed for the season.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T18:05:02.900Z",
+    "updateDate": "2026-12-29T19:03:10.242Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Today is a great day for local trivia with games at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza at Lake Lou-ee, followed by trivia at The Bogey Factory on December 31.",
+    "mainText": "We have a busy couple of days for local fun. Today, you can catch trivia at Hop Haus, Wisconsin Brewing Company, or Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, pizza at Lake Lou-ee, or trivia at The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T18:05:02.900Z",
+    "updateDate": "2026-12-29T19:03:10.242Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from this past week, on December 21, officers conducted a traffic stop that resulted in a 48 year old Verona man being arrested for his fifth O W I offence.",
+    "mainText": "Looking at the police report, on December 24, officers responded to a single-vehicle crash on Highway 18/151 where the driver was arrested for a second O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T18:05:02.900Z",
+    "updateDate": "2026-12-29T19:03:10.242Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day at Culver's is the rich Chocolate Volcano. The restaurant is currently open and serving until 10 PM tonight, so there is plenty of time to stop by for a treat.",
+    "mainText": "The flavor of the day at Culver's is Turtle Dove. The restaurant is currently open and will remain open until 11 PM tonight, so there is plenty of time to stop by for a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
