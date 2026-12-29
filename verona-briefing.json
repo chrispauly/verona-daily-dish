@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T02:11:30.635Z",
+    "updateDate": "2026-12-29T03:05:22.568Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish. Overcast skies hang over the Verona Public Library with temperatures at 31 degrees, feeling like 25 under a waning gibbous moon. The air quality index is moderate at 73. Expect an overnight low of 28 degrees with no rain predicted. The International Space Station will pass overhead tonight, though cloud cover will block it from view.",
+    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish. We have overcast skies at Fireman's Park, a moderate air quality index of 72, and a waning gibbous moon. The ISS will pass overhead tonight, but you won't be able to see it due to the clouds. Tonight's low will reach 25 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T02:11:30.635Z",
+    "updateDate": "2026-12-29T03:05:22.568Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, all Verona municipal facilities, including the Verona Recycling Center on Investment Court, will be closed on January 1st in observance of the New Year. However, there will be no delays in garbage and recycling collection, so place your carts out on your regularly scheduled day.",
+    "mainText": "The City of Verona reports that all municipal facilities, including the recycling center at 410 Investment Court, will be closed on January 1 to observe the new year. Fortunately, there are no delays for refuse and recycling, so please keep your collection schedule as normal.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T02:11:30.635Z",
+    "updateDate": "2026-12-29T03:05:22.568Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For local events, you can drop in for Yoga at Insight Wellness today. Tomorrow features several trivia options including Hop Haus Trivia, Quizmasters Trivia at Lake Lou-ee, and Dream Day Trivia at Paddy Mac's. Looking ahead to New Year's Day, catch live music at Bailey's Run Vineyard.",
+    "mainText": "For upcoming activities, you can attend Yoga at Insight Wellness today. Starting tomorrow, we have a variety of trivia nights at Hop Haus, Lake Lou-ee, and Paddy Mac's, plus live music and Thursday night events at the ART House.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T02:11:30.635Z",
+    "updateDate": "2026-12-29T03:05:22.568Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, officers responded to a call on Wednesday, December 17th, in the 700 block of North Main Street where a 23-year-old man was cited for possession of marijuana after being reported in a school pickup line.",
+    "mainText": "In a report from the Verona Police Department, on December 20, officers responded to a situation where a drone pilot assisted in locating a person in need during the cold weather, demonstrating our department's commitment to community safety.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T02:11:30.635Z",
+    "updateDate": "2026-12-29T03:05:22.568Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Finally, Culver's of Verona is open until 10:00 PM tonight serving their flavor of the day, Chocolate Caramel Twist. Tomorrow's featured flavor will be Chocolate Volcano.",
+    "mainText": "The Culver's flavor of the day is the delicious Chocolate Caramel Twist. The store is currently open but will be closing in just under an hour, so be sure to head over soon to grab your scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
