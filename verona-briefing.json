@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T12:05:14.267Z",
+    "updateDate": "2026-12-29T13:10:28.270Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish. It is 28 degrees and foggy at Verona City Hall with an elevated air quality index of 66. The moon is a waning gibbous, and the space station passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. Over by Badger Ridge Middle School, we are seeing overcast skies with a temperature of 28 degrees that feels like 23 under a waning gibbous moon, alongside a moderate air quality alert at an index of 65.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T12:05:14.267Z",
+    "updateDate": "2026-12-29T13:10:28.270Z",
     "titleText": "Verona City News",
-    "mainText": "The Verona Parks Department has announced that the ice rink at Century School Park is officially open for the season, featuring amenities like fire pits and concessions. Please note that the Harriet Park rink is closed for the season, as it requires consistent temperatures below 10 degrees to maintain proper ice conditions.",
+    "mainText": "In city news, the Century School Park Ice Rink at 309 West Verona Avenue is now open for public skating with skate rentals, fire pits, and concessions available. Additionally, city facilities will be closed on January 1st for New Year's Day, but refuse and recycling pickup will remain on its normal schedule.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T12:05:14.267Z",
+    "updateDate": "2026-12-29T13:10:28.270Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "You have plenty of local options today, including trivia at Hop Haus Brewing Company, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to more live music at Paddy Mac's, yoga at Insight Wellness, and pizza at Lake Lou-ee, followed by trivia at The Bogey Factory on December 31.",
+    "mainText": "Looking at local events, you can test your knowledge with Hop Haus Trivia happening today. Looking ahead to tomorrow, enjoy Pizza and a Pitcher at Lake Lou-ee or try Trivia Night at The Bogey Factory.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T12:05:14.267Z",
+    "updateDate": "2026-12-29T13:10:28.270Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, on December 21, officers conducted a traffic stop where a 48-year-old local man was arrested for his 5th offence of O W I, along with several other vehicle-related citations.",
+    "mainText": "In police news, officers handled a noteworthy incident on Monday, December 22nd, when a driver was stopped for traveling the wrong way on North Main Street and subsequently arrested for an O W I second offence.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T12:05:14.267Z",
+    "updateDate": "2026-12-29T13:10:28.270Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Chocolate Volcano. The restaurant opens today at 10:00 AM, and we hope you can stop by to enjoy a treat.",
+    "mainText": "Treat yourself to something sweet later today! Culver's opens today at 10:00 AM, where today's flavor of the day is Chocolate Volcano.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
