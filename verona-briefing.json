@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T10:03:30.545Z",
+    "updateDate": "2026-12-29T11:03:56.654Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: it is 29 degrees and foggy along the Military Ridge State Trail with a moderate air quality rating. The moon is currently a waning gibbous, and although the ISS passes over tonight, it will be obscured by clouds.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish. It is a foggy 29 degrees at Fireman's Park with an air quality index of 67. The moon is in its waning gibbous phase, and the space station will be passing overhead tonight, but unfortunately, we won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T10:03:30.545Z",
+    "updateDate": "2026-12-29T11:03:56.654Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Parks Department reports that the Century School Park ice rink is now open for the season, while the Harriet Park facility remains closed due to lack of ground frost. Additionally, city facilities will be closed on January 1 for the holiday, though refuse and recycling collection will continue as scheduled.",
+    "mainText": "In city news, the Parks Department has confirmed that the Century School Park ice rink is open for the season with concessions and fire pits available, while the Harriet Park rink remains closed due to lack of frost. Also, remember that all city facilities will be closed on January 1 for the New Year, though refuse and recycling collection will continue as scheduled.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T10:03:30.545Z",
+    "updateDate": "2026-12-29T11:03:56.654Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead with trivia happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead to tomorrow, enjoy live music at Paddy Mac's, yoga at Insight Wellness, and pizza at Lake Lou-ee, followed by trivia at The Bogey Factory on December 31.",
+    "mainText": "There is plenty to do in town with trivia nights happening today at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Looking ahead, you can enjoy live music at Paddy Mac's tomorrow or try out a yoga session at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T10:03:30.545Z",
+    "updateDate": "2026-12-29T11:03:56.654Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report regarding service calls from December 20 through December 26, officers arrested a 48-year-old Verona man on December 21 for a fifth offence O W I after he was stopped and showed signs of impairment.",
+    "mainText": "The Verona Police Department reported that on December 21, an officer conducted a traffic stop and subsequently arrested a 48-year-old local man for his fifth O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T10:03:30.545Z",
+    "updateDate": "2026-12-29T11:03:56.654Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Chocolate Volcano. Culver's of Verona will open today at 10:00 AM, so be sure to stop by and grab a scoop.",
+    "mainText": "Today's flavor of the day is the delicious Chocolate Volcano. The store is currently closed, but it opens today at 10:00 AM and will remain open until 10:00 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
