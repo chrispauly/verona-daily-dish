@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T08:05:23.130Z",
+    "updateDate": "2026-12-29T09:05:24.943Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish. We are seeing temperatures around 27 degrees under overcast skies near Reddan Soccer Park. The air quality index is currently 70, which is moderate. The waning gibbous moon is out, and while the space station passes overhead tonight, you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 3 AM, here is today's balanced dish: it is 31 degrees under overcast skies at Verona City Hall. We have an air quality index of 70, a Waning Gibbous moon, and the ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T08:05:23.130Z",
+    "updateDate": "2026-12-29T09:05:24.943Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona Parks Department confirms that while the Harriet Park ice rink is closed, the chilled rink at Century School Park is open for the season. Please note that all city facilities will be closed on January 1, though refuse and recycling collection will proceed on your normal schedule.",
+    "mainText": "City officials remind us that all municipal facilities will be closed on January 1, though trash and recycling collection will continue as scheduled. Also, the Century School Park ice rink is open for the season with rentals and concessions available, while the Harriet Park rink is currently closed due to lack of ground frost.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T08:05:23.130Z",
+    "updateDate": "2026-12-29T09:05:24.943Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in Verona today, with trivia events at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's. Tomorrow, look forward to live music at Paddy Mac's, yoga at Insight Wellness, and pizza specials at Lake Lou-ee.",
+    "mainText": "We have a busy schedule of brain-teasing fun today with Hop Haus Trivia, Quizmasters Trivia at Lake Lou-ee, and Dream Day Trivia all taking place. Looking ahead, you can enjoy live music tomorrow at Paddy Mac's or some yoga at Insight Wellness.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T08:05:23.130Z",
+    "updateDate": "2026-12-29T09:05:24.943Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable call from December 21, a 48-year-old Verona man was arrested for operating a vehicle while intoxicated, marking his 5th O W I offence.",
+    "mainText": "On December 20, a 16-year-old driver and their passengers were cited for various violations, including underage alcohol consumption, following a traffic stop for failing to stop at a red light.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T08:05:23.130Z",
+    "updateDate": "2026-12-29T09:05:24.943Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the rich and delicious Chocolate Volcano. The store opens today at 10:00 AM, so stop by to enjoy a scoop later this morning.",
+    "mainText": "Treat yourself to today's flavor, Chocolate Volcano, when the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
