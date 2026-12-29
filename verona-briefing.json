@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-29",
-    "updateDate": "2026-12-29T13:10:28.270Z",
+    "updateDate": "2026-12-29T14:03:55.964Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. Over by Badger Ridge Middle School, we are seeing overcast skies with a temperature of 28 degrees that feels like 23 under a waning gibbous moon, alongside a moderate air quality alert at an index of 65.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: we have foggy conditions at Verona City Hall with a temperature of 28 degrees and a moderate air quality index of 64.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-29",
-    "updateDate": "2026-12-29T13:10:28.270Z",
+    "updateDate": "2026-12-29T14:03:55.964Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the Century School Park Ice Rink at 309 West Verona Avenue is now open for public skating with skate rentals, fire pits, and concessions available. Additionally, city facilities will be closed on January 1st for New Year's Day, but refuse and recycling pickup will remain on its normal schedule.",
+    "mainText": "The City of Verona Parks Department has opened the Century School Park ice rink for the season, with daily hours and skate rentals available, while the Harriet Park rink remains closed due to frost requirements.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-29",
-    "updateDate": "2026-12-29T13:10:28.270Z",
+    "updateDate": "2026-12-29T14:03:55.964Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "Looking at local events, you can test your knowledge with Hop Haus Trivia happening today. Looking ahead to tomorrow, enjoy Pizza and a Pitcher at Lake Lou-ee or try Trivia Night at The Bogey Factory.",
+    "mainText": "We have plenty of activities coming up, including trivia tonight at Hop Haus, Wisconsin Brewing Company, and Paddy Mac's, plus live music and yoga sessions happening tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-29",
-    "updateDate": "2026-12-29T13:10:28.270Z",
+    "updateDate": "2026-12-29T14:03:55.964Z",
     "titleText": "Verona Police Report",
-    "mainText": "In police news, officers handled a noteworthy incident on Monday, December 22nd, when a driver was stopped for traveling the wrong way on North Main Street and subsequently arrested for an O W I second offence.",
+    "mainText": "In a noteworthy call for service, on December 21, an officer arrested a 48-year-old man for his fifth O W I offence, along with citations for driving without stop lights and operating after revocation.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-29",
-    "updateDate": "2026-12-29T13:10:28.270Z",
+    "updateDate": "2026-12-29T14:03:55.964Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Treat yourself to something sweet later today! Culver's opens today at 10:00 AM, where today's flavor of the day is Chocolate Volcano.",
+    "mainText": "Today's featured flavor is the delicious Chocolate Volcano. If you are craving a scoop, the store opens today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
