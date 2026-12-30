@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T15:03:10.725Z",
+    "updateDate": "2026-12-30T16:04:00.198Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 AM, here is today's balanced dish: it is 27 degrees and quite foggy around Verona City Hall with a moderate air quality index of 56.",
+    "mainText": "Hello, Verona! At 10 AM, here is today's balanced dish: it is 27 degrees with foggy conditions near Verona City Hall and an elevated air quality index of 56.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T15:03:10.725Z",
+    "updateDate": "2026-12-30T16:04:00.198Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, the City Clerk has released candidate packets for the 2027 spring election, which includes seats for all four aldermanic districts. Additionally, be aware that city facilities, including the recycling center, will be closed on January 1 for the holiday.",
+    "mainText": "The city has released candidate packets for the 2027 spring election. Candidates for all four aldermanic districts must file their paperwork by 5 PM on January 5, as the Clerk is not responsible for legal advice regarding campaign rules.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T15:03:10.725Z",
+    "updateDate": "2026-12-30T16:04:00.198Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town over the next few days. Today you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza and a pitcher at Lake Lou-ee. Tomorrow, look out for trivia night at The Bogey Factory.",
+    "mainText": "There is plenty to do with Live Music at Paddy Mac and Yoga at Insight Wellness both happening today, followed by Trivia Night at the Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T15:03:10.725Z",
+    "updateDate": "2026-12-30T16:04:00.198Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy report from the police department, on December 21, officers conducted a traffic stop and arrested a 48-year-old local man for his fifth O W I offence.",
+    "mainText": "In a recent report, an officer stopped a driver for traveling the wrong way on North Main Street on December 22, which resulted in an arrest for a second offence O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T15:03:10.725Z",
+    "updateDate": "2026-12-30T16:04:00.198Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "For dessert lovers, today's flavor of the day is Double Strawberry. The Verona Culver's will open its doors today at 10:00 AM for you to enjoy a treat.",
+    "mainText": "Stop by Culver's of Verona today to enjoy their flavor of the day, Double Strawberry. The shop is currently open and will be serving customers until 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
