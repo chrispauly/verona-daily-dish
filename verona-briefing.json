@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T10:03:34.894Z",
+    "updateDate": "2026-12-30T11:03:29.177Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 4 AM, here is today's balanced dish: it is 28 degrees and foggy near Harriet Park, with an air quality index of 59. The moon is in its third quarter phase, and while the ISS passes overhead tonight, you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 5 AM, here is today's balanced dish: it is 26 degrees and foggy near Badger Prairie County Park. Our air quality is currently moderate at 59, and we are under a Third Quarter moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T10:03:34.894Z",
+    "updateDate": "2026-12-30T11:03:29.177Z",
     "titleText": "Verona City News",
-    "mainText": "For our city update, candidate packets for the 2027 Spring Aldermanic Election are now available at the City Clerk's office, with a filing deadline of January 5. Also, please note that Century School Park has a chilled ice rink open for the season, while the Harriet Park rink remains closed due to the need for more consistent freezing temperatures.",
+    "mainText": "In city news, candidate information packets for the 2027 Spring Election are now available, with all four Aldermanic Districts on the ballot. Also, remember that the Century School Park ice rink is open for the season, though the Harriet Park rink remains closed.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T10:03:34.894Z",
+    "updateDate": "2026-12-30T11:03:29.177Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead! Today, you can catch live music at Paddy Mac's, attend a yoga session at Insight Wellness, or grab pizza and a pitcher at Lake Lou-ee. Tomorrow, join the fun at trivia night at The Bogey Factory.",
+    "mainText": "There is plenty to do over the next few days. Today you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza at Lake Lou-ee. Tomorrow, catch trivia at The Bogey Factory or check out the ART House 360 event.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T10:03:34.894Z",
+    "updateDate": "2026-12-30T11:03:29.177Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking back at our weekly report, on December 21, officers stopped a vehicle and arrested a 48-year-old local man for his fifth O W I offence, along with several other traffic citations.",
+    "mainText": "Regarding local safety, on December 21, a 48-year-old man was arrested for his fifth offence O W I after an officer observed signs of impairment during a traffic stop.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T10:03:34.894Z",
+    "updateDate": "2026-12-30T11:03:29.177Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "It is a great day to enjoy our local Culver's, which features the Double Strawberry flavor today. The store opens today at 10:00 AM.",
+    "mainText": "Today at Culver's, the featured flavor is Double Strawberry. The store opens today at 10:00 AM, so plan your trip accordingly to enjoy a scoop of today's delicious pick.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
