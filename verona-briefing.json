@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T19:03:19.333Z",
+    "updateDate": "2026-12-30T20:03:30.762Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish: we have overcast skies at Badger Prairie County Park with a temperature of 30 degrees and an air quality index of 56.",
+    "mainText": "Hello, Verona! At 2 PM, here is today's balanced dish: it is 31 degrees with overcast skies at Reddan Soccer Park and a moderate air quality index of 57.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T19:03:19.333Z",
+    "updateDate": "2026-12-30T20:03:30.762Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released candidate information for the 2027 spring election, and remember that the Century School Park ice rink is open for the season, though please check the temperature requirements before heading out.",
+    "mainText": "The City Clerk has released candidate packets for the 2027 Spring Election, which are due by January 5, and the Century School Park Ice Rink is open for the season with skate rentals available.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T19:03:19.333Z",
+    "updateDate": "2026-12-30T20:03:30.762Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do with live music at Paddy Mac's today, yoga at Insight Wellness today, and pizza at Lake Lou-ee today, followed by trivia at the Bogey Factory tomorrow.",
+    "mainText": "Today you can catch live music at Paddy Mac, enjoy yoga at Insight Wellness, or grab pizza at Lake Lou-ee, plus don't miss trivia at the Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T19:03:19.333Z",
+    "updateDate": "2026-12-30T20:03:30.762Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from the police department, an officer made an arrest on December 21 for a fifth O W I offence after stopping a vehicle for operating without stop lights.",
+    "mainText": "In a notable service call from December 21, a 48 year old Verona man was arrested for his 5th offence O W I along with several other traffic citations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T19:03:19.333Z",
+    "updateDate": "2026-12-30T20:03:30.762Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by for a scoop of Double Strawberry, which is today's flavor of the day, and since the store is open until 10 PM tonight, you have plenty of time to visit.",
+    "mainText": "The flavor of the day is a delicious Double Strawberry, and since the store is currently open, you have plenty of time to stop by before they close at 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
