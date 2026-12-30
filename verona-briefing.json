@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T21:03:39.477Z",
+    "updateDate": "2026-12-30T22:03:06.649Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 3 PM, here is today's balanced dish: we are seeing fair conditions with a temperature of 70 degrees in the vicinity of Badger Ridge Middle School.",
+    "mainText": "Hello, Verona! At 4 PM, here is today's balanced dish: we are seeing 32 degrees with overcast skies near the Verona Public Library and an air quality index of 58.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T21:03:39.477Z",
+    "updateDate": "2026-12-30T22:03:06.649Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Spring Election for all four Aldermanic Districts. Completed forms must be submitted to the City Clerk by 5:00 PM on January 5, 2027.",
+    "mainText": "The City of Verona has released candidate packets for the 2027 spring election, which includes all four aldermanic districts. Additionally, remember that all city facilities will be closed on January 1, though refuse collection will continue as scheduled.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T21:03:39.477Z",
+    "updateDate": "2026-12-30T22:03:06.649Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in our community today, including live music at Paddy Mac's, yoga sessions at Insight Wellness, and the Wednesday Pizza and a Pitcher special at the Wisconsin Brewing Company.",
+    "mainText": "We have a busy start to the week with live music at Paddy Mac's and yoga sessions at Insight Wellness both happening today, followed by trivia night at The Bogey Factory tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T21:03:39.477Z",
+    "updateDate": "2026-12-30T22:03:06.649Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report from December 21, a 48-year-old local man was taken into custody for operating a vehicle while intoxicated, which marked his fifth O W I offence.",
+    "mainText": "During the week of December 20 to December 26, officers responded to various calls. Notably, on December 21, a 48-year-old Verona man was arrested for a 5th offence O W I after an officer observed signs of impairment during a traffic stop.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T21:03:39.477Z",
+    "updateDate": "2026-12-30T22:03:06.649Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Stop by Culver's today to enjoy the Double Strawberry flavor of the day before they close their doors at 10:00 PM.",
+    "mainText": "Stop by Culver's today to enjoy the flavor of the day, Double Strawberry. The restaurant is currently open and will remain open for you until 10 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
