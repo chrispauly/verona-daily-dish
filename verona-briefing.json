@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T13:03:29.871Z",
+    "updateDate": "2026-12-30T14:04:01.024Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. It is 28 degrees with foggy conditions at Harriet Park and an elevated air quality index of 58, while the moon sits in its third quarter phase.",
+    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish. We currently have foggy conditions with a temperature of 27 degrees around Fireman's Park. Please note an air quality alert is in effect today with a moderate AQI of 57.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T13:03:29.871Z",
+    "updateDate": "2026-12-30T14:04:01.024Z",
     "titleText": "Verona City News",
-    "mainText": "The city is preparing for the 2027 spring election with all four aldermanic districts on the ballot, and candidates must submit their formal declaration packets to the clerk by 5 PM on January 5. Additionally, the city reminds residents that all municipal facilities, including the recycling center, will be closed on January 1.",
+    "mainText": "In local news, candidate information packets are now available for all four Aldermanic District seats up for election in 2027, with completed forms due to the City Clerk by January 5th. Also, the outdoor ice rink at Century School Park is officially open for the season, while city facilities will be closed on January 1st for New Year's Day.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T13:03:29.871Z",
+    "updateDate": "2026-12-30T14:04:01.024Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy schedule ahead. Today you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza and a pitcher at Lake Lou-ee. Tomorrow, look forward to trivia night at The Bogey Factory and ART House 360 activities.",
+    "mainText": "For local events, you can enjoy pizza and a pitcher at Lake Lou-ee today or attend Trivia Night at The Bogey Factory today. Looking ahead to tomorrow, ART House 360 will be open for their Thursday night entertainment series.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T13:03:29.871Z",
+    "updateDate": "2026-12-30T14:04:01.024Z",
     "titleText": "Verona Police Report",
-    "mainText": "During the week of December 20, officers handled several incidents, including a stop on December 21 where a driver was arrested for a fifth offence of operating a vehicle while O W I.",
+    "mainText": "In the weekly police recap, on Tuesday at 1:17 AM, an officer stopped a vehicle driving southbound in the northbound lanes of North Main Street. The driver was arrested for an O W I second offence and cited for several traffic violations.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T13:03:29.871Z",
+    "updateDate": "2026-12-30T14:04:01.024Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Double Strawberry. The store opens today at 10:00 AM, so be sure to stop by and enjoy a scoop.",
+    "mainText": "Culver's opens today at 10:00 AM, serving up Snickers Swirl as today's Flavor of the Day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.1-flash-lite"
+    "generatorModel": "gemini-3.5-flash"
   }
 ]
