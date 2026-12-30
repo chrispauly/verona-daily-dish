@@ -1,42 +1,42 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T12:10:21.612Z",
+    "updateDate": "2026-12-30T13:03:29.871Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish. We are waking up to foggy conditions around Verona Community Park with a temperature of 27 degrees, feeling like 21. Air quality is currently moderate with an index of 59 under a Third Quarter moon.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish. It is 28 degrees with foggy conditions at Harriet Park and an elevated air quality index of 58, while the moon sits in its third quarter phase.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T12:10:21.612Z",
+    "updateDate": "2026-12-30T13:03:29.871Z",
     "titleText": "Verona City News",
-    "mainText": "In city news, candidate registration packets are available for the 2027 Spring Election, with four aldermanic seats on the ballot and paperwork due by January 5th. Additionally, while the Harriet Park ice rink remains closed, the Century School Park chilled rink is open for the season featuring skate rentals, fire pits, and concessions.",
+    "mainText": "The city is preparing for the 2027 spring election with all four aldermanic districts on the ballot, and candidates must submit their formal declaration packets to the clerk by 5 PM on January 5. Additionally, the city reminds residents that all municipal facilities, including the recycling center, will be closed on January 1.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T12:10:21.612Z",
+    "updateDate": "2026-12-30T13:03:29.871Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "For local events today, you can enjoy live music at Paddy Mac's, drop in for yoga at Insight Wellness, or head to Wisconsin Brewing Company for Pizza and a Pitcher. Looking ahead to tomorrow, check out ART House 360 Thursday Nights or Trivia Night at The Bogey Factory.",
+    "mainText": "We have a busy schedule ahead. Today you can enjoy live music at Paddy Mac's, yoga at Insight Wellness, or pizza and a pitcher at Lake Lou-ee. Tomorrow, look forward to trivia night at The Bogey Factory and ART House 360 activities.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T12:10:21.612Z",
+    "updateDate": "2026-12-30T13:03:29.871Z",
     "titleText": "Verona Police Report",
-    "mainText": "In the weekly police recap, on Sunday, December 20th, a Verona Police drone pilot assisted Dane County Sheriff's deputies in the Town of Oregon by locating a man who was not dressed appropriately for the cold weather and guiding officers to his location.",
+    "mainText": "During the week of December 20, officers handled several incidents, including a stop on December 21 where a driver was arrested for a fifth offence of operating a vehicle while O W I.",
     "redirectionUrl": "https://veronawi.gov/",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T12:10:21.612Z",
+    "updateDate": "2026-12-30T13:03:29.871Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Over at Culver's, today's flavor of the day is Double Strawberry. The store opens today at 10:00 AM to satisfy your sweet tooth.",
+    "mainText": "Today's delicious flavor of the day is Double Strawberry. The store opens today at 10:00 AM, so be sure to stop by and enjoy a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
-    "generatorModel": "gemini-3.5-flash"
+    "generatorModel": "gemini-3.1-flash-lite"
   }
 ]
