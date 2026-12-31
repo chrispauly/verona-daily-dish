@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-31",
-    "updateDate": "2026-12-31T05:04:22.559Z",
+    "updateDate": "2026-12-31T06:06:18.333Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 28 degrees and foggy near the Verona Public Library, with a moderate air quality index of 55 and the third quarter moon rising. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. Tonight will reach a low of 27 degrees with no rain predicted.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: we are seeing 28 degrees with foggy conditions at Harriet Park and a moderate air quality index of 55. The moon is in its Third Quarter phase, and you can spot the International Space Station passing overhead at 5:06 AM, starting near Cross Plains and heading toward Oregon near Costco.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-31",
-    "updateDate": "2026-12-31T05:04:22.559Z",
+    "updateDate": "2026-12-31T06:06:18.333Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Spring Election, where seats in all four aldermanic districts will be on the ballot. Additionally, please note that all city facilities will be closed on January 1 for the New Year, though refuse and recycling collection will remain on their regular schedule.",
+    "mainText": "City Hall reminds us that candidates for the 2027 Spring Election have until January 5 to submit their paperwork, while the Century School Park ice rink remains open for skaters with safety rules in place.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-31",
-    "updateDate": "2026-12-31T05:04:22.559Z",
+    "updateDate": "2026-12-31T06:06:18.333Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do in town, with Yoga at Insight Wellness and ART House 360 both happening tomorrow. Looking further ahead, Hop Haus Trivia kicks off the new year on January 1.",
+    "mainText": "We have plenty to do around town, including Yoga at Insight Wellness today, the ART House 360 event tonight, and trivia at Hop Haus Brewing Company tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-31",
-    "updateDate": "2026-12-31T05:04:22.559Z",
+    "updateDate": "2026-12-31T06:06:18.333Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 21, officers stopped a vehicle and arrested the driver for operating a vehicle while intoxicated, which was his 5th O W I offence.",
+    "mainText": "In a noteworthy call from December 21, a 48-year-old Verona man was stopped and subsequently arrested for his fifth offence of O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-31",
-    "updateDate": "2026-12-31T05:04:22.559Z",
+    "updateDate": "2026-12-31T06:06:18.333Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today we featured the Double Strawberry flavor at Culver's. The restaurant is now closed for the night, but they will be back to serve the flavor of the day, Turtle Dove, when they reopen tomorrow at 10:00 AM.",
+    "mainText": "Today's featured flavor is the delightful Turtle Dove, and the store is scheduled to open today at 10:00 AM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
