@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-31",
-    "updateDate": "2026-12-31T18:04:27.907Z",
+    "updateDate": "2026-12-31T19:03:03.428Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish: we are seeing clear skies around the Badger Prairie County Park area with an air quality index of 65, which is in the moderate range.",
+    "mainText": "Hello, Verona! At 1 PM, here is today's balanced dish. We are seeing 42 degrees with clear skies around Fireman Park, although the air quality is currently moderate at 66.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-31",
-    "updateDate": "2026-12-31T18:04:27.907Z",
+    "updateDate": "2026-12-31T19:03:03.428Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has updated its brush collection policy. Please remember that curbside service is for residential yard work only, and not for land clearing. Ensure brush is stacked parallel to the street by 7 a.m. on the second Monday of the month.",
+    "mainText": "In city news, please be mindful of the brush collection policies, ensuring woody material is properly stacked, and remember that holiday trees will be collected on the second and fourth Mondays of January.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-31",
-    "updateDate": "2026-12-31T18:04:27.907Z",
+    "updateDate": "2026-12-31T19:03:03.428Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead. Join us for Yoga at Insight Wellness today, or head over to ART House 360 for their Thursday night event. Tomorrow, look forward to live music at Bailey's Run Vineyard.",
+    "mainText": "There is plenty to do, including Yoga at Insight Wellness today and ART House 360 this evening, followed by Hop Haus Trivia happening tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-31",
-    "updateDate": "2026-12-31T18:04:27.907Z",
+    "updateDate": "2026-12-31T19:03:03.428Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly police report, on December 20, a 16-year-old driver was stopped for failing to obey a red light. The driver and passengers were cited for various violations, including under-age alcohol consumption.",
+    "mainText": "In a recent report, on December 21, an officer conducted a traffic stop that led to the arrest of a 48-year-old man for his fifth O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-31",
-    "updateDate": "2026-12-31T18:04:27.907Z",
+    "updateDate": "2026-12-31T19:03:03.428Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today at Culver's, you can enjoy the delicious Turtle Dove flavor of the day. The store is currently open and will remain ready to serve you until 10:00 PM tonight.",
+    "mainText": "The Culver's flavor of the day is the decadent Devil's Food Cake, and since the store is open, you have plenty of time to stop by before they close at 10 PM.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
