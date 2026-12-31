@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2026-12-30",
-    "updateDate": "2026-12-30T23:03:41.001Z",
+    "uid": "verona-balanced-weather-2026-12-31",
+    "updateDate": "2026-12-31T00:08:40.332Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: the temperature is 31 degrees under clear skies at Verona Community Park, the Third Quarter moon is out, and the air quality is moderate at 58; tonight's low will be 27 degrees with no rain expected.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: it is 31 degrees and partly cloudy near Fireman's Park. We have a third quarter moon tonight and an air quality index of 58, which is in the moderate range. The overnight low will be 28 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2026-12-30",
-    "updateDate": "2026-12-30T23:03:41.001Z",
+    "uid": "verona-balanced-news-2026-12-31",
+    "updateDate": "2026-12-31T00:08:40.332Z",
     "titleText": "Verona City News",
-    "mainText": "The City Clerk's office has released candidate packets for the 2027 spring election, which includes seats for all four aldermanic districts, and also provided updates on ice rink operations with Century School Park now open.",
+    "mainText": "City news today focuses on upcoming elections and recreation. You can now pick up candidate information packets for the 2027 Spring Election at the City Clerk's office, and please note that the Harriet Park ice rink is currently closed while the Century School Park rink is open for the season.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2026-12-30",
-    "updateDate": "2026-12-30T23:03:41.001Z",
+    "uid": "verona-balanced-events-2026-12-31",
+    "updateDate": "2026-12-31T00:08:40.332Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a busy couple of days ahead with live music at Paddy Mac's today, trivia at The Bogey Factory tomorrow, and more music and events throughout the week.",
+    "mainText": "We have a busy schedule ahead with live music at Paddy Mac's today, trivia night at The Bogey Factory tomorrow, and more art and music events happening at ART House 360 this Thursday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2026-12-30",
-    "updateDate": "2026-12-30T23:03:41.001Z",
+    "uid": "verona-balanced-police-2026-12-31",
+    "updateDate": "2026-12-31T00:08:40.332Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 21, a 48 year old Verona man was taken into custody for his 5th O W I offence after being stopped by officers during a patrol.",
+    "mainText": "Regarding the weekly police report, on December 24, officers responded to a single-vehicle crash on US Highway 18-151 where the driver was arrested for a second O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2026-12-30",
-    "updateDate": "2026-12-30T23:03:41.001Z",
+    "uid": "verona-balanced-culvers-2026-12-31",
+    "updateDate": "2026-12-31T00:08:40.332Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Double Strawberry, and you can pick up a treat at the store until they close at 10:00 PM tonight.",
+    "mainText": "Today's flavor of the day is Double Strawberry. The store is currently open and will remain open until 10:00 PM tonight, so stop by and enjoy a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
