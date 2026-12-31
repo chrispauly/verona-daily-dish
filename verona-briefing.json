@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2026-12-31",
-    "updateDate": "2026-12-31T12:05:14.113Z",
+    "updateDate": "2026-12-31T13:03:23.667Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 6 AM, here is today's balanced dish. We are seeing overcast skies with a temperature of 28 degrees near Verona Area High School. The air quality index is currently 61, which is in the moderate range. We are currently in a third quarter moon phase, and while the International Space Station will pass overhead tonight, you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 7 AM, here is today's balanced dish: the current temperature is 29 degrees with overcast skies near the Verona Public Library. The air quality index is at 62, so please be mindful if you have sensitivities. We are currently in the third quarter moon phase.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2026-12-31",
-    "updateDate": "2026-12-31T12:05:14.113Z",
+    "updateDate": "2026-12-31T13:03:23.667Z",
     "titleText": "Verona City News",
-    "mainText": "Candidates for the 2027 Spring Election can now pick up information packets at the City Clerk's office for the four Aldermanic seats on the ballot, with all paperwork due by 5 PM on January 5. Also, a quick reminder that while city facilities are closed on January 1, your regular refuse and recycling collection will continue as scheduled.",
+    "mainText": "In city news, the City Clerk office has released candidate packets for the upcoming 2027 Spring Election. All paperwork must be submitted by 5:00 p.m. on January 5, 2027. Also, the Century School Park ice rink is open for the season, though please check the website for specific daily hours and weather-related closures.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2026-12-31",
-    "updateDate": "2026-12-31T12:05:14.113Z",
+    "updateDate": "2026-12-31T13:03:23.667Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "At this time, there are no public events listed on the community calendar for the next 30 days, but we will be sure to update you as new activities are scheduled.",
+    "mainText": "There is plenty to do in town, starting with Yoga at Insight Wellness today and ART House 360 tonight. Looking ahead, Hop Haus Trivia is happening tomorrow, followed by live music at Bailey's Run Vineyard and Lake Lou-ee starting tomorrow.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2026-12-31",
-    "updateDate": "2026-12-31T12:05:14.113Z",
+    "updateDate": "2026-12-31T13:03:23.667Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a report covering the week of December 20, local officers handled several serious calls, including a December 21 incident where a 48-year-old local man was arrested for his fifth O W I offence.",
+    "mainText": "In a report from the police department, on December 21, officers stopped a vehicle and arrested the driver for a fifth offence O W I, along with several other citations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2026-12-31",
-    "updateDate": "2026-12-31T12:05:14.113Z",
+    "updateDate": "2026-12-31T13:03:23.667Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is the delightful Turtle Dove. Culver's of Verona will open today at 10:00 AM, so be sure to stop by and enjoy a treat.",
+    "mainText": "Today's delicious flavor of the day is Turtle Dove. Culver's of Verona opens today at 10:00 AM, so be sure to stop by and grab a treat.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
