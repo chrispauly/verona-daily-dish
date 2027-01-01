@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-01",
-    "updateDate": "2027-01-01T14:04:12.997Z",
+    "updateDate": "2027-01-01T15:03:20.796Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 AM, here is today's balanced dish: the current temperature is 29 degrees with partly cloudy skies near the Verona Public Library and an air quality index of 74, which is in the moderate range.",
+    "mainText": "Hello, Verona! At 9 AM, conditions are overcast at Harriet Park with a temperature of 33 degrees. Please note the air quality is moderate with an index of 75 today.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-01",
-    "updateDate": "2027-01-01T14:04:12.997Z",
+    "updateDate": "2027-01-01T15:03:20.796Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released candidate packets for the 2027 election, which must be returned by 5 PM on January 5. Also, please remember that brush collection for yard trimmings resumes on the second Monday of each month, and holiday tree collection begins on January 11.",
+    "mainText": "The City Clerk's office has released candidate packets for the 2027 Spring election, and all four Aldermanic seats are up for grabs. Additionally, remember that public works crews are collecting natural holiday trees on the curb on January 11 and 25, so please have them ready by 7 AM.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-01",
-    "updateDate": "2027-01-01T14:04:12.997Z",
+    "updateDate": "2027-01-01T15:03:20.796Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a great lineup of local fun with live music today at Bailey's Run, more music tomorrow at Paddy Mac's, and yoga sessions starting January 4.",
+    "mainText": "We have a full slate of activities including live music today at Bailey's Run, music tomorrow at Paddy Mac's, and several trivia events starting January 6 at Hop Haus, Lake Lou-ee, and Paddy Mac's.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-01",
-    "updateDate": "2027-01-01T14:04:12.997Z",
+    "updateDate": "2027-01-01T15:03:20.796Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 21, Verona police officers conducted a traffic stop that resulted in a 48-year-old man being arrested for his fifth O W I offence.",
+    "mainText": "On December 21, a 48-year-old Verona man was taken into custody for his fifth O W I offence following a traffic stop where officers observed signs of impairment.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-01",
-    "updateDate": "2027-01-01T14:04:12.997Z",
+    "updateDate": "2027-01-01T15:03:20.796Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "You can enjoy today's delicious Raspberry Cheesecake flavor when the restaurant opens today at 10:00 AM.",
+    "mainText": "Today's flavor of the day is Raspberry Cheesecake, and the store opens today at 10:00 AM to serve you.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
