@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-01",
-    "updateDate": "2027-01-01T03:04:58.917Z",
+    "updateDate": "2027-01-01T04:04:22.739Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish: we are seeing 32 degrees under overcast skies near Badger Ridge Middle School with a moderate air quality index of 69 and a third quarter moon phase; the overnight low will hit 32 degrees with no rain expected.",
+    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish. It is a cool 32 degrees and overcast near Verona Area High School. We are currently under a third quarter moon with an air quality index of 68, which is in the moderate range. The ISS will pass overhead tonight, but you will not be able to see it due to the clouds. The temperature will drop to an overnight low of 31 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-01",
-    "updateDate": "2027-01-01T03:04:58.917Z",
+    "updateDate": "2027-01-01T04:04:22.739Z",
     "titleText": "Verona City News",
-    "mainText": "Important updates for residents include the availability of candidate packets for the upcoming 2027 Spring Election, which must be returned by January 5, and a reminder that curbside holiday tree collection begins on the second and fourth Mondays of January, provided the trees are bare of decorations.",
+    "mainText": "It is officially election season in Verona. Candidate packets for the 2027 spring election are now available at the City Clerk's office for those running in any of the four Aldermanic Districts. Completed forms must be filed by 5 PM on January 5. Also, remember that curbside holiday tree collection begins on January 11 and 25, so please keep your trees free of decorations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-01",
-    "updateDate": "2027-01-01T03:04:58.917Z",
+    "updateDate": "2027-01-01T04:04:22.739Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a full calendar starting with Yoga at Insight Wellness and ART House 360 today, followed by Hop Haus trivia tomorrow and live music at Bailey's Run this weekend.",
+    "mainText": "There is plenty happening in our community. Today, you can catch yoga at Insight Wellness or join the Thursday night activities at ART House 360. Looking ahead to tomorrow, there is trivia at Hop Haus Brewing Co. and live music at Bailey's Run Vineyard.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-01",
-    "updateDate": "2027-01-01T03:04:58.917Z",
+    "updateDate": "2027-01-01T04:04:22.739Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 22, an officer arrested a driver for an O W I second offence after observing a vehicle traveling the wrong way on North Main Street.",
+    "mainText": "In a noteworthy call from December 20, officers conducted a traffic stop where a 16-year-old driver was cited for a traffic signal violation and graduated license restrictions, while two passengers were cited for underage alcohol consumption.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-01",
-    "updateDate": "2027-01-01T03:04:58.917Z",
+    "updateDate": "2027-01-01T04:04:22.739Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the delightful Turtle Dove, and since the store is open but closing in less than an hour, be sure to make your way over before they wrap up for the night.",
+    "mainText": "Today's flavor of the day was Turtle Dove. As the store is currently closed for the night, we invite you to stop back tomorrow when we open at 10:00 AM to enjoy our flavor of the day, Raspberry Cheesecake.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
