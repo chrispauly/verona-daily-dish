@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-01",
-    "updateDate": "2027-01-01T05:04:19.656Z",
+    "updateDate": "2027-01-01T06:06:36.195Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 31 degrees at Harriet Park with partly cloudy skies and an air quality index of 68. The ISS passes overhead tonight, but you won't be able to see it due to the clouds. The temperature will hold at a low of 31 degrees overnight with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 12 AM, here is today's balanced dish: it is 30 degrees with clear skies near Verona Area High School. The air quality index is 68, which is moderate. We are currently in the Third Quarter moon phase and the ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-01",
-    "updateDate": "2027-01-01T05:04:19.656Z",
+    "updateDate": "2027-01-01T06:06:36.195Z",
     "titleText": "Verona City News",
-    "mainText": "City residents should note that candidate packets for the 2027 Spring Election are available for pickup at 111 Lincoln Street until January 5th. Additionally, holiday tree collection begins on January 11th and 25th, so please remove all decorations and place trees at the curb by 7:00 AM on those dates.",
+    "mainText": "There are two important updates for residents. First, candidate packets are available for the 2027 Spring Election; please submit forms by January 5th at the City Clerk's office. Second, brush collection for trees is restricted to homeowner yard projects, not commercial work, and holiday trees will be collected on the second and fourth Mondays in January.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-01",
-    "updateDate": "2027-01-01T05:04:19.656Z",
+    "updateDate": "2027-01-01T06:06:36.195Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "The local music scene is heating up with performances at Bailey is Run tomorrow, and Lake Lou-ee and Paddy Mac is starting January 2nd. Later in the week, you can enjoy trivia at Hop Haus, Lake Lou-ee, and the Bogey Factory, or check out yoga at Insight Wellness on January 4th.",
+    "mainText": "We have plenty of music coming up with Bailey's Run today, Lake Lou-ee tomorrow, and Paddy Mac's also tomorrow. Looking ahead, you can catch yoga at Insight Wellness on January 4th.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-01",
-    "updateDate": "2027-01-01T05:04:19.656Z",
+    "updateDate": "2027-01-01T06:06:36.195Z",
     "titleText": "Verona Police Report",
-    "mainText": "In our weekly report, officers noted that on December 21, a 48 year old Verona man was arrested for operating a vehicle while intoxicated, marking his 5th offence of O W I.",
+    "mainText": "In a noteworthy call from December 22nd, an officer arrested a driver for a 2nd O W I after observing a vehicle traveling the wrong way on North Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-01",
-    "updateDate": "2027-01-01T05:04:19.656Z",
+    "updateDate": "2027-01-01T06:06:36.195Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "The Culver is team has closed up for the night, meaning our delicious Turtle Dove flavor is done for now. Be sure to stop by tomorrow starting at 10:00 AM to enjoy the new flavor of the day, Raspberry Cheesecake.",
+    "mainText": "The flavor of the day is the delicious Raspberry Cheesecake. Culver's opens today at 10:00 AM, so make sure to stop by and satisfy your sweet tooth.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
