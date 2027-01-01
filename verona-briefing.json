@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-01",
-    "updateDate": "2027-01-01T02:04:49.549Z",
+    "updateDate": "2027-01-01T03:04:58.917Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 8 PM, here is today's balanced dish: we have overcast skies and 32 degrees near the Military Ridge State Trail. The air quality index is at a moderate 69, and we are under a third quarter moon. The temperature will dip to an overnight low of 28 degrees with no rain in the forecast.",
+    "mainText": "Hello, Verona! At 9 PM, here is today's balanced dish: we are seeing 32 degrees under overcast skies near Badger Ridge Middle School with a moderate air quality index of 69 and a third quarter moon phase; the overnight low will hit 32 degrees with no rain expected.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-01",
-    "updateDate": "2027-01-01T02:04:49.549Z",
+    "updateDate": "2027-01-01T03:04:58.917Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released candidate information packets for the 2027 Spring Election, and those interested in running for an Aldermanic seat must file their paperwork by January 5th. Additionally, residents are reminded that curbside holiday tree collection begins on the second and fourth Mondays in January.",
+    "mainText": "Important updates for residents include the availability of candidate packets for the upcoming 2027 Spring Election, which must be returned by January 5, and a reminder that curbside holiday tree collection begins on the second and fourth Mondays of January, provided the trees are bare of decorations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-01",
-    "updateDate": "2027-01-01T02:04:49.549Z",
+    "updateDate": "2027-01-01T03:04:58.917Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do, with Yoga at Insight Wellness and ART House 360 events taking place today. Looking ahead, you can enjoy Hop Haus Trivia tomorrow or check out live music at Bailey's Run Vineyard and the Wisconsin Brewing Company later this week.",
+    "mainText": "We have a full calendar starting with Yoga at Insight Wellness and ART House 360 today, followed by Hop Haus trivia tomorrow and live music at Bailey's Run this weekend.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-01",
-    "updateDate": "2027-01-01T02:04:49.549Z",
+    "updateDate": "2027-01-01T03:04:58.917Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a noteworthy call from December 21, a 48-year-old local man was arrested for his 5th O W I offence after an officer observed signs of impairment during a traffic stop.",
+    "mainText": "In a noteworthy call from December 22, an officer arrested a driver for an O W I second offence after observing a vehicle traveling the wrong way on North Main Street.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-01",
-    "updateDate": "2027-01-01T02:04:49.549Z",
+    "updateDate": "2027-01-01T03:04:58.917Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor is Turtle Dove. The store is currently open and will be serving up scoops until 10 PM tonight.",
+    "mainText": "Today's flavor is the delightful Turtle Dove, and since the store is open but closing in less than an hour, be sure to make your way over before they wrap up for the night.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
