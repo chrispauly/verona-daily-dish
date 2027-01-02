@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-02",
-    "updateDate": "2027-01-02T17:02:58.570Z",
+    "updateDate": "2027-01-02T18:04:15.505Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 11 AM, here is today's balanced dish: we are seeing overcast skies at Verona Area High School with a temperature of 35 degrees and an air quality index of 60, which is in the moderate range.",
+    "mainText": "Hello, Verona! At 12 PM, here is today's balanced dish. We are seeing 37 degrees with overcast skies at the Military Ridge State Trail and an air quality index of 58.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-02",
-    "updateDate": "2027-01-02T17:02:58.570Z",
+    "updateDate": "2027-01-02T18:04:15.505Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released the candidate packets for the 2027 Spring Election, which covers all four aldermanic districts. Candidates must submit their paperwork to the City Clerk at 111 Lincoln Street by 5 PM on January 5, 2027. Additionally, holiday tree collection is scheduled for the second and fourth Mondays in January.",
+    "mainText": "For city news, candidate information packets for the 2027 spring election are now available at City Hall, and all paperwork must be submitted to the Clerk by 5 PM on January 5. Additionally, please remember that holiday tree collection takes place on the second and fourth Mondays in January.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-02",
-    "updateDate": "2027-01-02T17:02:58.570Z",
+    "updateDate": "2027-01-02T18:04:15.505Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is plenty to do, starting with live music at Bailey's Run today. Tomorrow, you can catch live music at the Wisconsin Brewing Company. Next week, join us for trivia at Hop Haus or Paddy Mac's, and check out ART House 360 on Thursday nights.",
+    "mainText": "There is plenty to do in town today, including live music at Bailey's Run Vineyard and Paddy Mac's. Looking ahead, you can enjoy yoga at Insight Wellness on January 4 or catch some trivia on January 6 at various local spots.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-02",
-    "updateDate": "2027-01-02T17:02:58.570Z",
+    "updateDate": "2027-01-02T18:04:15.505Z",
     "titleText": "Verona Police Report",
-    "mainText": "Looking at the weekly police report, on December 21, an officer conducted a traffic stop and arrested a 48-year-old Verona man for a 5th offence O W I, along with several other vehicle citations.",
+    "mainText": "In a notable call for service on December 21, a Verona man was arrested for operating a vehicle while intoxicated, marking his fifth offence for O W I.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-02",
-    "updateDate": "2027-01-02T17:02:58.570Z",
+    "updateDate": "2027-01-02T18:04:15.505Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor of the day is Mint Cookie, and since the store is open until 10:30 PM tonight, you have plenty of time to head out and enjoy a delicious treat.",
+    "mainText": "Today is the perfect day to stop by Culver's for the Mint Cookie flavor of the day. The restaurant is currently open and will remain open for your enjoyment until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
