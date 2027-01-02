@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-02",
-    "updateDate": "2027-01-02T07:03:26.747Z",
+    "updateDate": "2027-01-02T08:04:39.527Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 1 AM, here is today's balanced dish. We are seeing overcast skies at 29 degrees at Fireman's Park, with a moderate air quality index of 73 and a Third Quarter moon. The ISS passes overhead tonight, but you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 2 AM, here is today's balanced dish: it is 30 degrees and overcast near Fireman's Park, with an elevated air quality index of 71 and the moon in its third quarter. Please note that the ISS passes overhead tonight, but you will not be able to see it due to the clouds.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-02",
-    "updateDate": "2027-01-02T07:03:26.747Z",
+    "updateDate": "2027-01-02T08:04:39.527Z",
     "titleText": "Verona City News",
-    "mainText": "The City of Verona has released candidate packets for the 2027 Spring Election. You can pick these up at the City Clerk's office to learn about filing requirements for our four Aldermanic districts. Also, a reminder that holiday tree collection begins on the second and fourth Mondays of January, so please have your natural trees at the curb by 7 AM.",
+    "mainText": "In city news, candidate information packets for the 2027 Spring Election are ready for pickup at City Hall for those looking to represent their district. Additionally, remember that holiday tree collection begins on the second and fourth Mondays of January; please keep trees free of decorations and placed at the curb by 7:00 AM.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-02",
-    "updateDate": "2027-01-02T07:03:26.747Z",
+    "updateDate": "2027-01-02T08:04:39.527Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have plenty of fun on the horizon. Live music is featured today at Bailey's Run Vineyard. Looking ahead, you can enjoy yoga at Insight Wellness on Sunday, and don't miss trivia nights at Hop Haus and the Wisconsin Brewing Company this coming Tuesday.",
+    "mainText": "We have a busy week ahead starting with live music today at Bailey's Run. Looking ahead, you can enjoy trivia at Hop Haus or Lake Lou-ee on Tuesday, or join the fun at the Bogey Factory next Wednesday.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-02",
-    "updateDate": "2027-01-02T07:03:26.747Z",
+    "updateDate": "2027-01-02T08:04:39.527Z",
     "titleText": "Verona Police Report",
-    "mainText": "Regarding local safety, on December 21, Verona police conducted a traffic stop that resulted in a 48-year-old man being arrested for his 5th O W I offence, among other traffic citations.",
+    "mainText": "Regarding local safety, on December 20, police stopped a vehicle resulting in a 16-year-old driver and passengers receiving citations for various violations, including underage alcohol consumption and failure to stop at a red light.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-02",
-    "updateDate": "2027-01-02T07:03:26.747Z",
+    "updateDate": "2027-01-02T08:04:39.527Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's delicious flavor of the day is Mint Cookie. The store opens today at 10:00 AM, so be sure to stop by and satisfy your sweet tooth.",
+    "mainText": "You are in for a treat with today's flavor, Mint Cookie. The store opens today at 10:00 AM, so be sure to stop by and grab a scoop.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
