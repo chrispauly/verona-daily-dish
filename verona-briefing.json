@@ -1,41 +1,41 @@
 [
   {
-    "uid": "verona-balanced-weather-2027-01-01",
-    "updateDate": "2027-01-01T23:03:14.722Z",
+    "uid": "verona-balanced-weather-2027-01-02",
+    "updateDate": "2027-01-02T00:08:16.060Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 5 PM, here is today's balanced dish: it is 33 degrees with overcast skies at Reddan Soccer Park and an air quality index of 81. We are under a third quarter moon tonight, with an overnight low of 29 degrees and no rain expected.",
+    "mainText": "Hello, Verona! At 6 PM, here is today's balanced dish: it is 33 degrees at Verona Community Park with overcast skies and a third quarter moon. We are currently seeing an elevated AQI of 81, with tonight's low dropping to 27 degrees and no rain in the forecast.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-news-2027-01-01",
-    "updateDate": "2027-01-01T23:03:14.722Z",
+    "uid": "verona-balanced-news-2027-01-02",
+    "updateDate": "2027-01-02T00:08:16.060Z",
     "titleText": "Verona City News",
-    "mainText": "The city has two main updates today. First, candidate registration is open for the 2027 Spring Election, and packets are due by 5:00 PM on January 5. Second, remember that holiday tree collection begins on the second and fourth Mondays in January, so please keep your trees free of decorations and out by the curb by 7:00 AM.",
+    "mainText": "Election season is approaching as all four Aldermanic District seats are on the ballot this spring. Candidates can now pick up their official packets at the City Clerk's office at 111 Lincoln Street, with a submission deadline of January 5.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-events-2027-01-01",
-    "updateDate": "2027-01-01T23:03:14.722Z",
+    "uid": "verona-balanced-events-2027-01-02",
+    "updateDate": "2027-01-02T00:08:16.060Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "We have a packed schedule! Live Music at Bailey's Run is today, with Lake Lou-ee hosting performances tomorrow, and Paddy Mac's featuring music the following day. Yoga and trivia nights will also continue throughout the coming week.",
+    "mainText": "We have a packed schedule with live music at Bailey's Run today, music at Wisconsin Brewing Company tomorrow, and even more tunes at Paddy Mac's the following day.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-police-2027-01-01",
-    "updateDate": "2027-01-01T23:03:14.722Z",
+    "uid": "verona-balanced-police-2027-01-02",
+    "updateDate": "2027-01-02T00:08:16.060Z",
     "titleText": "Verona Police Report",
-    "mainText": "On December 24, officers responded to a single-vehicle crash on Highway 18/151, where a 41-year-old man was arrested for his second O W I offence.",
+    "mainText": "In a noteworthy report from December 20, a 16-year-old driver was cited for failing to stop at a red light and for violating graduated license restrictions, while two passengers were cited for underage alcohol consumption.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
-    "uid": "verona-balanced-culvers-2027-01-01",
-    "updateDate": "2027-01-01T23:03:14.722Z",
+    "uid": "verona-balanced-culvers-2027-01-02",
+    "updateDate": "2027-01-02T00:08:16.060Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is the delightful Raspberry Cheesecake. Culver's is currently open and serving until 11:00 PM tonight, so stop by and enjoy a sweet treat before they close.",
+    "mainText": "Today's flavor of the day is Raspberry Cheesecake. The store is currently open and will be serving until 10:30 PM tonight.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
