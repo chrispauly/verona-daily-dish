@@ -1,41 +1,41 @@
 [
   {
     "uid": "verona-balanced-weather-2027-01-02",
-    "updateDate": "2027-01-02T04:04:05.033Z",
+    "updateDate": "2027-01-02T05:03:13.449Z",
     "titleText": "Verona Weather",
-    "mainText": "Hello, Verona! At 10 PM, here is today's balanced dish: we are seeing overcast skies near Verona Area High School with temperatures at 28 degrees and a moderate air quality index of 77. We are currently in a Third Quarter moon phase. The overnight low will be 26 degrees with no rain in the forecast. While the space station is passing overhead tonight, you won't be able to see it due to the clouds.",
+    "mainText": "Hello, Verona! At 11 PM, here is today's balanced dish: it is 28 degrees and overcast at City Hall. The air quality index is 76, and we are currently in the third quarter moon phase. There is an ISS flyover tonight, but you won't be able to see it due to the clouds. The temperature will hold at 28 degrees overnight with no rain predicted.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-news-2027-01-02",
-    "updateDate": "2027-01-02T04:04:05.033Z",
+    "updateDate": "2027-01-02T05:03:13.449Z",
     "titleText": "Verona City News",
-    "mainText": "The city has released candidate information for the 2027 Spring Election for all four Aldermanic districts, with a deadline to submit forms by January 5. Additionally, please remember that holiday tree collection will take place on January 11 and 25, so please place your natural trees at the curb by 7 a.m. on those Mondays.",
+    "mainText": "City Hall is accepting candidate registrations for the 2027 Spring Election, with packets due by January 5. Also, a reminder that holiday trees will be collected on January 11 and 25; please ensure trees are at the curb by 7 AM and free of all decorations.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-events-2027-01-02",
-    "updateDate": "2027-01-02T04:04:05.033Z",
+    "updateDate": "2027-01-02T05:03:13.449Z",
     "titleText": "Verona Upcoming Events",
-    "mainText": "There is a full lineup of entertainment coming up! Enjoy live music at Bailey's Run today and Lake Lou-ee tomorrow, plus a variety of weekly trivia nights at the Hop Haus, the Bogey Factory, and Paddy Mac's.",
+    "mainText": "Verona has a busy schedule tomorrow with live music at Bailey's Run, Paddy Mac's, and the Wisconsin Brewing Company. You can also look forward to yoga on January 4 and various trivia nights starting January 6.",
     "redirectionUrl": "https://www.visitveronawi.com/events/?bounds=false&view=list&sort=date",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-police-2027-01-02",
-    "updateDate": "2027-01-02T04:04:05.033Z",
+    "updateDate": "2027-01-02T05:03:13.449Z",
     "titleText": "Verona Police Report",
-    "mainText": "In a notable incident on December 24, a 41-year-old man was arrested for an O W I on Highway 18/151 following a single-vehicle crash.",
+    "mainText": "In a notable call from December 21, a 48-year-old Verona man was arrested for operating a vehicle while intoxicated, which was his 5th O W I offence.",
     "redirectionUrl": "https://veronawi.gov/",
     "generatorModel": "gemini-3.1-flash-lite"
   },
   {
     "uid": "verona-balanced-culvers-2027-01-02",
-    "updateDate": "2027-01-02T04:04:05.033Z",
+    "updateDate": "2027-01-02T05:03:13.449Z",
     "titleText": "Verona Culver's Update",
-    "mainText": "Today's flavor is Raspberry Cheesecake, which sounds absolutely delicious. The store is currently open but will be closing soon in 26 minutes, so be sure to get your fix before they wrap up for the night.",
+    "mainText": "Today's flavor, Raspberry Cheesecake, has come to a close. We are now closed for the night, but we will be back tomorrow at 10 AM featuring Mint Cookie as our flavor of the day.",
     "redirectionUrl": "https://www.culvers.com/restaurants/verona",
     "generatorModel": "gemini-3.1-flash-lite"
   }
